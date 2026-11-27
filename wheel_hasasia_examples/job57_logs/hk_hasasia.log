@@ -1,0 +1,46 @@
+hasasia 1.2.3; A_gwb = 6.526e-15; 1/T = 0.7042 nHz
+sim_pta with covariance grid 'old2nHz_log300' (300 pts, 2.0000-100.00 nHz): 6 s
+[cov old2nHz_log300 / eval old2nHz_log300] eval grid 300 pts 2.0000-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 18 s
+[cov old2nHz_log300 / eval 1overT_log400] eval grid 400 pts 0.7042-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 34 s
+sim_pta with covariance grid '1overT_log400' (400 pts, 0.7042-100.00 nHz): 39 s
+[cov 1overT_log400 / eval 1overT_log400] eval grid 400 pts 0.7042-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 72 s
+[cov 1overT_log400 / eval old2nHz_log300] eval grid 300 pts 2.0000-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 100 s
+sim_pta with covariance grid '1overT_linear' (142 pts, 0.7042-99.99 nHz): 103 s
+[cov 1overT_linear / eval 1overT_linear] eval grid 142 pts 0.7042-99.99 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 219 s
+[cov 1overT_linear / eval 1overT_log400] eval grid 400 pts 0.7042-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 239 s
+sim_pta with covariance grid '0p1overT_linear' (1420 pts, 0.0704-99.99 nHz): 256 s
+[cov 0p1overT_linear / eval 1overT_log400] eval grid 400 pts 0.7042-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 291 s
+[cov 0p1overT_linear / eval old2nHz_log300] eval grid 300 pts 2.0000-100.00 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 409 s
+[cov 0p1overT_linear / eval 1overT_linear] eval grid 142 pts 0.7042-99.99 nHz; Tspan 45.000 yr; n_toa 1174; own sum vs hasasia 0.0e+00; min S_I>0: True; 460 s
+reproduction of talk_data/sensitivity_hasasia.csv: max |ratio-1| = 4.8e-06
+
+counts of sky-100 binaries above the curve (2-16 nHz | 2-100 nHz) and strain at SNR 3 for n_known = 0 at 0.8, 1, 1.5, 2, 2.3, 2.6, 3, 5, 10, 30 nHz
+  cov_old2nHz_log300__eval_old2nHz_log300          n=0:   7 |  13   n=116:  20 |  35      --       --       --    3.57e-15 6.51e-15 6.70e-15 6.07e-15 3.61e-15 1.66e-15 7.61e-16
+  cov_old2nHz_log300__eval_1overT_log400           n=0:   7 |  13   n=116:  20 |  35   2.05e-16 1.90e-16 3.55e-16 3.57e-15 6.51e-15 6.70e-15 6.07e-15 3.61e-15 1.66e-15 7.62e-16
+  cov_1overT_log400__eval_1overT_log400            n=0:   6 |  12   n=116:  19 |  34   2.17e-14 2.21e-14 1.44e-14 1.06e-14 9.10e-15 7.94e-15 6.71e-15 3.72e-15 1.67e-15 7.63e-16
+  cov_1overT_log400__eval_old2nHz_log300           n=0:   6 |  12   n=116:  19 |  34      --       --       --    1.06e-14 9.10e-15 7.94e-15 6.71e-15 3.72e-15 1.67e-15 7.62e-16
+  cov_1overT_linear__eval_1overT_linear            n=0:   6 |  12   n=116:  19 |  34   3.37e-14 2.80e-14 1.54e-14 1.11e-14 9.36e-15 8.13e-15 6.81e-15 3.72e-15 1.67e-15 7.78e-16
+  cov_1overT_linear__eval_1overT_log400            n=0:   6 |  12   n=116:  19 |  34   3.20e-14 2.46e-14 1.52e-14 1.07e-14 9.25e-15 7.93e-15 6.77e-15 3.72e-15 1.67e-15 7.62e-16
+  cov_0p1overT_linear__eval_1overT_log400          n=0:   6 |  12   n=116:  19 |  34   3.18e-14 2.48e-14 1.52e-14 1.08e-14 9.22e-15 7.98e-15 6.75e-15 3.72e-15 1.67e-15 7.62e-16
+  cov_0p1overT_linear__eval_old2nHz_log300         n=0:   6 |  12   n=116:  19 |  34      --       --       --    1.08e-14 9.22e-15 7.98e-15 6.75e-15 3.72e-15 1.67e-15 7.61e-16
+  cov_0p1overT_linear__eval_1overT_linear          n=0:   6 |  12   n=116:  19 |  34   3.38e-14 2.80e-14 1.55e-14 1.11e-14 9.38e-15 8.15e-15 6.83e-15 3.73e-15 1.67e-15 7.78e-16
+
+all n_known, counts 2-16 | 2-100 nHz:
+  cov_old2nHz_log300__eval_old2nHz_log300          n=0: 7|13  n=10: 7|13  n=20: 8|15  n=40: 12|20  n=80: 17|29  n=116: 20|35
+  cov_1overT_log400__eval_1overT_log400            n=0: 6|12  n=10: 6|12  n=20: 8|15  n=40: 10|18  n=80: 14|26  n=116: 19|34
+  cov_1overT_linear__eval_1overT_linear            n=0: 6|12  n=10: 6|12  n=20: 8|15  n=40: 10|18  n=80: 14|26  n=116: 19|34
+  cov_0p1overT_linear__eval_1overT_log400          n=0: 6|12  n=10: 6|12  n=20: 8|15  n=40: 10|18  n=80: 14|26  n=116: 19|34
+
+ratio to the reference (covariance grid from 0.1/T in steps of 0.1/T, evaluated on the 1/T log grid), n_known = 0, at the frequencies above:
+  cov_old2nHz_log300__eval_old2nHz_log300            --     --     --    0.330  0.706  0.840  0.899  0.972  0.994  0.999
+  cov_old2nHz_log300__eval_1overT_log400            0.006  0.008  0.023  0.330  0.706  0.840  0.899  0.972  0.994  1.000
+  cov_1overT_log400__eval_1overT_log400             0.684  0.893  0.950  0.983  0.987  0.995  0.994  0.999  1.002  1.001
+  cov_1overT_log400__eval_old2nHz_log300             --     --     --    0.983  0.987  0.995  0.994  0.999  1.002  1.000
+  cov_1overT_linear__eval_1overT_linear             1.060  1.128  1.018  1.025  1.015  1.018  1.008  1.000  1.000  1.021
+  cov_1overT_linear__eval_1overT_log400             1.007  0.991  1.003  0.991  1.003  0.993  1.002  0.999  1.000  1.000
+  cov_0p1overT_linear__eval_1overT_log400           1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000
+  cov_0p1overT_linear__eval_old2nHz_log300           --     --     --    1.000  1.000  1.000  1.000  1.000  1.000  0.999
+  cov_0p1overT_linear__eval_1overT_linear           1.062  1.130  1.021  1.028  1.018  1.021  1.011  1.002  1.001  1.021
+  cov_1overT_log400__eval_1overT_log400: differs from the reference by more than 5% at 45 points, all below 1.48 nHz (lowest 0.70)
+  cov_old2nHz_log300__eval_old2nHz_log300: differs from the reference by more than 5% at 62 points, all below 63.26 nHz (lowest 2.00)
+saved job57_data/hk_hasasia_variants.npz, hk_hasasia_counts.json; 460 s

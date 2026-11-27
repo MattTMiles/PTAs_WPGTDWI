@@ -1,0 +1,332 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 63 s  main_T20  skies 100-299  kwargs {'marg': False, 'rate': 1.0, 'sens_n': 1.0, 'fine': False, 'priors': 'census', 'cand_bg': 300, 'noskip': True, 'sea_scale': 'fixed', 'sky': 'holodeck', 'T': 20}
+  [main_T20 stat sky 103] 42 s  records 79
+[progress] stat 1/200, 106 s
+  [main_T20 stat sky 119] 46 s  records 79
+  [main_T20 stat sky 107] 54 s  records 79
+  [main_T20 stat sky 109] 54 s  records 79
+  [main_T20 stat sky 113] 58 s  records 79
+  [main_T20 stat sky 118] 67 s  records 79
+  [main_T20 stat sky 116] 68 s  records 79
+  [main_T20 stat sky 102] 69 s  records 79
+  [main_T20 stat sky 115] 69 s  records 79
+  [main_T20 stat sky 105] 75 s  records 79
+  [main_T20 stat sky 114] 75 s  records 79
+  [main_T20 stat sky 112] 76 s  records 79
+  [main_T20 stat sky 108] 82 s  records 79
+  [main_T20 stat sky 100] 83 s  records 79
+  [main_T20 stat sky 106] 88 s  records 79
+  [main_T20 stat sky 121] 43 s  records 79
+  [main_T20 stat sky 117] 89 s  records 79
+  [main_T20 stat sky 110] 95 s  records 79
+  [main_T20 stat sky 123] 41 s  records 79
+  [main_T20 stat sky 101] 96 s  records 79
+  [main_T20 stat sky 104] 96 s  records 79
+[progress] stat 21/200, 160 s
+  [main_T20 stat sky 111] 99 s  records 79
+  [main_T20 stat sky 124] 50 s  records 79
+  [main_T20 stat sky 122] 59 s  records 79
+  [main_T20 stat sky 120] 74 s  records 79
+  [main_T20 stat sky 132] 44 s  records 79
+  [main_T20 stat sky 128] 58 s  records 79
+  [main_T20 stat sky 133] 62 s  records 79
+  [main_T20 stat sky 126] 78 s  records 79
+  [main_T20 stat sky 127] 82 s  records 79
+  [main_T20 stat sky 131] 78 s  records 79
+  [main_T20 stat sky 143] 45 s  records 79
+  [main_T20 stat sky 142] 51 s  records 79
+  [main_T20 stat sky 129] 85 s  records 79
+  [main_T20 stat sky 125] 93 s  records 79
+  [main_T20 stat sky 135] 72 s  records 79
+  [main_T20 stat sky 138] 67 s  records 79
+  [main_T20 stat sky 140] 67 s  records 79
+  [main_T20 stat sky 136] 75 s  records 79
+  [main_T20 stat sky 139] 71 s  records 79
+  [main_T20 stat sky 145] 40 s  records 79
+[progress] stat 41/200, 231 s
+  [main_T20 stat sky 130] 94 s  records 79
+  [main_T20 stat sky 134] 82 s  records 79
+  [main_T20 stat sky 137] 81 s  records 79
+  [main_T20 stat sky 141] 79 s  records 79
+  [main_T20 stat sky 144] 77 s  records 79
+  [main_T20 stat sky 149] 46 s  records 79
+  [main_T20 stat sky 148] 51 s  records 79
+  [main_T20 stat sky 151] 45 s  records 79
+  [main_T20 stat sky 146] 81 s  records 79
+  [main_T20 stat sky 156] 47 s  records 79
+  [main_T20 stat sky 153] 56 s  records 79
+  [main_T20 stat sky 158] 54 s  records 79
+  [main_T20 stat sky 147] 74 s  records 79
+  [main_T20 stat sky 160] 54 s  records 79
+  [main_T20 stat sky 152] 63 s  records 79
+  [main_T20 stat sky 155] 67 s  records 79
+  [main_T20 stat sky 150] 82 s  records 79
+  [main_T20 stat sky 161] 70 s  records 79
+  [main_T20 stat sky 162] 70 s  records 79
+  [main_T20 stat sky 166] 46 s  records 79
+[progress] stat 61/200, 307 s
+  [main_T20 stat sky 154] 84 s  records 79
+  [main_T20 stat sky 157] 81 s  records 79
+  [main_T20 stat sky 169] 41 s  records 79
+  [main_T20 stat sky 163] 83 s  records 79
+  [main_T20 stat sky 159] 95 s  records 79
+  [main_T20 stat sky 164] 84 s  records 79
+  [main_T20 stat sky 165] 71 s  records 79
+  [main_T20 stat sky 168] 62 s  records 79
+  [main_T20 stat sky 167] 69 s  records 79
+  [main_T20 stat sky 172] 59 s  records 79
+  [main_T20 stat sky 170] 68 s  records 79
+  [main_T20 stat sky 175] 58 s  records 79
+  [main_T20 stat sky 174] 60 s  records 79
+  [main_T20 stat sky 177] 46 s  records 79
+  [main_T20 stat sky 171] 68 s  records 79
+  [main_T20 stat sky 178] 52 s  records 79
+  [main_T20 stat sky 182] 56 s  records 79
+  [main_T20 stat sky 173] 82 s  records 79
+  [main_T20 stat sky 179] 61 s  records 79
+  [main_T20 stat sky 184] 47 s  records 79
+[progress] stat 81/200, 369 s
+  [main_T20 stat sky 176] 82 s  records 79
+  [main_T20 stat sky 186] 51 s  records 79
+  [main_T20 stat sky 180] 71 s  records 79
+  [main_T20 stat sky 183] 70 s  records 79
+  [main_T20 stat sky 181] 77 s  records 79
+  [main_T20 stat sky 188] 60 s  records 79
+  [main_T20 stat sky 194] 44 s  records 79
+  [main_T20 stat sky 189] 67 s  records 79
+  [main_T20 stat sky 191] 63 s  records 79
+  [main_T20 stat sky 195] 64 s  records 79
+  [main_T20 stat sky 197] 50 s  records 79
+  [main_T20 stat sky 196] 61 s  records 79
+  [main_T20 stat sky 187] 89 s  records 79
+  [main_T20 stat sky 201] 43 s  records 79
+  [main_T20 stat sky 185] 94 s  records 79
+  [main_T20 stat sky 199] 56 s  records 79
+  [main_T20 stat sky 193] 79 s  records 79
+  [main_T20 stat sky 190] 87 s  records 79
+  [main_T20 stat sky 192] 85 s  records 79
+  [main_T20 stat sky 204] 59 s  records 79
+[progress] stat 101/200, 441 s
+  [main_T20 stat sky 203] 68 s  records 79
+  [main_T20 stat sky 207] 58 s  records 79
+  [main_T20 stat sky 209] 48 s  records 79
+  [main_T20 stat sky 206] 65 s  records 79
+  [main_T20 stat sky 208] 60 s  records 79
+  [main_T20 stat sky 214] 42 s  records 79
+  [main_T20 stat sky 198] 95 s  records 79
+  [main_T20 stat sky 211] 49 s  records 79
+  [main_T20 stat sky 200] 94 s  records 79
+  [main_T20 stat sky 205] 81 s  records 79
+  [main_T20 stat sky 218] 41 s  records 79
+  [main_T20 stat sky 210] 58 s  records 79
+  [main_T20 stat sky 202] 97 s  records 79
+  [main_T20 stat sky 212] 70 s  records 79
+  [main_T20 stat sky 216] 76 s  records 79
+  [main_T20 stat sky 219] 77 s  records 79
+  [main_T20 stat sky 221] 59 s  records 79
+  [main_T20 stat sky 215] 87 s  records 79
+  [main_T20 stat sky 220] 65 s  records 79
+  [main_T20 stat sky 217] 85 s  records 79
+[progress] stat 121/200, 508 s
+  [main_T20 stat sky 213] 92 s  records 79
+  [main_T20 stat sky 224] 55 s  records 79
+  [main_T20 stat sky 223] 57 s  records 79
+  [main_T20 stat sky 222] 67 s  records 79
+  [main_T20 stat sky 232] 51 s  records 79
+  [main_T20 stat sky 229] 61 s  records 79
+  [main_T20 stat sky 226] 70 s  records 79
+  [main_T20 stat sky 233] 58 s  records 79
+  [main_T20 stat sky 225] 79 s  records 79
+  [main_T20 stat sky 227] 79 s  records 79
+  [main_T20 stat sky 231] 76 s  records 79
+  [main_T20 stat sky 228] 81 s  records 79
+  [main_T20 stat sky 237] 41 s  records 79
+  [main_T20 stat sky 234] 64 s  records 79
+  [main_T20 stat sky 238] 48 s  records 79
+  [main_T20 stat sky 242] 47 s  records 79
+  [main_T20 stat sky 244] 44 s  records 79
+  [main_T20 stat sky 230] 93 s  records 79
+  [main_T20 stat sky 243] 60 s  records 79
+  [main_T20 stat sky 236] 65 s  records 79
+[progress] stat 141/200, 570 s
+  [main_T20 stat sky 241] 67 s  records 79
+  [main_T20 stat sky 250] 41 s  records 79
+  [main_T20 stat sky 239] 75 s  records 79
+  [main_T20 stat sky 253] 38 s  records 79
+  [main_T20 stat sky 235] 90 s  records 79
+  [main_T20 stat sky 254] 41 s  records 79
+  [main_T20 stat sky 255] 44 s  records 79
+  [main_T20 stat sky 245] 79 s  records 79
+  [main_T20 stat sky 240] 95 s  records 79
+  [main_T20 stat sky 257] 51 s  records 79
+  [main_T20 stat sky 249] 74 s  records 79
+  [main_T20 stat sky 246] 95 s  records 79
+  [main_T20 stat sky 247] 91 s  records 79
+  [main_T20 stat sky 261] 46 s  records 79
+  [main_T20 stat sky 248] 94 s  records 79
+  [main_T20 stat sky 262] 46 s  records 79
+  [main_T20 stat sky 259] 60 s  records 79
+  [main_T20 stat sky 256] 73 s  records 79
+  [main_T20 stat sky 263] 49 s  records 79
+  [main_T20 stat sky 260] 65 s  records 79
+[progress] stat 161/200, 635 s
+  [main_T20 stat sky 252] 95 s  records 79
+  [main_T20 stat sky 251] 96 s  records 79
+  [main_T20 stat sky 267] 47 s  records 79
+  [main_T20 stat sky 265] 58 s  records 79
+  [main_T20 stat sky 258] 94 s  records 79
+  [main_T20 stat sky 264] 83 s  records 79
+  [main_T20 stat sky 277] 41 s  records 79
+  [main_T20 stat sky 279] 42 s  records 79
+  [main_T20 stat sky 269] 75 s  records 79
+  [main_T20 stat sky 268] 82 s  records 79
+  [main_T20 stat sky 273] 61 s  records 79
+  [main_T20 stat sky 271] 71 s  records 79
+  [main_T20 stat sky 266] 93 s  records 79
+  [main_T20 stat sky 281] 46 s  records 79
+  [main_T20 stat sky 278] 56 s  records 79
+  [main_T20 stat sky 276] 61 s  records 79
+  [main_T20 stat sky 274] 69 s  records 79
+  [main_T20 stat sky 283] 49 s  records 79
+  [main_T20 stat sky 275] 70 s  records 79
+  [main_T20 stat sky 280] 62 s  records 79
+[progress] stat 181/200, 697 s
+  [main_T20 stat sky 270] 92 s  records 79
+  [main_T20 stat sky 272] 87 s  records 79
+  [main_T20 stat sky 282] 75 s  records 79
+  [main_T20 stat sky 286] 50 s  records 79
+  [main_T20 stat sky 284] 73 s  records 79
+  [main_T20 stat sky 285] 69 s  records 79
+  [main_T20 stat sky 289] 46 s  records 79
+  [main_T20 stat sky 294] 44 s  records 79
+  [main_T20 stat sky 293] 48 s  records 79
+  [main_T20 stat sky 287] 62 s  records 79
+  [main_T20 stat sky 290] 54 s  records 79
+  [main_T20 stat sky 292] 53 s  records 79
+  [main_T20 stat sky 296] 47 s  records 79
+  [main_T20 stat sky 288] 65 s  records 79
+  [main_T20 stat sky 291] 58 s  records 79
+  [main_T20 stat sky 298] 46 s  records 79
+  [main_T20 stat sky 295] 55 s  records 79
+  [main_T20 stat sky 299] 46 s  records 79
+  [main_T20 stat sky 297] 52 s  records 79
+[stat] records 15800 skies 200
+  [main_T20 joint sky 101] 199 s  records 79
+[progress] joint 1/200, 942 s
+  [main_T20 joint sky 114] 204 s  records 79
+  [main_T20 joint sky 110] 209 s  records 79
+  [main_T20 joint sky 108] 215 s  records 79
+  [main_T20 joint sky 100] 216 s  records 79
+  [main_T20 joint sky 113] 218 s  records 79
+  [main_T20 joint sky 109] 223 s  records 79
+  [main_T20 joint sky 119] 228 s  records 79
+  [main_T20 joint sky 102] 235 s  records 79
+  [main_T20 joint sky 105] 243 s  records 79
+  [main_T20 joint sky 115] 248 s  records 79
+  [main_T20 joint sky 118] 256 s  records 79
+  [main_T20 joint sky 112] 264 s  records 79
+  [main_T20 joint sky 111] 275 s  records 79
+  [main_T20 joint sky 106] 283 s  records 79
+  [main_T20 joint sky 104] 291 s  records 79
+  [main_T20 joint sky 103] 293 s  records 79
+  [main_T20 joint sky 107] 304 s  records 79
+  [main_T20 joint sky 116] 327 s  records 79
+  [main_T20 joint sky 117] 328 s  records 79
+  [main_T20 joint sky 124] 209 s  records 79
+[progress] joint 21/200, 1168 s
+  [main_T20 joint sky 120] 251 s  records 79
+  [main_T20 joint sky 123] 236 s  records 79
+[progress] joint 41/200, 1195 s
+  [main_T20 joint sky 122] 255 s  records 79
+  [main_T20 joint sky 126] 246 s  records 79
+  [main_T20 joint sky 125] 258 s  records 79
+  [main_T20 joint sky 135] 200 s  records 79
+  [main_T20 joint sky 128] 260 s  records 79
+  [main_T20 joint sky 131] 258 s  records 79
+  [main_T20 joint sky 136] 222 s  records 79
+  [main_T20 joint sky 132] 264 s  records 79
+  [main_T20 joint sky 121] 323 s  records 79
+  [main_T20 joint sky 129] 304 s  records 79
+  [main_T20 joint sky 130] 302 s  records 79
+  [main_T20 joint sky 133] 287 s  records 79
+  [main_T20 joint sky 127] 338 s  records 79
+[progress] joint 61/200, 1309 s
+  [main_T20 joint sky 138] 261 s  records 79
+  [main_T20 joint sky 137] 300 s  records 79
+  [main_T20 joint sky 134] 324 s  records 79
+  [main_T20 joint sky 139] 294 s  records 79
+  [main_T20 joint sky 154] 209 s  records 79
+  [main_T20 joint sky 162] 223 s  records 79
+[progress] joint 81/200, 1430 s
+  [main_T20 joint sky 159] 239 s  records 79
+  [main_T20 joint sky 160] 239 s  records 79
+  [main_T20 joint sky 164] 229 s  records 79
+  [main_T20 joint sky 163] 247 s  records 79
+  [main_T20 joint sky 167] 252 s  records 79
+  [main_T20 joint sky 172] 228 s  records 79
+  [main_T20 joint sky 171] 250 s  records 79
+  [main_T20 joint sky 173] 253 s  records 79
+  [main_T20 joint sky 174] 260 s  records 79
+[progress] joint 101/200, 1530 s
+  [main_T20 joint sky 177] 253 s  records 79
+  [main_T20 joint sky 168] 317 s  records 79
+  [main_T20 joint sky 180] 248 s  records 79
+  [main_T20 joint sky 192] 186 s  records 79
+  [main_T20 joint sky 183] 240 s  records 79
+  [main_T20 joint sky 188] 240 s  records 79
+  [main_T20 joint sky 179] 292 s  records 79
+  [main_T20 joint sky 189] 262 s  records 79
+[progress] joint 121/200, 1628 s
+  [main_T20 joint sky 206] 196 s  records 79
+  [main_T20 joint sky 205] 212 s  records 79
+  [main_T20 joint sky 178] 365 s  records 79
+  [main_T20 joint sky 187] 322 s  records 79
+  [main_T20 joint sky 204] 240 s  records 79
+  [main_T20 joint sky 213] 233 s  records 79
+[progress] joint 141/200, 1719 s
+  [main_T20 joint sky 208] 280 s  records 79
+  [main_T20 joint sky 214] 264 s  records 79
+  [main_T20 joint sky 202] 322 s  records 79
+  [main_T20 joint sky 227] 204 s  records 79
+  [main_T20 joint sky 219] 237 s  records 79
+  [main_T20 joint sky 224] 222 s  records 79
+  [main_T20 joint sky 216] 260 s  records 79
+  [main_T20 joint sky 231] 197 s  records 79
+  [main_T20 joint sky 237] 243 s  records 79
+[progress] joint 161/200, 1841 s
+  [main_T20 joint sky 230] 289 s  records 79
+  [main_T20 joint sky 243] 224 s  records 79
+  [main_T20 joint sky 221] 334 s  records 79
+  [main_T20 joint sky 228] 315 s  records 79
+  [main_T20 joint sky 245] 229 s  records 79
+  [main_T20 joint sky 235] 298 s  records 79
+  [main_T20 joint sky 250] 244 s  records 79
+[progress] joint 181/200, 1916 s
+  [main_T20 joint sky 247] 268 s  records 79
+  [main_T20 joint sky 246] 284 s  records 79
+  [main_T20 joint sky 249] 262 s  records 79
+  [main_T20 joint sky 273] 207 s  records 79
+  [main_T20 joint sky 272] 217 s  records 79
+  [main_T20 joint sky 268] 242 s  records 79
+  [main_T20 joint sky 264] 255 s  records 79
+  [main_T20 joint sky 260] 276 s  records 79
+  [main_T20 joint sky 275] 244 s  records 79
+  [main_T20 joint sky 274] 254 s  records 79
+  [main_T20 joint sky 287] 180 s  records 79
+  [main_T20 joint sky 289] 181 s  records 79
+  [main_T20 joint sky 291] 172 s  records 79
+  [main_T20 joint sky 271] 280 s  records 79
+  [main_T20 joint sky 295] 162 s  records 79
+  [main_T20 joint sky 290] 202 s  records 79
+  [main_T20 joint sky 269] 309 s  records 79
+  [main_T20 joint sky 294] 192 s  records 79
+  [main_T20 joint sky 293] 198 s  records 79
+[joint] records 15800 skies 200
+TOTAL 2072 s

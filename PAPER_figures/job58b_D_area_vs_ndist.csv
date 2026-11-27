@@ -1,0 +1,259 @@
+series,snr,n_dist,statistic,area90_deg2,area90_min_deg2,area90_max_deg2,islands
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,5,source 0,15.9804,15.9804,15.9804,3572
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,3,source 1,182.531,182.531,182.531,306
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,1,source 2,354.921,354.921,354.921,1
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,3,source 3,5.90892,5.90892,5.90892,1344
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,1,source 4,162.222,162.222,162.222,171
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,1,source 5,426.964,426.964,426.964,96
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,2,source 6,358.336,358.336,358.336,653
+Change 4: (iii) sigma_d < lambda/(1-cos xi),10,6,source 7,14.3597,14.3597,14.3597,1231
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,5,source 0,0.150988,0.150988,0.150988,158
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,3,source 1,18.7221,18.7221,18.7221,134
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,1,source 2,59.8971,59.8971,59.8971,2
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,3,source 3,0.328486,0.328486,0.328486,352
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,1,source 4,17.1681,17.1681,17.1681,88
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,1,source 5,56.0445,56.0445,56.0445,18
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,2,source 6,40.9648,40.9648,40.9648,434
+Change 4: (iii) sigma_d < lambda/(1-cos xi),20,6,source 7,0.281508,0.281508,0.281508,145
+58a step 3: 100 psr at 300 pc,10,0,median over cases,390.303,120.793,609.013,1
+58a step 3: 100 psr at 300 pc,10,1,median over cases,388.335,120.754,608.423,16.5
+58a step 3: 100 psr at 300 pc,10,2,median over cases,378.772,120.754,582.852,594
+58a step 3: 100 psr at 300 pc,10,3,median over cases,378.185,120.533,551.775,652.5
+58a step 3: 100 psr at 300 pc,10,4,median over cases,350.466,117.171,549.609,2280.5
+58a step 3: 100 psr at 300 pc,10,5,median over cases,337.949,117.165,549.608,2577.5
+58a step 3: 100 psr at 300 pc,10,6,median over cases,297.981,116.54,549.401,4168.5
+58a step 3: 100 psr at 300 pc,10,7,median over cases,295.968,114.448,520.141,4529
+58a step 3: 100 psr at 300 pc,10,8,median over cases,261.33,102.253,472.159,4404.5
+58a step 3: 100 psr at 300 pc,10,9,median over cases,249.541,102.259,470.211,4672
+58a step 3: 100 psr at 300 pc,10,10,median over cases,226.049,98.1003,469.702,5010.5
+58a step 3: 100 psr at 300 pc,10,11,median over cases,224.189,83.9628,469.291,5253
+58a step 3: 100 psr at 300 pc,10,12,median over cases,222.959,75.2826,436.309,5362
+58a step 3: 100 psr at 300 pc,10,13,median over cases,218.526,75.2834,436.31,5461
+58a step 3: 100 psr at 300 pc,10,14,median over cases,217.836,59.4103,436.261,5659.5
+58a step 3: 100 psr at 300 pc,10,15,median over cases,199.948,45.8184,436.121,6008.5
+58a step 3: 100 psr at 300 pc,10,16,median over cases,188.275,31.3107,408.23,6098
+58a step 3: 100 psr at 300 pc,10,20,median over cases,146.037,12.9115,406.055,6170.5
+58a step 3: 100 psr at 300 pc,10,25,median over cases,103.756,0.0403005,256.307,6455.5
+58a step 3: 100 psr at 300 pc,10,30,median over cases,73.16,0.00320713,136.793,6009.5
+58a step 3: 100 psr at 300 pc,10,40,median over cases,0.00389775,0.00208216,61.2925,1
+58a step 3: 100 psr at 300 pc,10,50,median over cases,0.00199992,0.00168645,0.00371448,1
+58a step 3: 100 psr at 300 pc,10,60,median over cases,0.00169402,0.0014017,0.00256462,1
+58a step 3: 100 psr at 300 pc,10,80,median over cases,0.00118008,0.00105157,0.00171529,1
+58a step 3: 100 psr at 300 pc,10,100,median over cases,0.000947097,0.000854391,0.00129856,1
+"Change 3: real distances, random subset",10,0,median over cases,353.704,139.079,630.153,1
+"Change 3: real distances, random subset",10,1,median over cases,340.613,139.011,629.959,1259
+"Change 3: real distances, random subset",10,2,median over cases,332.613,139.011,589.361,11288.5
+"Change 3: real distances, random subset",10,3,median over cases,327.265,138.567,551.122,13342.5
+"Change 3: real distances, random subset",10,4,median over cases,311.874,133.313,548.332,35252
+"Change 3: real distances, random subset",10,5,median over cases,305.007,133.301,548.329,37203.5
+"Change 3: real distances, random subset",10,6,median over cases,272.503,132.071,547.955,38959
+"Change 3: real distances, random subset",10,7,median over cases,271.076,128.114,513.206,46577.5
+"Change 3: real distances, random subset",10,8,median over cases,244.123,110.978,454.439,74158.5
+"Change 3: real distances, random subset",10,9,median over cases,233.142,103.315,453.075,74390
+"Change 3: real distances, random subset",10,10,median over cases,217.183,101.31,452.432,74836
+"Change 3: real distances, random subset",10,11,median over cases,215.739,85.7861,451.545,74090
+"Change 3: real distances, random subset",10,12,median over cases,215.062,85.4149,404.781,74708
+"Change 3: real distances, random subset",10,13,median over cases,210.082,84.9981,404.779,78798.5
+"Change 3: real distances, random subset",10,14,median over cases,204.963,70.1183,404.675,79954.5
+"Change 3: real distances, random subset",10,15,median over cases,192.979,56.2644,404.457,80001
+"Change 3: real distances, random subset",10,16,median over cases,173.898,44.868,362.631,84761
+"Change 3: real distances, random subset",10,20,median over cases,136.02,31.0202,359.782,91940
+"Change 3: real distances, random subset",10,25,median over cases,104.558,13.6047,209.349,95305
+"Change 3: real distances, random subset",10,30,median over cases,77.3597,6.85593,91.8554,99564
+"Change 3: real distances, random subset",10,40,median over cases,9.91423,8.00464e-05,60.6439,27748
+"Change 3: real distances, random subset",10,50,median over cases,7.73717e-05,3.6286e-05,11.7885,1
+"Change 3: real distances, random subset",10,60,median over cases,4.42875e-05,2.27444e-05,5.86484e-05,1
+"Change 3: real distances, random subset",10,80,median over cases,2.40423e-05,1.51697e-05,3.39115e-05,1
+"Change 3: real distances, random subset",10,100,median over cases,1.96868e-05,1.33093e-05,2.25849e-05,1
+"Change 3: real distances, nearest first",10,0,median over cases,353.704,139.079,630.153,1
+"Change 3: real distances, nearest first",10,1,median over cases,320.762,127.295,617.206,6
+"Change 3: real distances, nearest first",10,2,median over cases,314.263,115.289,616.182,69.5
+"Change 3: real distances, nearest first",10,4,median over cases,254.183,107.735,608.621,614
+"Change 3: real distances, nearest first",10,8,median over cases,173.467,79.2621,349.141,3349
+"Change 3: real distances, nearest first",10,12,median over cases,124.469,36.9998,329.835,6186
+"Change 3: real distances, nearest first",10,16,median over cases,94.6673,35.2802,294.361,14206.5
+"Change 3: real distances, nearest first",10,20,median over cases,82.0461,28.8738,232.696,15698.5
+"Change 3: real distances, nearest first",10,30,median over cases,32.1244,3.59301,94.9151,17228.5
+"Change 3: real distances, nearest first",10,40,median over cases,0.000570006,0.000409773,26.3179,1
+"Change 3: real distances, nearest first",10,50,median over cases,0.00024572,0.00014128,0.000414384,1
+Change 4: (i) best-timed first,10,0,median over cases,409.234,34.8294,870.359,1
+Change 4: (i) best-timed first,10,1,median over cases,82.5738,4.04166,153.158,48082
+Change 4: (i) best-timed first,10,2,median over cases,18.7143,1.22914,152.839,91512.5
+Change 4: (i) best-timed first,10,3,median over cases,6.39081,0.346597,129.61,35966.5
+Change 4: (i) best-timed first,10,4,median over cases,4.39541,0.243589,129.31,25724
+Change 4: (i) best-timed first,10,5,median over cases,2.25698,0.15007,63.3683,12546
+Change 4: (i) best-timed first,10,6,median over cases,1.30554,0.0790683,48.7171,6877
+Change 4: (i) best-timed first,10,8,median over cases,1.21523,0.0503904,42.1779,6363
+Change 4: (i) best-timed first,10,10,median over cases,0.966694,0.0301114,41.1601,5102.5
+Change 4: (i) best-timed first,10,12,median over cases,0.789006,0.0194034,38.915,4267.5
+Change 4: (i) best-timed first,10,16,median over cases,0.558236,0.00151306,38.549,3069
+Change 4: (i) best-timed first,10,20,median over cases,0.430208,6.86052e-05,38.3076,2315
+Change 4: (i) best-timed first,10,25,median over cases,0.329407,5.50847e-05,37.6055,1799.5
+Change 4: (i) best-timed first,10,30,median over cases,0.246693,4.00109e-05,37.1015,1389
+Change 4: (i) best-timed first,10,40,median over cases,0.0713884,3.35594e-05,36.9158,438
+Change 4: (i) best-timed first,10,50,median over cases,0.0356288,3.2646e-05,36.5886,227
+Change 4: (i) best-timed first,10,60,median over cases,7.05798e-05,3.16061e-05,36.3875,1
+Change 4: (i) best-timed first,10,80,median over cases,4.31531e-05,2.92583e-05,36.3761,1
+Change 4: (i) best-timed first,10,100,median over cases,3.98084e-05,2.87785e-05,36.2108,1
+Change 4: (i) best-timed first,10,135,median over cases,3.85048e-05,2.74986e-05,35.8604,1
+Change 4: (ii) nearest first,10,0,median over cases,409.234,34.8294,870.359,1
+Change 4: (ii) nearest first,10,1,median over cases,407.11,34.8284,870.36,1
+Change 4: (ii) nearest first,10,2,median over cases,396.286,34.4364,862.118,6
+Change 4: (ii) nearest first,10,3,median over cases,164.822,20.8714,422.435,125
+Change 4: (ii) nearest first,10,4,median over cases,164.823,20.874,422.434,126
+Change 4: (ii) nearest first,10,5,median over cases,163.14,20.8744,422.227,167.5
+Change 4: (ii) nearest first,10,6,median over cases,163.108,20.8497,422.219,195.5
+Change 4: (ii) nearest first,10,8,median over cases,162.178,20.8238,420.849,365
+Change 4: (ii) nearest first,10,10,median over cases,162.154,20.8187,420.792,384
+Change 4: (ii) nearest first,10,12,median over cases,161.793,20.8145,420.779,382
+Change 4: (ii) nearest first,10,16,median over cases,139.072,14.5956,419.678,1331.5
+Change 4: (ii) nearest first,10,20,median over cases,136.243,14.5108,415.426,1645
+Change 4: (ii) nearest first,10,25,median over cases,117.166,13.8923,414.304,5401
+Change 4: (ii) nearest first,10,30,median over cases,115.493,13.8568,414.206,5459.5
+Change 4: (ii) nearest first,10,40,median over cases,91.7503,12.6805,405.372,10364.5
+Change 4: (ii) nearest first,10,50,median over cases,58.3178,11.3124,382.188,15764
+Change 4: (ii) nearest first,10,60,median over cases,0.434198,0.0218773,56.1864,2492
+Change 4: (ii) nearest first,10,80,median over cases,0.000151336,6.47478e-05,55.6689,1
+Change 4: (ii) nearest first,10,100,median over cases,9.46962e-05,4.71183e-05,48.0918,1
+Change 4: (ii) nearest first,10,135,median over cases,3.85048e-05,2.74986e-05,35.8604,1
+Change 4: random order,10,0,median over cases,409.234,34.8294,870.359,1
+Change 4: random order,10,1,median over cases,409.203,34.8246,870.167,11.5
+Change 4: random order,10,2,median over cases,409.028,33.5559,870.147,443
+Change 4: random order,10,4,median over cases,339.244,33.5543,867.517,1493.5
+Change 4: random order,10,8,median over cases,294.971,15.3682,865.369,11572.5
+Change 4: random order,10,16,median over cases,233.083,12.7264,836.174,33780
+Change 4: random order,10,30,median over cases,105.811,11.8691,601.064,61052
+Change 4: random order,10,50,median over cases,27.4728,4.49665,248.027,42546
+Change 4: random order,10,80,median over cases,2.70478,5.77486e-05,215.06,12445.5
+Change 4: largest pulsar-term SNR^2 first,10,0,median over cases,409.234,34.8294,870.359,1
+Change 4: largest pulsar-term SNR^2 first,10,1,median over cases,56.5258,4.04166,153.158,76440
+Change 4: largest pulsar-term SNR^2 first,10,2,median over cases,18.7143,1.13032,75.4789,58083
+Change 4: largest pulsar-term SNR^2 first,10,3,median over cases,6.39081,0.346597,63.654,28291
+Change 4: largest pulsar-term SNR^2 first,10,4,median over cases,2.42253,0.18291,48.9725,13555
+Change 4: largest pulsar-term SNR^2 first,10,6,median over cases,1.08617,0.0790683,41.0044,5899
+Change 4: largest pulsar-term SNR^2 first,10,8,median over cases,0.777795,0.0503904,39.1982,4292
+Change 4: largest pulsar-term SNR^2 first,10,12,median over cases,0.605533,0.0126999,37.9174,3396
+Change 4: largest pulsar-term SNR^2 first,10,16,median over cases,0.410997,0.000283623,37.5789,2287
+Change 4: largest pulsar-term SNR^2 first,10,25,median over cases,0.0887121,3.99299e-05,37.0907,528.5
+Change 4: largest pulsar-term SNR^2 first,10,40,median over cases,6.09038e-05,3.08823e-05,36.4054,1
+58a step 3: 100 psr at 300 pc,20,0,median over cases,111.403,51.8553,180.985,1
+58a step 3: 100 psr at 300 pc,20,1,median over cases,78.7871,46.7791,156.784,23
+58a step 3: 100 psr at 300 pc,20,2,median over cases,60.0445,30.3003,90.9164,542.5
+58a step 3: 100 psr at 300 pc,20,3,median over cases,46.8252,21.6927,79.2588,915
+58a step 3: 100 psr at 300 pc,20,4,median over cases,26.8389,12.9534,57.6261,2455
+58a step 3: 100 psr at 300 pc,20,5,median over cases,22.4624,5.09171,36.9496,2713.5
+58a step 3: 100 psr at 300 pc,20,6,median over cases,12.287,2.47485,36.5067,2149.5
+58a step 3: 100 psr at 300 pc,20,7,median over cases,8.45381,2.43628,21.4965,1978
+58a step 3: 100 psr at 300 pc,20,8,median over cases,4.04794,0.602312,17.3525,1333
+58a step 3: 100 psr at 300 pc,20,9,median over cases,1.89948,0.590199,17.3413,745
+58a step 3: 100 psr at 300 pc,20,10,median over cases,1.28876,0.288439,16.1952,535
+58a step 3: 100 psr at 300 pc,20,11,median over cases,0.75633,0.0540141,12.3317,386
+58a step 3: 100 psr at 300 pc,20,12,median over cases,0.516539,0.00709699,12.2581,293.5
+58a step 3: 100 psr at 300 pc,20,13,median over cases,0.194035,0.00273329,9.53478,119.5
+58a step 3: 100 psr at 300 pc,20,14,median over cases,0.154719,0.00152703,3.29352,88
+58a step 3: 100 psr at 300 pc,20,15,median over cases,0.0143512,0.00129206,3.2557,10
+58a step 3: 100 psr at 300 pc,20,16,median over cases,0.00333821,0.00111552,1.39286,3
+58a step 3: 100 psr at 300 pc,20,20,median over cases,0.00127223,0.000881154,0.469874,1
+58a step 3: 100 psr at 300 pc,20,25,median over cases,0.00101829,0.000753645,0.00169589,1
+58a step 3: 100 psr at 300 pc,20,30,median over cases,0.000840213,0.00063359,0.00155218,1
+58a step 3: 100 psr at 300 pc,20,40,median over cases,0.000587921,0.000493287,0.000958278,1
+58a step 3: 100 psr at 300 pc,20,50,median over cases,0.000472475,0.000404626,0.000734532,1
+58a step 3: 100 psr at 300 pc,20,60,median over cases,0.000403998,0.000337961,0.000600458,1
+58a step 3: 100 psr at 300 pc,20,80,median over cases,0.000286676,0.000255852,0.000410761,1
+58a step 3: 100 psr at 300 pc,20,100,median over cases,0.000231454,0.000209101,0.000314414,1
+"Change 3: real distances, random subset",20,0,median over cases,110.654,45.2907,174.433,1
+"Change 3: real distances, random subset",20,1,median over cases,63.0396,39.2449,173.574,946.5
+"Change 3: real distances, random subset",20,2,median over cases,53.0185,22.3191,82.2701,11780.5
+"Change 3: real distances, random subset",20,3,median over cases,41.8256,22.2513,68.5184,15435
+"Change 3: real distances, random subset",20,4,median over cases,21.3214,14.0493,47.6701,69466.5
+"Change 3: real distances, random subset",20,5,median over cases,18.0083,5.64551,33.941,72052.5
+"Change 3: real distances, random subset",20,6,median over cases,9.39947,2.84887,33.5016,30785
+"Change 3: real distances, random subset",20,7,median over cases,5.92594,2.81751,17.7234,34822
+"Change 3: real distances, random subset",20,8,median over cases,3.20801,0.900899,13.2995,27672
+"Change 3: real distances, random subset",20,9,median over cases,1.6868,0.545852,13.2897,14033.5
+"Change 3: real distances, random subset",20,10,median over cases,1.2953,0.378639,12.714,10724
+"Change 3: real distances, random subset",20,11,median over cases,0.968053,0.0924408,8.95575,8713
+"Change 3: real distances, random subset",20,12,median over cases,0.851632,0.0514198,8.88946,7424
+"Change 3: real distances, random subset",20,13,median over cases,0.503603,0.0509053,6.28633,4849
+"Change 3: real distances, random subset",20,14,median over cases,0.45536,0.00301409,3.89241,4904
+"Change 3: real distances, random subset",20,15,median over cases,0.238331,0.000148182,3.89218,2753.5
+"Change 3: real distances, random subset",20,16,median over cases,0.100453,4.5438e-05,2.54956,1340
+"Change 3: real distances, random subset",20,20,median over cases,6.73553e-05,2.91357e-05,0.976265,1
+"Change 3: real distances, random subset",20,25,median over cases,3.35961e-05,1.1488e-05,0.0015346,1
+"Change 3: real distances, random subset",20,30,median over cases,2.10326e-05,1.13106e-05,3.40619e-05,1
+"Change 3: real distances, random subset",20,40,median over cases,1.28609e-05,7.91129e-06,1.95512e-05,1
+"Change 3: real distances, random subset",20,50,median over cases,7.49337e-06,5.65102e-06,1.72214e-05,1
+"Change 3: real distances, random subset",20,60,median over cases,6.70139e-06,4.51414e-06,1.35115e-05,1
+"Change 3: real distances, random subset",20,80,median over cases,4.93504e-06,3.27344e-06,7.43694e-06,1
+"Change 3: real distances, random subset",20,100,median over cases,4.24089e-06,2.94871e-06,5.19097e-06,1
+"Change 3: real distances, nearest first",20,0,median over cases,110.654,45.2907,174.433,1
+"Change 3: real distances, nearest first",20,1,median over cases,75.5669,17.7335,172.102,6
+"Change 3: real distances, nearest first",20,2,median over cases,42.7189,10.1848,130.588,91
+"Change 3: real distances, nearest first",20,4,median over cases,8.60684,4.87808,103.165,285
+"Change 3: real distances, nearest first",20,8,median over cases,2.11436,0.0598398,17.3303,325
+"Change 3: real distances, nearest first",20,12,median over cases,0.042056,0.000891632,8.96615,73.5
+"Change 3: real distances, nearest first",20,16,median over cases,0.00155061,0.000296689,2.09686,1
+"Change 3: real distances, nearest first",20,20,median over cases,0.000446157,0.000234182,0.000779603,1
+"Change 3: real distances, nearest first",20,30,median over cases,0.000165285,0.000122239,0.000287419,1
+"Change 3: real distances, nearest first",20,40,median over cases,9.28243e-05,5.32524e-05,0.000127041,1
+"Change 3: real distances, nearest first",20,50,median over cases,5.71593e-05,3.34976e-05,8.20397e-05,1
+Change 4: (i) best-timed first,20,0,median over cases,82.8989,10.5429,246.267,1
+Change 4: (i) best-timed first,20,1,median over cases,8.10856,0.598959,21.3445,21353.5
+Change 4: (i) best-timed first,20,2,median over cases,0.829962,0.0866602,20.9965,19346.5
+Change 4: (i) best-timed first,20,3,median over cases,0.131263,0.0112764,7.14417,3516
+Change 4: (i) best-timed first,20,4,median over cases,0.0361639,0.00239183,6.88484,994
+Change 4: (i) best-timed first,20,5,median over cases,0.0116202,0.000577194,1.568,299.5
+Change 4: (i) best-timed first,20,6,median over cases,0.00343109,5.79446e-05,0.48437,122.5
+Change 4: (i) best-timed first,20,8,median over cases,0.00146744,1.39408e-05,0.16631,55
+Change 4: (i) best-timed first,20,10,median over cases,0.000180344,1.14735e-05,0.116813,7
+Change 4: (i) best-timed first,20,12,median over cases,1.73523e-05,1.07495e-05,0.0708148,1
+Change 4: (i) best-timed first,20,16,median over cases,1.32019e-05,8.37286e-06,0.0282926,1
+Change 4: (i) best-timed first,20,20,median over cases,1.28969e-05,8.1618e-06,0.00149312,1
+Change 4: (i) best-timed first,20,25,median over cases,1.23405e-05,8.11105e-06,1.7816e-05,1
+Change 4: (i) best-timed first,20,30,median over cases,1.20608e-05,7.91587e-06,1.52159e-05,1
+Change 4: (i) best-timed first,20,40,median over cases,1.15728e-05,7.73818e-06,1.43699e-05,1
+Change 4: (i) best-timed first,20,50,median over cases,1.09226e-05,7.60064e-06,1.39722e-05,1
+Change 4: (i) best-timed first,20,60,median over cases,1.08194e-05,7.44132e-06,1.38387e-05,1
+Change 4: (i) best-timed first,20,80,median over cases,9.91109e-06,6.8333e-06,1.36937e-05,1
+Change 4: (i) best-timed first,20,100,median over cases,8.98553e-06,6.53529e-06,1.33745e-05,1
+Change 4: (i) best-timed first,20,135,median over cases,8.76689e-06,6.22442e-06,1.29512e-05,1
+Change 4: (ii) nearest first,20,0,median over cases,82.8989,10.5429,246.267,1
+Change 4: (ii) nearest first,20,1,median over cases,80.1043,10.5428,246.266,1
+Change 4: (ii) nearest first,20,2,median over cases,55.4171,8.65249,211.858,13.5
+Change 4: (ii) nearest first,20,3,median over cases,12.0432,2.11498,54.3224,81
+Change 4: (ii) nearest first,20,4,median over cases,11.9972,2.11724,54.1937,82
+Change 4: (ii) nearest first,20,5,median over cases,11.963,2.11831,54.105,89
+Change 4: (ii) nearest first,20,6,median over cases,11.2,2.11115,48.8761,118
+Change 4: (ii) nearest first,20,8,median over cases,10.7379,2.06802,48.2778,210
+Change 4: (ii) nearest first,20,10,median over cases,10.6966,2.04054,47.744,215
+Change 4: (ii) nearest first,20,12,median over cases,10.5024,2.0276,45.4802,222.5
+Change 4: (ii) nearest first,20,16,median over cases,3.58476,0.376598,43.1938,623
+Change 4: (ii) nearest first,20,20,median over cases,2.13061,0.26389,41.0303,562.5
+Change 4: (ii) nearest first,20,25,median over cases,0.128751,0.00209664,39.1414,244.5
+Change 4: (ii) nearest first,20,30,median over cases,0.00382527,0.000934947,39.0063,7
+Change 4: (ii) nearest first,20,40,median over cases,0.000620634,0.000334934,27.5335,1
+Change 4: (ii) nearest first,20,50,median over cases,0.000315563,0.000189223,14.0603,1
+Change 4: (ii) nearest first,20,60,median over cases,3.06848e-05,1.39097e-05,0.00128281,1
+Change 4: (ii) nearest first,20,80,median over cases,2.46545e-05,1.24424e-05,5.65909e-05,1
+Change 4: (ii) nearest first,20,100,median over cases,2.01621e-05,1.12604e-05,3.63351e-05,1
+Change 4: (ii) nearest first,20,135,median over cases,8.76689e-06,6.22442e-06,1.29512e-05,1
+Change 4: random order,20,0,median over cases,82.8989,10.5429,246.267,1
+Change 4: random order,20,1,median over cases,82.8629,10.5241,245.356,23
+Change 4: random order,20,2,median over cases,82.495,6.6662,245.323,705
+Change 4: random order,20,4,median over cases,46.1172,6.65979,233.373,1792.5
+Change 4: random order,20,8,median over cases,12.8045,1.02436,225.852,16038.5
+Change 4: random order,20,16,median over cases,6.68863,0.183205,155.734,42376
+Change 4: random order,20,30,median over cases,1.34858,0.00516737,35.6634,15355.5
+Change 4: random order,20,50,median over cases,3.40304e-05,1.29152e-05,1.59249,1
+Change 4: random order,20,80,median over cases,1.53561e-05,8.74799e-06,2.46377e-05,1
+Change 4: largest pulsar-term SNR^2 first,20,0,median over cases,82.8989,10.5429,246.267,1
+Change 4: largest pulsar-term SNR^2 first,20,1,median over cases,5.58526,0.598959,21.3445,25701.5
+Change 4: largest pulsar-term SNR^2 first,20,2,median over cases,0.829962,0.0776637,4.93136,10012.5
+Change 4: largest pulsar-term SNR^2 first,20,3,median over cases,0.131263,0.0112764,1.67237,3516
+Change 4: largest pulsar-term SNR^2 first,20,4,median over cases,0.0226274,0.00239183,0.52013,616
+Change 4: largest pulsar-term SNR^2 first,20,6,median over cases,0.00156591,5.79446e-05,0.161429,44
+Change 4: largest pulsar-term SNR^2 first,20,8,median over cases,4.88776e-05,1.41572e-05,0.0896322,2
+Change 4: largest pulsar-term SNR^2 first,20,12,median over cases,1.41696e-05,1.11386e-05,0.0331652,1
+Change 4: largest pulsar-term SNR^2 first,20,16,median over cases,1.32802e-05,8.93533e-06,0.00330778,1
+Change 4: largest pulsar-term SNR^2 first,20,25,median over cases,1.23983e-05,7.97982e-06,1.54548e-05,1
+Change 4: largest pulsar-term SNR^2 first,20,40,median over cases,1.10187e-05,7.17531e-06,1.4312e-05,1

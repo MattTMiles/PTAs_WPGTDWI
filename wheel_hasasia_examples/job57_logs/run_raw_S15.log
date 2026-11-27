@@ -1,0 +1,96 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 53 s  raw_S15  skies 100-139  kwargs {'marg': False, 'rate': 1.0, 'sens_n': 1.0, 'fine': False, 'priors': 'census', 'cand_bg': 300, 'noskip': True, 'sea_scale': 'fixed', 'sky': 'holodeck', 'T': 15}
+  [raw_S15 stat sky 104] 29 s  records 79
+[progress] stat 1/40, 82 s
+  [raw_S15 stat sky 103] 29 s  records 79
+  [raw_S15 stat sky 108] 29 s  records 79
+  [raw_S15 stat sky 110] 29 s  records 79
+  [raw_S15 stat sky 109] 30 s  records 79
+  [raw_S15 stat sky 111] 32 s  records 79
+  [raw_S15 stat sky 101] 32 s  records 79
+  [raw_S15 stat sky 113] 38 s  records 79
+  [raw_S15 stat sky 100] 40 s  records 79
+  [raw_S15 stat sky 102] 42 s  records 79
+  [raw_S15 stat sky 114] 47 s  records 79
+  [raw_S15 stat sky 107] 57 s  records 79
+  [raw_S15 stat sky 120] 28 s  records 79
+  [raw_S15 stat sky 122] 28 s  records 79
+  [raw_S15 stat sky 118] 58 s  records 79
+  [raw_S15 stat sky 116] 58 s  records 79
+  [raw_S15 stat sky 123] 29 s  records 79
+  [raw_S15 stat sky 121] 29 s  records 79
+  [raw_S15 stat sky 124] 29 s  records 79
+  [raw_S15 stat sky 117] 59 s  records 79
+  [raw_S15 stat sky 105] 60 s  records 79
+[progress] stat 21/40, 114 s
+  [raw_S15 stat sky 125] 29 s  records 79
+  [raw_S15 stat sky 106] 62 s  records 79
+  [raw_S15 stat sky 112] 63 s  records 79
+  [raw_S15 stat sky 115] 63 s  records 79
+  [raw_S15 stat sky 119] 63 s  records 79
+  [raw_S15 stat sky 127] 27 s  records 79
+  [raw_S15 stat sky 128] 27 s  records 79
+  [raw_S15 stat sky 126] 36 s  records 79
+  [raw_S15 stat sky 129] 34 s  records 79
+  [raw_S15 stat sky 130] 32 s  records 79
+  [raw_S15 stat sky 132] 23 s  records 79
+  [raw_S15 stat sky 133] 22 s  records 79
+  [raw_S15 stat sky 137] 22 s  records 79
+  [raw_S15 stat sky 136] 22 s  records 79
+  [raw_S15 stat sky 138] 22 s  records 79
+  [raw_S15 stat sky 131] 25 s  records 79
+  [raw_S15 stat sky 139] 22 s  records 79
+  [raw_S15 stat sky 135] 24 s  records 79
+  [raw_S15 stat sky 134] 24 s  records 79
+[stat] records 3160 skies 40
+  [raw_S15 joint sky 107] 65 s  records 79
+[progress] joint 1/40, 201 s
+  [raw_S15 joint sky 112] 67 s  records 79
+  [raw_S15 joint sky 100] 68 s  records 79
+  [raw_S15 joint sky 113] 68 s  records 79
+  [raw_S15 joint sky 102] 72 s  records 79
+  [raw_S15 joint sky 116] 88 s  records 79
+  [raw_S15 joint sky 119] 90 s  records 79
+  [raw_S15 joint sky 108] 92 s  records 79
+  [raw_S15 joint sky 111] 93 s  records 79
+  [raw_S15 joint sky 114] 94 s  records 79
+  [raw_S15 joint sky 117] 95 s  records 79
+  [raw_S15 joint sky 106] 100 s  records 79
+  [raw_S15 joint sky 109] 102 s  records 79
+  [raw_S15 joint sky 118] 104 s  records 79
+  [raw_S15 joint sky 120] 63 s  records 79
+  [raw_S15 joint sky 115] 138 s  records 79
+  [raw_S15 joint sky 121] 74 s  records 79
+  [raw_S15 joint sky 101] 143 s  records 79
+  [raw_S15 joint sky 110] 148 s  records 79
+  [raw_S15 joint sky 123] 83 s  records 79
+  [raw_S15 joint sky 125] 65 s  records 79
+[progress] joint 21/40, 289 s
+  [raw_S15 joint sky 104] 154 s  records 79
+  [raw_S15 joint sky 105] 155 s  records 79
+  [raw_S15 joint sky 126] 67 s  records 79
+  [raw_S15 joint sky 122] 94 s  records 79
+  [raw_S15 joint sky 132] 64 s  records 79
+  [raw_S15 joint sky 127] 75 s  records 79
+  [raw_S15 joint sky 103] 169 s  records 79
+  [raw_S15 joint sky 131] 76 s  records 79
+  [raw_S15 joint sky 124] 113 s  records 79
+  [raw_S15 joint sky 129] 93 s  records 79
+  [raw_S15 joint sky 130] 93 s  records 79
+  [raw_S15 joint sky 128] 97 s  records 79
+  [raw_S15 joint sky 135] 52 s  records 79
+  [raw_S15 joint sky 136] 54 s  records 79
+  [raw_S15 joint sky 137] 55 s  records 79
+  [raw_S15 joint sky 139] 48 s  records 79
+  [raw_S15 joint sky 133] 95 s  records 79
+  [raw_S15 joint sky 138] 52 s  records 79
+  [raw_S15 joint sky 134] 75 s  records 79
+[joint] records 3160 skies 40
+TOTAL 340 s

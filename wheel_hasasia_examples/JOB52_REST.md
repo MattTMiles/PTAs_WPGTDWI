@@ -1,5 +1,7 @@
 # JOB 52 — Parts 3 to 8
 
+> **Superseded in part (added by Job 55, 2026-11-12).** Constructed skies with the pulsar-term phase defect. `JOB54_DATA.md` supersedes: Part 3 (certification: corrected natural-sky values there), the Part 5 factor for retardation (2.7 → 1.7 on natural skies), every harness-prior row (Part 3 harness table, Part 6 harness arms), and the retardation-off share histogram of Figure 2. Part 4 (bins follow the Rice law), Part 7 (the machine draws angles independently) and Part 8 (Fisher rerun reproduces June) stand.
+
 HEAD at the time of writing: `74cdf93` (branch `MM_playground`, in sync with `origin`). `wheel_hasasia_examples/` **is committed**. All Job 52 files are uncommitted, written 2026-11-11/12.
 
 ## Five-line summary

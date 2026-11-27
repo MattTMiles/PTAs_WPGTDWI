@@ -1,0 +1,9 @@
+PARAMS {'gsmf_phi0_log10': -2.0, 'gsmf_mchar0_log10': 11.4, 'mmb_mamp_log10': 8.6, 'mmb_scatter_dex': 0.3, 'hard_time': 3.0, 'hard_gamma_inner': -1.0} OUT /home/mattm/projects/HSYMT/wheel_hasasia_examples/job56_data/holodeck
+15:55:56 INFO : Adding MMbulge scatter (3.0000e-01) [sam.py:static_binary_density]
+15:55:56 INFO : 	dens bef: (0.00e+00, 9.51e-149, 2.95e-28, 1.27e-04, 5.95e-03, 2.73e-02, 1.69e-01) [sam.py:static_binary_density]
+15:56:06 INFO : Scatter added after 10.269649 sec [sam.py:static_binary_density]
+15:56:06 INFO : 	dens aft: (8.57e-29, 3.33e-13, 1.07e-08, 3.06e-04, 8.65e-03, 3.29e-02, 1.29e-01) [sam.py:static_binary_density]
+15:56:06 INFO : 	mass: 1.30e-01 ==> 1.37e-01 || change = 5.1598e-02 [sam.py:static_binary_density]
+15:56:06 INFO : zeroing out 5.60e+05/7.44e+05 = 7.53e-01 bins stalled from GMT [sam.py:static_binary_density]
+gwb (141, 5, 1000) (141, 5) (4, 141, 5, 1000) 128 s
+saved 5 realisations from 45, 129 s

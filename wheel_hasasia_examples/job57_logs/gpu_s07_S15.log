@@ -1,0 +1,30 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 149 s  s07_S15  skies 100-139  mode gpu2  workers 2  out job57_data/parts_s07_S15
+  [s07_S15 joint sky 121 gpu2] 10 s  records 79  hook 5 s  pool peak 397 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 120 gpu2] 11 s  records 79  hook 5 s  pool peak 396 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 122 gpu2] 6 s  records 79  hook 3 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 123 gpu2] 9 s  records 79  hook 3 s  pool peak 314 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 125 gpu2] 4 s  records 79  hook 2 s  pool peak 234 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 124 gpu2] 8 s  records 79  hook 4 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 127 gpu2] 4 s  records 79  hook 2 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 126 gpu2] 4 s  records 79  hook 2 s  pool peak 428 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 128 gpu2] 4 s  records 79  hook 2 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 129 gpu2] 4 s  records 79  hook 2 s  pool peak 428 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 130 gpu2] 4 s  records 79  hook 2 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 131 gpu2] 4 s  records 79  hook 2 s  pool peak 428 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 132 gpu2] 6 s  records 79  hook 3 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 133 gpu2] 6 s  records 79  hook 3 s  pool peak 428 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 134 gpu2] 4 s  records 79  hook 2 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 135 gpu2] 4 s  records 79  hook 2 s  pool peak 234 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 136 gpu2] 4 s  records 79  hook 2 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 137 gpu2] 4 s  records 79  hook 2 s  pool peak 314 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 138 gpu2] 4 s  records 79  hook 2 s  pool peak 235 MiB  nvidia-smi -1 MiB
+  [s07_S15 joint sky 139 gpu2] 6 s  records 79  hook 3 s  pool peak 428 MiB  nvidia-smi -1 MiB
+DONE 20 skies in 58 s wall = 2.9 s per sky = 1251 skies per hour (2 workers, gpu2)

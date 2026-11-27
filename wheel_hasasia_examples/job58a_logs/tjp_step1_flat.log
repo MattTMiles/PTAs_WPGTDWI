@@ -1,0 +1,32 @@
+flat place 0: 32s
+flat place 1: 48s
+flat place 2: 64s
+flat place 3: 87s
+flat place 4: 106s
+flat place 5: 140s
+flat place 6: 184s
+flat place 7: 240s
+flat place 8: 281s
+flat place 9: 340s
+flat place 10: 392s
+flat place 11: 439s
+flat place 12: 475s
+flat place 13: 519s
+flat place 14: 579s
+flat place 15: 612s
+flat place 16: 660s
+flat place 17: 701s
+flat place 18: 742s
+flat place 19: 793s
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job58a_tjp_step1.py:221: RuntimeWarning: All-NaN slice encountered
+  print("     peak area sr:", " ".join(f"{x:.2e}" for x in np.nanmedian(r["peak_area_sr"][b], 0)[:17]))
+flat physical SNR 10: f_patch median: 1.00e+00 2.05e-01 3.31e-02 5.91e-03 1.10e-03 2.13e-04 4.38e-05 1.25e-05 5.60e-06 5.07e-06 4.89e-06 5.01e-06 4.95e-06 4.95e-06 4.95e-06 4.83e-06 4.89e-06
+     torus N-ball: 1.00e+00 2.01e-01 3.18e-02 5.55e-03 1.01e-03 1.90e-04 3.63e-05 7.01e-06 1.37e-06 2.69e-07 5.32e-08 1.06e-08 2.11e-09 4.21e-10 8.45e-11 1.70e-11 3.43e-12
+     islands: 1 150 4161 1504 447 108 28 10 4 4 4 4 4 4 4 4 4
+     peak area sr: nan nan 4.85e-07 3.53e-07 2.92e-07 3.10e-07 3.19e-07 2.98e-07 2.84e-07 3.04e-07 3.00e-07 3.00e-07 3.02e-07 2.97e-07 2.90e-07 2.89e-07 2.99e-07
+flat physical SNR 20: f_patch median: 1.00e+00 1.44e-01 1.62e-02 2.02e-03 2.64e-04 3.46e-05 6.53e-06 2.98e-06 2.32e-06 2.44e-06 2.44e-06 2.44e-06 2.44e-06 2.44e-06 2.44e-06 2.38e-06 2.44e-06
+     torus N-ball: 1.00e+00 1.42e-01 1.59e-02 1.96e-03 2.53e-04 3.36e-05 4.54e-06 6.20e-07 8.55e-08 1.19e-08 1.66e-09 2.33e-10 3.29e-11 4.66e-12 6.60e-13 9.39e-14 1.34e-14
+     islands: 1 150 4150 1050 219 38 9 5 4 4 4 4 4 4 4 4 4
+     peak area sr: nan nan 2.43e-07 1.77e-07 1.46e-07 1.55e-07 1.59e-07 1.49e-07 1.42e-07 1.52e-07 1.50e-07 1.50e-07 1.51e-07 1.48e-07 1.45e-07 1.44e-07 1.49e-07
+torus MC SNR 10: 2.05e-01 3.31e-02 5.89e-03 1.10e-03 2.14e-04 4.15e-05 | ball: 2.01e-01 3.18e-02 5.55e-03 1.01e-03 1.90e-04 3.63e-05
+torus MC SNR 20: 1.44e-01 1.62e-02 2.03e-03 2.60e-04 3.56e-05 5.20e-06 | ball: 1.42e-01 1.59e-02 1.96e-03 2.53e-04 3.36e-05 4.54e-06

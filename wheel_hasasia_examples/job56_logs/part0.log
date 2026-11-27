@@ -1,0 +1,14 @@
+
+notebook: A_NG15 = 6.40e-15, RATE_RESIDUAL = 2.47, T_OBS = 30 yr, F_BEND = 2.0e-09; presentation-sky A_GWB = 6.104e-15
+free spectrum on disk: freqs (30,) grid (10000,) density (1, 30, 10000) ; first freqs nHz [ 1.98  3.95  5.93  7.91  9.88 11.86] ; span 16.029777268872294 yr
+
+fit_A over the 20 natural skies (seeds 5100-5119): median 6.324e-15, 16-84% 6.129e-15-6.571e-15; reference frequency 1/yr, fitted over bins with 2 nHz <= f < 10 nHz; sources per sky 18624
+
+ f [nHz] | simulated h_c median [16-84%] (30-yr bin) | NG15 power law A=2.4e-15, gamma=13/3 | ratio | A=6.4e-15 f^-2/3 | NG15 free spectrum (HD) nearest bin: f, h_c median [16-84%] | ratio to free-spectrum median
+  1.78 | 3.89e-14 [3.84e-14, 4.07e-14] | 1.63e-14 | 2.38 | 4.36e-14 | 1.98 nHz: 1.76e-13 [3.22e-14, 9.66e-13] | 0.22
+  3.90 | 2.59e-14 [2.51e-14, 2.78e-14] | 9.70e-15 | 2.67 | 2.59e-14 | 3.95 nHz: 7.63e-14 [2.83e-16, 1.50e-12] | 0.34
+  6.01 | 1.93e-14 [1.82e-14, 2.15e-14] | 7.27e-15 | 2.66 | 1.94e-14 | 5.93 nHz: 2.79e-13 [2.21e-14, 3.43e-12] | 0.07
+ 10.23 | 1.26e-14 [1.16e-14, 1.36e-14] | 5.10e-15 | 2.48 | 1.36e-14 | 9.88 nHz: 8.22e-13 [8.27e-14, 8.16e-12] | 0.02
+ 19.74 | 7.06e-15 [5.33e-15, 8.61e-15] | 3.29e-15 | 2.15 | 8.77e-15 | 19.77 nHz: 1.86e-12 [1.61e-13, 2.15e-11] | 0.00
+
+ratio fit_A / 2.4e-15 = 2.64 in strain = 6.9 in power (= number of sources at fixed masses); RATE_RESIDUAL alone is x2.47 in number

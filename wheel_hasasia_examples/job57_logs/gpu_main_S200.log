@@ -1,0 +1,20 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 88 s  main_S200  skies 100-109  mode gpu2  workers 2  out job57_data/parts_main_S200
+  [main_S200 joint sky 101 gpu2] 12 s  records 79  hook 6 s  pool peak 1112 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 100 gpu2] 12 s  records 79  hook 6 s  pool peak 1113 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 102 gpu2] 10 s  records 79  hook 5 s  pool peak 1335 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 103 gpu2] 11 s  records 79  hook 6 s  pool peak 1336 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 104 gpu2] 9 s  records 79  hook 4 s  pool peak 1335 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 105 gpu2] 11 s  records 79  hook 6 s  pool peak 1336 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 106 gpu2] 10 s  records 79  hook 5 s  pool peak 1335 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 107 gpu2] 11 s  records 79  hook 5 s  pool peak 1336 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 108 gpu2] 9 s  records 79  hook 4 s  pool peak 1335 MiB  nvidia-smi -1 MiB
+  [main_S200 joint sky 109 gpu2] 11 s  records 79  hook 5 s  pool peak 1336 MiB  nvidia-smi -1 MiB
+DONE 10 skies in 56 s wall = 5.6 s per sky = 647 skies per hour (2 workers, gpu2)

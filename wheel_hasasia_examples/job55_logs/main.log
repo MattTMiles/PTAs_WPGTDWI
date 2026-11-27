@@ -1,0 +1,114 @@
+200 natural populations, 15800 pulsars; classes K>=60 13255, K>=600 4638; prior only 0.0065 / 0.0007 / 0.0002
+
+== binaries per sky detectable against the background
+   old pool      arr_bg >= 3    : mean 4.66 per sky (10th-90th percentile 2-7; min 0, max 10); above 15 nHz: 0.89 per sky (0.19 of them); frequency 10/50/90% [ 6.3 12.1 16.4] nHz
+   old pool      arr_bg_opt >= 3: mean 10.15 per sky (10th-90th percentile 6-14; min 3, max 19); above 15 nHz: 0.89 per sky (0.09 of them); frequency 10/50/90% [ 5.6 10.3 14.7] nHz
+   old pool      candidates per sky 1300
+   enlarged pool arr_bg >= 3    : mean 12.15 per sky (10th-90th percentile 9-16; min 5, max 21); above 15 nHz: 8.28 per sky (0.68 of them); frequency 10/50/90% [ 9.4 18.5 27. ] nHz
+   enlarged pool arr_bg_opt >= 3: mean 29.73 per sky (10th-90th percentile 23-36; min 19, max 47); above 15 nHz: 17.68 per sky (0.59 of them); frequency 10/50/90% [ 8.4 16.7 25.6] nHz
+   enlarged pool candidates per sky 1494
+
+== fraction right: all / K>=60 / K>=600 [95% interval, populations resampled] | right per sky of 79
+   enlarged reference           x1   N=  1: 0.008 [0.007, 0.010] / 0.001 [0.001, 0.002] / 0.000 [0.000, 0.001] | 0.67
+   enlarged reference           x1   N=  2: 0.011 [0.010, 0.013] / 0.002 [0.002, 0.003] / 0.001 [0.000, 0.001] | 0.90
+   enlarged reference           x1   N=  3: 0.013 [0.011, 0.015] / 0.002 [0.001, 0.003] / 0.000 [0.000, 0.001] | 1.04
+   enlarged reference           x1   N=  5: 0.020 [0.018, 0.022] / 0.004 [0.003, 0.005] / 0.000 [0.000, 0.001] | 1.55
+   enlarged reference           x1   N=  7: 0.025 [0.022, 0.027] / 0.007 [0.006, 0.009] / 0.002 [0.001, 0.003] | 1.97
+   enlarged reference           x1   N= 12: 0.041 [0.038, 0.044] / 0.014 [0.012, 0.016] / 0.004 [0.002, 0.005] | 3.23
+   enlarged reference           x1   N= 13: 0.044 [0.041, 0.048] / 0.016 [0.014, 0.019] / 0.004 [0.003, 0.006] | 3.51
+   enlarged reference           x1   N= 20: 0.069 [0.064, 0.073] / 0.032 [0.029, 0.035] / 0.009 [0.007, 0.012] | 5.43
+   enlarged reference           x1   N= 30: 0.098 [0.092, 0.103] / 0.054 [0.049, 0.058] / 0.016 [0.012, 0.019] | 7.71
+   enlarged reference           x1   N= 60: 0.178 [0.171, 0.187] / 0.122 [0.115, 0.130] / 0.041 [0.035, 0.048] | 14.10
+   enlarged reference           x1   N=100: 0.260 [0.250, 0.269] / 0.195 [0.186, 0.204] / 0.075 [0.068, 0.084] | 20.52
+   enlarged reference           x1   N=300: 0.475 [0.464, 0.485] / 0.410 [0.398, 0.422] / 0.217 [0.203, 0.231] | 37.52
+   enlarged reference           x1   N=all: 0.597 [0.586, 0.606] / 0.541 [0.529, 0.551] / 0.326 [0.310, 0.341] | 47.13
+   enlarged reference           x10  N= 12: 0.048 [0.044, 0.051] / 0.018 [0.016, 0.020] / 0.004 [0.002, 0.005] | 3.75
+   enlarged reference           x10  N= 30: 0.114 [0.108, 0.120] / 0.066 [0.060, 0.071] / 0.020 [0.016, 0.025] | 9.04
+   enlarged reference           x10  N=all: 0.626 [0.616, 0.637] / 0.574 [0.562, 0.585] / 0.355 [0.339, 0.371] | 49.48
+   enlarged reference           zero N= 12: 0.048 [0.044, 0.051] / 0.018 [0.016, 0.021] / 0.004 [0.003, 0.006] | 3.76
+   enlarged reference           zero N= 30: 0.114 [0.108, 0.120] / 0.065 [0.060, 0.071] / 0.020 [0.016, 0.024] | 9.04
+   enlarged reference           zero N=all: 0.626 [0.616, 0.637] / 0.573 [0.561, 0.584] / 0.356 [0.340, 0.372] | 49.47
+   enlarged earth_terms_removed x1   N=  1: 0.009 [0.008, 0.011] / 0.001 [0.001, 0.002] / 0.000 [0.000, 0.001] | 0.71
+   enlarged earth_terms_removed x1   N=  2: 0.015 [0.013, 0.017] / 0.003 [0.002, 0.004] / 0.001 [0.000, 0.002] | 1.17
+   enlarged earth_terms_removed x1   N=  3: 0.018 [0.016, 0.020] / 0.004 [0.003, 0.005] / 0.001 [0.000, 0.002] | 1.42
+   enlarged earth_terms_removed x1   N=  5: 0.032 [0.029, 0.035] / 0.010 [0.008, 0.012] / 0.002 [0.001, 0.004] | 2.52
+   enlarged earth_terms_removed x1   N=  7: 0.045 [0.041, 0.049] / 0.016 [0.014, 0.019] / 0.003 [0.002, 0.005] | 3.55
+   enlarged earth_terms_removed x1   N= 12: 0.086 [0.080, 0.091] / 0.044 [0.039, 0.049] / 0.010 [0.007, 0.014] | 6.76
+   enlarged earth_terms_removed x1   N= 13: 0.095 [0.089, 0.101] / 0.050 [0.046, 0.055] / 0.013 [0.010, 0.016] | 7.48
+   enlarged earth_terms_removed x1   N= 20: 0.157 [0.148, 0.166] / 0.101 [0.094, 0.109] / 0.032 [0.026, 0.037] | 12.38
+   enlarged earth_terms_removed x1   N= 30: 0.234 [0.224, 0.244] / 0.170 [0.160, 0.180] / 0.067 [0.059, 0.075] | 18.50
+   enlarged earth_terms_removed x1   N= 60: 0.408 [0.397, 0.420] / 0.342 [0.330, 0.354] / 0.161 [0.149, 0.173] | 32.27
+   enlarged earth_terms_removed x1   N=100: 0.552 [0.539, 0.564] / 0.491 [0.478, 0.504] / 0.277 [0.262, 0.291] | 43.59
+   enlarged earth_terms_removed x1   N=300: 0.787 [0.778, 0.796] / 0.752 [0.742, 0.762] / 0.547 [0.530, 0.564] | 62.20
+   enlarged earth_terms_removed x1   N=all: 0.878 [0.871, 0.884] / 0.855 [0.847, 0.863] / 0.699 [0.683, 0.715] | 69.33
+   old      reference           x1   N=  1: 0.009 [0.008, 0.010] / 0.001 [0.001, 0.002] / 0.000 [0.000, 0.000] | 0.72
+   old      reference           x1   N=  2: 0.012 [0.010, 0.013] / 0.002 [0.001, 0.003] / 0.000 [0.000, 0.000] | 0.92
+   old      reference           x1   N=  3: 0.015 [0.013, 0.017] / 0.003 [0.003, 0.004] / 0.000 [0.000, 0.001] | 1.20
+   old      reference           x1   N=  5: 0.022 [0.019, 0.024] / 0.005 [0.004, 0.007] / 0.001 [0.000, 0.002] | 1.72
+   old      reference           x1   N=  7: 0.028 [0.025, 0.030] / 0.008 [0.007, 0.009] / 0.001 [0.000, 0.002] | 2.19
+   old      reference           x1   N= 12: 0.041 [0.037, 0.044] / 0.014 [0.012, 0.017] / 0.002 [0.001, 0.004] | 3.20
+   old      reference           x1   N= 13: 0.043 [0.040, 0.046] / 0.015 [0.013, 0.018] / 0.004 [0.002, 0.006] | 3.40
+   old      reference           x1   N= 20: 0.056 [0.052, 0.060] / 0.024 [0.021, 0.027] / 0.007 [0.004, 0.009] | 4.38
+   old      reference           x1   N= 30: 0.072 [0.067, 0.077] / 0.036 [0.032, 0.040] / 0.010 [0.007, 0.014] | 5.69
+   old      reference           x1   N= 60: 0.098 [0.093, 0.103] / 0.055 [0.051, 0.060] / 0.017 [0.013, 0.021] | 7.72
+   old      reference           x1   N=100: 0.119 [0.112, 0.126] / 0.074 [0.068, 0.080] / 0.026 [0.021, 0.030] | 9.41
+   old      reference           x1   N=300: 0.174 [0.166, 0.182] / 0.122 [0.115, 0.129] / 0.048 [0.042, 0.055] | 13.73
+   old      reference           x1   N=all: 0.238 [0.229, 0.247] / 0.180 [0.172, 0.188] / 0.082 [0.074, 0.090] | 18.77
+   old      reference           x10  N=  7: 0.027 [0.025, 0.030] / 0.007 [0.006, 0.009] / 0.001 [0.000, 0.002] | 2.16
+   old      reference           x10  N= 12: 0.042 [0.039, 0.045] / 0.015 [0.013, 0.018] / 0.003 [0.002, 0.005] | 3.31
+   old      reference           x10  N= 30: 0.073 [0.068, 0.078] / 0.038 [0.034, 0.041] / 0.012 [0.009, 0.016] | 5.75
+   old      reference           x10  N=all: 0.241 [0.232, 0.250] / 0.183 [0.175, 0.192] / 0.085 [0.077, 0.093] | 19.03
+   old      reference           zero N=  7: 0.027 [0.025, 0.030] / 0.007 [0.006, 0.009] / 0.001 [0.000, 0.002] | 2.16
+   old      reference           zero N= 12: 0.042 [0.039, 0.046] / 0.015 [0.013, 0.018] / 0.003 [0.001, 0.005] | 3.34
+   old      reference           zero N= 30: 0.073 [0.068, 0.077] / 0.037 [0.034, 0.041] / 0.012 [0.009, 0.015] | 5.73
+   old      reference           zero N=all: 0.241 [0.233, 0.251] / 0.183 [0.175, 0.192] / 0.086 [0.078, 0.094] | 19.06
+   old      earth_terms_removed x1   N=  1: 0.010 [0.008, 0.011] / 0.001 [0.001, 0.002] / 0.001 [0.000, 0.002] | 0.77
+   old      earth_terms_removed x1   N=  2: 0.015 [0.013, 0.017] / 0.003 [0.002, 0.004] / 0.001 [0.000, 0.001] | 1.20
+   old      earth_terms_removed x1   N=  3: 0.020 [0.017, 0.022] / 0.003 [0.002, 0.004] / 0.001 [0.000, 0.002] | 1.57
+   old      earth_terms_removed x1   N=  5: 0.034 [0.031, 0.038] / 0.011 [0.009, 0.013] / 0.004 [0.002, 0.005] | 2.71
+   old      earth_terms_removed x1   N=  7: 0.047 [0.043, 0.051] / 0.018 [0.015, 0.021] / 0.005 [0.003, 0.007] | 3.69
+   old      earth_terms_removed x1   N= 12: 0.079 [0.074, 0.084] / 0.041 [0.037, 0.045] / 0.010 [0.008, 0.013] | 6.21
+   old      earth_terms_removed x1   N= 13: 0.083 [0.078, 0.089] / 0.045 [0.041, 0.049] / 0.015 [0.012, 0.018] | 6.58
+   old      earth_terms_removed x1   N= 20: 0.117 [0.111, 0.124] / 0.070 [0.065, 0.076] / 0.022 [0.017, 0.026] | 9.28
+   old      earth_terms_removed x1   N= 30: 0.152 [0.145, 0.161] / 0.101 [0.095, 0.108] / 0.036 [0.030, 0.042] | 12.05
+   old      earth_terms_removed x1   N= 60: 0.219 [0.209, 0.229] / 0.161 [0.152, 0.171] / 0.066 [0.058, 0.074] | 17.29
+   old      earth_terms_removed x1   N=100: 0.271 [0.260, 0.282] / 0.210 [0.199, 0.220] / 0.096 [0.086, 0.105] | 21.40
+   old      earth_terms_removed x1   N=300: 0.382 [0.370, 0.395] / 0.319 [0.306, 0.332] / 0.166 [0.153, 0.179] | 30.19
+   old      earth_terms_removed x1   N=all: 0.492 [0.480, 0.506] / 0.434 [0.421, 0.448] / 0.249 [0.235, 0.264] | 38.89
+wrote talk_data/curve_full_detectable.csv: 66 rows
+
+   enlarged pool: Earth frequency of the top 12 by arr_bg_opt 10/50/90% [ 9.5 17.3 25.9] nHz (7.7 of 12 above 15 nHz); top 30: [ 8.4 16.7 25.6] (17.8 of 30)
+   beta_unmod, N = 12 pairs, 10/50/90%: old pool [0.0082 0.0549 0.1798]; enlarged [0.0055 0.0599 0.2333]; K of the N = 12 known set (finest tooth) median: 2189 -> 3302
+
+== certification (Job 52 Part 3 gate, unchanged: train even skies, held out odd)
+   enlarged pool, ref, N=12: no 0.90 catalogue (best smoothed train purity 0.754; ungated 3.1 right per sky)
+   enlarged pool, ref, N=13: no 0.90 catalogue (best smoothed train purity 0.798; ungated 3.4 right per sky)
+   enlarged pool, ref, N=30: 1.30 [1.08, 1.51] pulsars per sky at purity 0.923 [0.875, 0.967] (ungated 7.4 right per sky); of the catalogue K<3 0.62, K>=60 0.08
+   enlarged pool, ref, N=all: 40.44 [39.29, 41.62] pulsars per sky at purity 0.890 [0.880, 0.899] (ungated 46.9 right per sky); of the catalogue K<3 0.05, K>=60 0.74
+   enlarged pool, A, N=12: 1.34 [1.14, 1.53] pulsars per sky at purity 0.963 [0.926, 0.992] (ungated 6.8 right per sky); of the catalogue K<3 0.68, K>=60 0.04
+   enlarged pool, A, N=13: 1.38 [1.17, 1.60] pulsars per sky at purity 0.964 [0.929, 0.992] (ungated 7.5 right per sky); of the catalogue K<3 0.67, K>=60 0.05
+   enlarged pool, A, N=30: 5.85 [5.27, 6.47] pulsars per sky at purity 0.937 [0.915, 0.958] (ungated 18.2 right per sky); of the catalogue K<3 0.25, K>=60 0.37
+   enlarged pool, A, N=all: 76.31 [75.97, 76.63] pulsars per sky at purity 0.901 [0.892, 0.909] (ungated 69.3 right per sky); of the catalogue K<3 0.03, K>=60 0.83
+   old pool, ref, N=12: no 0.90 catalogue (best smoothed train purity 0.737; ungated 3.0 right per sky)
+   old pool, ref, N=13: no 0.90 catalogue (best smoothed train purity 0.770; ungated 3.1 right per sky)
+   old pool, ref, N=30: no 0.90 catalogue (best smoothed train purity 0.859; ungated 5.6 right per sky)
+   old pool, ref, N=all: 5.27 [4.75, 5.80] pulsars per sky at purity 0.882 [0.853, 0.909] (ungated 18.4 right per sky); of the catalogue K<3 0.27, K>=60 0.38
+   old pool, A, N=12: 0.67 [0.51, 0.84] pulsars per sky at purity 0.910 [0.838, 0.980] (ungated 5.9 right per sky); of the catalogue K<3 0.85, K>=60 0.01
+   old pool, A, N=13: 1.11 [0.89, 1.33] pulsars per sky at purity 0.910 [0.849, 0.964] (ungated 6.3 right per sky); of the catalogue K<3 0.79, K>=60 0.05
+   old pool, A, N=30: 2.64 [2.27, 3.03] pulsars per sky at purity 0.898 [0.861, 0.931] (ungated 11.4 right per sky); of the catalogue K<3 0.45, K>=60 0.20
+   old pool, A, N=all: 25.38 [24.08, 26.64] pulsars per sky at purity 0.887 [0.873, 0.901] (ungated 38.0 right per sky); of the catalogue K<3 0.07, K>=60 0.67
+
+== ladder, N = 30, enlarged pool
+   sea_first      1: 1.000 [1.000, 1.000] | K>=60 1.000 | of 80: 80.0 | known binaries + timing noise only (quiet sky, no retardation)
+   sea_first      2: 0.996 [0.994, 0.997] | K>=60 0.995 | of 80: 79.7 | add the sea
+   sea_first      3: 0.361 [0.346, 0.376] | K>=60 0.310 | of 80: 28.9 | add every other binary (no retardation anywhere)
+   sea_first      4: 0.098 [0.092, 0.103] | K>=60 0.054 | of 80: 7.8 | add retardation (the reference)
+   sea_first      5: 0.114 [0.108, 0.120] | K>=60 0.066 | of 80: 9.2 | step 4 with timing x10 better
+   sea_first      6: 0.114 [0.108, 0.120] | K>=60 0.065 | of 80: 9.1 | step 4 with timing noise / 1e6
+   binaries_first 1: 1.000 [1.000, 1.000] | K>=60 1.000 | of 80: 80.0 | known binaries + timing noise only (quiet sky, no retardation)
+   binaries_first 2: 0.387 [0.372, 0.403] | K>=60 0.337 | of 80: 31.0 | add every other binary (no sea, no retardation)
+   binaries_first 3: 0.361 [0.346, 0.376] | K>=60 0.310 | of 80: 28.9 | add the sea
+   binaries_first 4: 0.098 [0.092, 0.103] | K>=60 0.054 | of 80: 7.8 | add retardation (the reference)
+   binaries_first 5: 0.114 [0.108, 0.120] | K>=60 0.066 | of 80: 9.2 | step 4 with timing x10 better
+   binaries_first 6: 0.114 [0.108, 0.120] | K>=60 0.065 | of 80: 9.1 | step 4 with timing noise / 1e6
+wrote talk_data/ladder_N30.csv

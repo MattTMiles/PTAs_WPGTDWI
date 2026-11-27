@@ -1,0 +1,10 @@
+
+holodeck, 200 skies: fit_A (1/yr, fitted 2-10 nHz, 30-yr bins) median 3.068e-15 [16-84%: 2.854e-15, 3.280e-15]; discrete sources per sky 141000; removed by the CW upper limit per sky 0.44 (max 4)
+hand-built natural, 40 skies: fit_A median 6.315e-15; count scale to match holodeck: k = (A_holo/A_nat)^2 = 0.2360 (RATE_RESIDUAL 2.47 -> 0.583)
+
+ f [nHz] (45-yr bin) | holodeck h_c median [16-84%] | NG15 power law 2.4e-15, gamma 13/3 | holodeck / power law | NG15 free spectrum (HD) nearest bin
+  1.76 | 2.05e-14 [1.97e-14, 2.18e-14] | 1.65e-14 | 1.24
+  3.87 | 1.23e-14 [1.12e-14, 1.42e-14] | 9.74e-15 | 1.26
+  5.99 | 8.83e-15 [7.84e-15, 1.08e-14] | 7.29e-15 | 1.21
+ 10.21 | 5.46e-15 [4.51e-15, 7.36e-15] | 5.11e-15 | 1.07
+ 20.07 | 2.73e-15 [2.08e-15, 4.21e-15] | 3.25e-15 | 0.84

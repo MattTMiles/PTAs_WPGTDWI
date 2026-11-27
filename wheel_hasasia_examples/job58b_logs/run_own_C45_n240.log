@@ -1,0 +1,50 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 76 s  own_C45_n240  skies 100-139  workers 2  pulsars 240  sum nfac^2 45.9
+  [own_C45_n240 sky 100] stat 8 s  joint 12 s  records 240
+  [own_C45_n240 sky 101] stat 8 s  joint 13 s  records 240
+  [own_C45_n240 sky 103] stat 8 s  joint 11 s  records 240
+  [own_C45_n240 sky 102] stat 9 s  joint 12 s  records 240
+  [own_C45_n240 sky 104] stat 8 s  joint 10 s  records 240
+  [own_C45_n240 sky 105] stat 8 s  joint 11 s  records 240
+  [own_C45_n240 sky 106] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 107] stat 8 s  joint 10 s  records 240
+  [own_C45_n240 sky 108] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 109] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 110] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 111] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 112] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 113] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 114] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 115] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 116] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 117] stat 8 s  joint 11 s  records 240
+  [own_C45_n240 sky 118] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 119] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 120] stat 8 s  joint 10 s  records 240
+  [own_C45_n240 sky 121] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 122] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 123] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 124] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 125] stat 8 s  joint 10 s  records 240
+  [own_C45_n240 sky 126] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 127] stat 8 s  joint 11 s  records 240
+  [own_C45_n240 sky 128] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 129] stat 7 s  joint 9 s  records 240
+  [own_C45_n240 sky 130] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 131] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 132] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 133] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 134] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 135] stat 8 s  joint 10 s  records 240
+  [own_C45_n240 sky 136] stat 7 s  joint 10 s  records 240
+  [own_C45_n240 sky 137] stat 7 s  joint 11 s  records 240
+  [own_C45_n240 sky 138] stat 8 s  joint 11 s  records 240
+  [own_C45_n240 sky 139] stat 9 s  joint 12 s  records 240
+DONE 40 skies in 366 s

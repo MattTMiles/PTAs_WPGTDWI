@@ -1,0 +1,141 @@
+================ A2: noise each pulsar gets ================
+   own noise: per 14 days [ns] min 23, 10% 194, median 387, 90% 871, max 3524; from own par file 88, given the median 47; equivalent number of 100-ns pulsars 45.9
+   100 ns for all: per 14 days [ns] min 100, 10% 100, median 100, 90% 100, max 100; from own par file 0, given the median 0; equivalent number of 100-ns pulsars 135.0
+
+================ A3: fraction of pulsars with the right distance (within 0.25 pc), holodeck skies ================
+   own noise, 45 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 5 (10-90% 2-7), optimal 8; candidates 694
+      12 binaries known          timing x1      : 0.074 [0.070, 0.078]  =  10.0 of 135
+      12 binaries known          timing x10     : 0.134 [0.126, 0.143]  =  18.2 of 135
+      12 binaries known          timing perfect : 0.140 [0.131, 0.149]  =  19.0 of 135
+      detectable set (strict)    timing x1      : 0.039 [0.035, 0.043]  =   5.3 of 135
+      detectable set (strict)    timing x10     : 0.058 [0.052, 0.064]  =   7.8 of 135
+      detectable set (strict)    timing perfect : 0.058 [0.052, 0.064]  =   7.9 of 135
+      detectable set (optimal)   timing x1      : 0.058 [0.053, 0.063]  =   7.9 of 135
+      detectable set (optimal)   timing x10     : 0.100 [0.091, 0.109]  =  13.5 of 135
+      detectable set (optimal)   timing perfect : 0.105 [0.095, 0.114]  =  14.1 of 135
+      every candidate            timing x1      : 0.446 [0.435, 0.457]  =  60.2 of 135
+      every candidate            timing x10     : 0.681 [0.667, 0.693]  =  91.9 of 135
+      every candidate            timing perfect : 0.696 [0.682, 0.709]  =  93.9 of 135
+      12 known, Earth terms removed        : 0.130 [0.123, 0.138]
+      12 known, retardation off            : 0.092 [0.086, 0.097]
+   own noise, 20 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 1 (10-90% 0-3), optimal 3; candidates 413
+      12 binaries known          timing x1      : 0.034 [0.032, 0.037]  =   4.6 of 135
+      detectable set (strict)    timing x1      : 0.017 [0.015, 0.018]  =   2.3 of 135
+      detectable set (optimal)   timing x1      : 0.021 [0.019, 0.023]  =   2.8 of 135
+      every candidate            timing x1      : 0.106 [0.102, 0.110]  =  14.3 of 135
+      12 known, Earth terms removed        : 0.053 [0.050, 0.056]
+      12 known, retardation off            : 0.039 [0.037, 0.042]
+   own noise, 15 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 1 (10-90% 0-2), optimal 2; candidates 361
+      12 binaries known          timing x1      : 0.029 [0.027, 0.030]  =   3.9 of 135
+      detectable set (strict)    timing x1      : 0.015 [0.014, 0.016]  =   2.0 of 135
+      detectable set (optimal)   timing x1      : 0.017 [0.016, 0.019]  =   2.3 of 135
+      every candidate            timing x1      : 0.063 [0.060, 0.066]  =   8.5 of 135
+      12 known, Earth terms removed        : 0.041 [0.039, 0.043]
+      12 known, retardation off            : 0.031 [0.029, 0.033]
+   100 ns for all, 45 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 11 (10-90% 7-14), optimal 19; candidates 730
+      12 binaries known          timing x1      : 0.132 [0.125, 0.139]  =  17.8 of 135
+      12 binaries known          timing x10     : 0.176 [0.166, 0.186]  =  23.8 of 135
+      12 binaries known          timing perfect : 0.177 [0.167, 0.187]  =  23.9 of 135
+      detectable set (strict)    timing x1      : 0.126 [0.116, 0.135]  =  16.9 of 135
+      detectable set (strict)    timing x10     : 0.168 [0.155, 0.181]  =  22.7 of 135
+      detectable set (strict)    timing perfect : 0.168 [0.155, 0.181]  =  22.7 of 135
+      detectable set (optimal)   timing x1      : 0.209 [0.197, 0.222]  =  28.2 of 135
+      detectable set (optimal)   timing x10     : 0.291 [0.275, 0.308]  =  39.3 of 135
+      detectable set (optimal)   timing perfect : 0.292 [0.275, 0.308]  =  39.4 of 135
+      every candidate            timing x1      : 0.780 [0.770, 0.789]  = 105.3 of 135
+      every candidate            timing x10     : 0.845 [0.836, 0.854]  = 114.1 of 135
+      every candidate            timing perfect : 0.846 [0.837, 0.855]  = 114.2 of 135
+      12 known, Earth terms removed        : 0.251 [0.238, 0.264]
+      12 known, retardation off            : 0.213 [0.199, 0.227]
+   100 ns for all, 20 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 4 (10-90% 2-6), optimal 8; candidates 442
+      12 binaries known          timing x1      : 0.048 [0.045, 0.051]  =   6.5 of 135
+      detectable set (strict)    timing x1      : 0.026 [0.024, 0.028]  =   3.5 of 135
+      detectable set (optimal)   timing x1      : 0.038 [0.035, 0.041]  =   5.2 of 135
+      every candidate            timing x1      : 0.232 [0.224, 0.240]  =  31.3 of 135
+      12 known, Earth terms removed        : 0.087 [0.082, 0.092]
+      12 known, retardation off            : 0.068 [0.064, 0.073]
+   100 ns for all, 15 yr (200 skies, 135 pulsars per sky): prior only 0.012 [0.012, 0.013]; detectable binaries per sky: strict median 3 (10-90% 1-5), optimal 6; candidates 388
+      12 binaries known          timing x1      : 0.036 [0.034, 0.038]  =   4.9 of 135
+      detectable set (strict)    timing x1      : 0.019 [0.017, 0.021]  =   2.5 of 135
+      detectable set (optimal)   timing x1      : 0.026 [0.024, 0.028]  =   3.5 of 135
+      every candidate            timing x1      : 0.121 [0.116, 0.127]  =  16.4 of 135
+      12 known, Earth terms removed        : 0.060 [0.056, 0.063]
+      12 known, retardation off            : 0.048 [0.045, 0.051]
+   wrote PAPER_figures/job58b_A3_headline.csv (70 rows)
+
+================ A3: the 90%-pure catalogue (gate on the margin; threshold from even skies, tested on odd skies) ================
+   own noise, 45 yr, 12 binaries known, timing x1:  1.43 per sky, purity 1.000 [1.000, 1.000]; make-up by K: K < 3 0.94, 3-10 0.05, 10-60 0.01, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.67, 3-10 0.13, 10-60 0.17, > 60 0.03 (right without the gate: 9.7 per sky)
+        who is in it: J0437-4715 96/100, J2222-0137 19/100, J1744-1134 13/100, J1909-3744 10/100, J1713+0747 1/100, J0613-0200 1/100, J1730-2304 1/100, J0030+0451 1/100, J2124-3358 1/100
+   own noise, 45 yr, 12 binaries known, timing x10:  3.88 per sky, purity 0.912 [0.883, 0.940]; make-up by K: K < 3 0.56, 3-10 0.17, 10-60 0.21, > 60 0.06; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.25, 3-10 0.14, 10-60 0.18, > 60 0.43 (right without the gate: 17.8 per sky)
+   own noise, 45 yr, detectable set (strict), timing x1: none (best train purity 0.855)
+   own noise, 45 yr, detectable set (strict), timing x10:  0.70 per sky, purity 1.000 [1.000, 1.000]; make-up by K: K < 3 0.97, 3-10 0.01, 10-60 0.01, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.93, 3-10 0.03, 10-60 0.04, > 60 0.00 (right without the gate: 7.7 per sky)
+   own noise, 45 yr, detectable set (optimal), timing x1:  0.72 per sky, purity 1.000 [1.000, 1.000]; make-up by K: K < 3 0.99, 3-10 0.01, 10-60 0.00, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.97, 3-10 0.00, 10-60 0.03, > 60 0.00 (right without the gate: 7.6 per sky)
+   own noise, 45 yr, detectable set (optimal), timing x10:  2.44 per sky, purity 0.955 [0.928, 0.981]; make-up by K: K < 3 0.68, 3-10 0.11, 10-60 0.16, > 60 0.05; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.40, 3-10 0.16, 10-60 0.15, > 60 0.29 (right without the gate: 13.2 per sky)
+   own noise, 45 yr, every candidate, timing x1: 33.25 per sky, purity 0.911 [0.899, 0.921]; make-up by K: K < 3 0.94, 3-10 0.05, 10-60 0.01, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.03, 3-10 0.03, 10-60 0.07, > 60 0.87 (right without the gate: 59.7 per sky)
+   own noise, 45 yr, every candidate, timing x10: 81.08 per sky, purity 0.906 [0.897, 0.914]; make-up by K: K < 3 0.90, 3-10 0.09, 10-60 0.01, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.01, 3-10 0.01, 10-60 0.03, > 60 0.94 (right without the gate: 91.7 per sky)
+   own noise, 20 yr, 12 binaries known, timing x1: none (best train purity 0.814)
+   own noise, 20 yr, detectable set (strict), timing x1: none (best train purity 0.668)
+   own noise, 20 yr, detectable set (optimal), timing x1: none (best train purity 0.762)
+   own noise, 20 yr, every candidate, timing x1:  2.57 per sky, purity 0.938 [0.906, 0.967]; make-up by K: K < 3 0.99, 3-10 0.00, 10-60 0.00, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.38, 3-10 0.12, 10-60 0.21, > 60 0.29 (right without the gate: 14.6 per sky)
+   own noise, 15 yr, 12 binaries known, timing x1: none (best train purity 0.775)
+   own noise, 15 yr, detectable set (strict), timing x1: none (best train purity 0.576)
+   own noise, 15 yr, detectable set (optimal), timing x1: none (best train purity 0.683)
+   own noise, 15 yr, every candidate, timing x1: none (best train purity 0.888)
+   100 ns for all, 45 yr, 12 binaries known, timing x1:  3.61 per sky, purity 0.925 [0.895, 0.951]; make-up by K: K < 3 0.53, 3-10 0.18, 10-60 0.23, > 60 0.06; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.27, 3-10 0.15, 10-60 0.20, > 60 0.38 (right without the gate: 17.6 per sky)
+        who is in it: J0437-4715 96/100, J2222-0137 55/100, J1744-1134 34/100, J1909-3744 21/100, J0030+0451 19/100, J0636-3044 13/100, J1630+3734 10/100, J0711-6830 9/100, J2145-0750 9/100, J1737-0811 8/100, J1730-2304 7/100, J0605+3757 7/100
+   100 ns for all, 45 yr, 12 binaries known, timing x10:  5.54 per sky, purity 0.924 [0.902, 0.944]; make-up by K: K < 3 0.43, 3-10 0.17, 10-60 0.28, > 60 0.11; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.18, 3-10 0.13, 10-60 0.19, > 60 0.50 (right without the gate: 23.7 per sky)
+   100 ns for all, 45 yr, detectable set (strict), timing x1:  3.98 per sky, purity 0.902 [0.868, 0.934]; make-up by K: K < 3 0.50, 3-10 0.19, 10-60 0.24, > 60 0.08; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.24, 3-10 0.13, 10-60 0.20, > 60 0.43 (right without the gate: 16.8 per sky)
+   100 ns for all, 45 yr, detectable set (strict), timing x10:  6.11 per sky, purity 0.920 [0.902, 0.938]; make-up by K: K < 3 0.39, 3-10 0.17, 10-60 0.28, > 60 0.16; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.16, 3-10 0.11, 10-60 0.16, > 60 0.57 (right without the gate: 23.0 per sky)
+   100 ns for all, 45 yr, detectable set (optimal), timing x1:  8.56 per sky, purity 0.887 [0.868, 0.905]; make-up by K: K < 3 0.39, 3-10 0.19, 10-60 0.28, > 60 0.14; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.11, 3-10 0.08, 10-60 0.16, > 60 0.64 (right without the gate: 28.0 per sky)
+   100 ns for all, 45 yr, detectable set (optimal), timing x10: 17.02 per sky, purity 0.907 [0.889, 0.923]; make-up by K: K < 3 0.27, 3-10 0.18, 10-60 0.35, > 60 0.20; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.06, 3-10 0.05, 10-60 0.11, > 60 0.78 (right without the gate: 38.6 per sky)
+   100 ns for all, 45 yr, every candidate, timing x1: 105.79 per sky, purity 0.896 [0.887, 0.904]; make-up by K: K < 3 0.87, 3-10 0.11, 10-60 0.01, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.01, 3-10 0.01, 10-60 0.03, > 60 0.95 (right without the gate: 104.6 per sky)
+   100 ns for all, 45 yr, every candidate, timing x10: 122.83 per sky, purity 0.892 [0.881, 0.901]; make-up by K: K < 3 0.86, 3-10 0.12, 10-60 0.02, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.01, 3-10 0.01, 10-60 0.02, > 60 0.96 (right without the gate: 113.2 per sky)
+   100 ns for all, 20 yr, 12 binaries known, timing x1: none (best train purity 0.829)
+   100 ns for all, 20 yr, detectable set (strict), timing x1: none (best train purity 0.739)
+   100 ns for all, 20 yr, detectable set (optimal), timing x1: none (best train purity 0.792)
+   100 ns for all, 20 yr, every candidate, timing x1:  8.46 per sky, purity 0.916 [0.897, 0.935]; make-up by K: K < 3 0.94, 3-10 0.06, 10-60 0.00, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.12, 3-10 0.07, 10-60 0.15, > 60 0.66 (right without the gate: 31.4 per sky)
+   100 ns for all, 15 yr, 12 binaries known, timing x1: none (best train purity 0.762)
+   100 ns for all, 15 yr, detectable set (strict), timing x1: none (best train purity 0.711)
+   100 ns for all, 15 yr, detectable set (optimal), timing x1: none (best train purity 0.759)
+   100 ns for all, 15 yr, every candidate, timing x1:  2.52 per sky, purity 0.925 [0.891, 0.956]; make-up by K: K < 3 0.98, 3-10 0.02, 10-60 0.00, > 60 0.00; by the pulsar's K at 10 nHz, 90 deg: K < 3 0.38, 3-10 0.14, 10-60 0.12, > 60 0.36 (right without the gate: 16.1 per sky)
+   wrote PAPER_figures/job58b_A3_certification.csv (32 rows)
+
+================ A3: the running tally out of 135 (12 binaries known) ================
+   own noise       background_first : 105.2 -> 46.7 -> 12.4 -> 10.0 -> 18.2 -> 19.0 -> 4.6 -> 3.9
+   own noise       binaries_first   : 105.2 -> 13.5 -> 12.4 -> 10.0 -> 18.2 -> 19.0 -> 4.6 -> 3.9
+   100 ns for all  background_first : 132.9 -> 117.7 -> 28.8 -> 17.8 -> 23.8 -> 23.9 -> 6.5 -> 4.9
+   100 ns for all  binaries_first   : 132.9 -> 30.5 -> 28.8 -> 17.8 -> 23.8 -> 23.9 -> 6.5 -> 4.9
+   wrote PAPER_figures/job58b_A3_running_tally.csv (32 rows)
+
+================ A4: by pulsar (12 binaries known, 45 yr, timing x1) ================
+   wrote PAPER_figures/job58b_A4_by_pulsar.csv (135 rows)
+   J0437-4715 | 157.0 | 0.11 | 1 | 0.7 | 88 | own | 1.00 | 0.96 | 0.99 | 0.96
+   J2222-0137 | 268.6 | 0.97 | 1 | 6.0 | 299 | own | 0.69 | 0.19 | 0.84 | 0.55
+   J1909-3744 | 1154.0 | 3.00 | 1 | 18.5 | 51 | own | 0.58 | 0.10 | 0.59 | 0.21
+   J1744-1134 | 389.6 | 3.68 | 2 | 22.7 | 85 | own | 0.57 | 0.13 | 0.69 | 0.34
+   J0030+0451 | 328.9 | 5.41 | 1 | 33.4 | 549 | own | 0.28 | 0.01 | 0.62 | 0.19
+   J1713+0747 | 1136.4 | 12.91 | 1 | 79.7 | 33 | own | 0.31 | 0.01 | 0.30 | 0.04
+   J2145-0750 | 623.8 | 13.56 | 1 | 83.7 | 196 | own | 0.29 | 0.00 | 0.40 | 0.09
+   J1730-2304 | 480.8 | 13.88 | 1 | 85.7 | 281 | own | 0.29 | 0.01 | 0.40 | 0.07
+   J1022+1001 | 721.0 | 17.78 | 1 | 109.8 | 236 | own | 0.29 | 0.00 | 0.39 | 0.04
+   J0636-3044 | 237.2 | 19.40 | 2 | 119.8 | 516 | own | 0.14 | 0.00 | 0.40 | 0.13
+   J2124-3358 | 463.2 | 19.74 | 2 | 121.9 | 323 | own | 0.18 | 0.01 | 0.38 | 0.06
+   J0711-6830 | 106.2 | 21.24 | 4 | 131.2 | 262 | own | 0.23 | 0.00 | 0.37 | 0.09
+   J1518+4904 | 808.4 | 21.51 | 1 | 132.8 | 387 | median | 0.17 | 0.00 | 0.34 | 0.03
+   J1630+3734 | 88.4 | 25.88 | 3 | 159.8 | 387 | median | 0.17 | 0.00 | 0.40 | 0.10
+   J1012+5307 | 877.2 | 30.82 | 1 | 190.3 | 387 | median | 0.09 | 0.00 | 0.28 | 0.02
+   J1231-1411 | 499.6 | 38.19 | 3 | 235.8 | 459 | own | 0.10 | 0.00 | 0.20 | 0.02
+   J1600-3053 | 1388.9 | 38.61 | 1 | 238.4 | 183 | own | 0.15 | 0.00 | 0.19 | 0.01
+   J1024-0719 | 990.1 | 39.27 | 1 | 242.5 | 268 | own | 0.14 | 0.00 | 0.21 | 0.04
+   J1737-0811 | 205.5 | 41.10 | 4 | 253.8 | 1019 | own | 0.03 | 0.00 | 0.34 | 0.08
+   J0605+3757 | 214.8 | 42.96 | 4 | 265.3 | 387 | median | 0.15 | 0.00 | 0.29 | 0.07
+   J2241-5236 | 1041.7 | 43.48 | 1 | 268.5 | 23 | own | 0.18 | 0.00 | 0.17 | 0.01
+   J1745-0952 | 226.0 | 45.20 | 4 | 279.1 | 387 | median | 0.15 | 0.00 | 0.26 | 0.05
+   J0613-0200 | 1000.0 | 50.13 | 1 | 309.6 | 181 | own | 0.10 | 0.01 | 0.18 | 0.02
+   J1614-2230 | 769.2 | 53.51 | 1 | 330.5 | 193 | own | 0.16 | 0.00 | 0.25 | 0.02
+   J0751+1807 | 1176.5 | 55.49 | 1 | 342.7 | 767 | own | 0.06 | 0.00 | 0.17 | 0.00
+   K < 3         :   1 pulsars; mean fraction right own 1.000, certified 0.960; 100 ns right 0.990, certified 0.960
+   3 <= K < 10   :   1 pulsars; mean fraction right own 0.690, certified 0.190; 100 ns right 0.840, certified 0.550
+   10 <= K < 60  :   3 pulsars; mean fraction right own 0.477, certified 0.080; 100 ns right 0.633, certified 0.247
+   60 <= K < 600 :  28 pulsars; mean fraction right own 0.140, certified 0.001; 100 ns right 0.268, certified 0.042
+   K >= 600      : 102 pulsars; mean fraction right own 0.030, certified 0.000; 100 ns right 0.065, certified 0.002

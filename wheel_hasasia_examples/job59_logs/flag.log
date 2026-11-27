@@ -1,0 +1,12 @@
+rows 135; par files with CHI2R 88; MeerKAT refits flagged (CHI2R > 2): 16
+flagged: J0437-4715 (145.4, rule 1), J1909-3744 (32.3, rule 1), J1804-2858 (7.9, rule 4), J1125-6014 (5.6, rule 1), J1125-5825 (4.8, rule 4), J1017-7156 (4.7, rule 1), J1431-5740 (4.0, rule 4), J1802-2124 (3.5, rule 4), J1600-3053 (2.8, rule 1), J1045-4509 (2.6, rule 4), J1643-1224 (2.5, rule 1), J2145-0750 (2.3, rule 1), J1022+1001 (2.3, rule 1), J1744-1134 (2.3, rule 2), J1843-1113 (2.2, rule 3), J1652-4838 (2.0, rule 2)
+
+30th tightest prior: 68.8 pc.  Flagged pulsars among the 30 tightest:
+   J0437-4715 | 1 | 1 | 145.41 | 0.11 | 33.25 | 0.11 | 1 | prior comes from the checked table: unchanged
+   J1909-3744 | 3 | 1 | 32.31 | 3.00 | 108.30 | 3.00 | 3 | prior comes from the checked table: unchanged
+   J1744-1134 | 4 | 2 | 2.26 | 3.68 | 5.53 | 4.51 | 4 | inflated par error 5.5 pc is no longer tighter than the table (4.5 pc): rule 2 would fall back to the table
+   J2145-0750 | 7 | 1 | 2.30 | 13.56 | 30.80 | 13.56 | 7 | prior comes from the checked table: unchanged
+   J1022+1001 | 9 | 1 | 2.29 | 17.78 | 60.74 | 17.78 | 9 | prior comes from the checked table: unchanged
+   J1600-3053 | 17 | 1 | 2.83 | 38.61 | 300.58 | 38.61 | 17 | prior comes from the checked table: unchanged
+   J1652-4838 | 27 | 2 | 2.03 | 64.58 | 93.29 | 93.29 | 33 | prior comes from the par file
+   J1045-4509 | 29 | 4 | 2.61 | 67.74 |  | 67.74 | 29 | prior comes from the dispersion measure: unchanged

@@ -1,0 +1,3 @@
+wrote talk_data/sources_strain.csv: 1553 rows (198 with version-B signal-to-noise >= 1 at some n_ph; 1500 loudest by strain in 2-35 nHz; 145 in both); frequency range 2.00-34.96 nHz
+check, 2-30 nHz, version B, signal-to-noise >= 3: in the file 11 at n_ph = 0 and 17 with all phased; in the full sky 11 and 17; Job 54's table: 11 and 17
+rows above 15.9 nHz: 104; the 11 detectable at n_ph = 0 sit at [3.7, 8.5, 13.7, 15.9, 19.4, 20.7, 22.3, 23.8, 26.1, 26.8, 26.9] nHz; in 30-35 nHz with SNR >= 3: 1

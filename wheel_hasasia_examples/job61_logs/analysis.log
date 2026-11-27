@@ -1,0 +1,154 @@
+runs: {45: (200, 27000), 30: (200, 27000), 20: (200, 27000), 15: (200, 27000)}
+
+================ Part 1: headline ================
+   45 yr t1   detectable set (SNR ≥ 3)    : known 5 (2-7)  right 0.064 [0.057, 0.071] =   8.6  certified/sky p=0.1   1.72 (right 0.965, claimed 0.979)  p=0.01   0.98 (right 0.995, claimed 0.998)
+   45 yr t1   detectable set at SNR ≥ 5   : known 1 (0-3)  right 0.024 [0.022, 0.027] =   3.3  certified/sky p=0.1   1.03 (right 0.976, claimed 0.985)  p=0.01   0.54 (right 0.991, claimed 0.998)
+   45 yr t1   1 loudest                   : known 1 (1-1)  right 0.017 [0.016, 0.018] =   2.2  certified/sky p=0.1   0.94 (right 0.974, claimed 0.983)  p=0.01   0.49 (right 0.990, claimed 0.997)
+   45 yr t1   3 loudest                   : known 3 (3-3)  right 0.035 [0.033, 0.037] =   4.7  certified/sky p=0.1   1.17 (right 0.991, claimed 0.984)  p=0.01   0.75 (right 1.000, claimed 0.998)
+   45 yr t1   7 loudest                   : known 7 (7-7)  right 0.087 [0.081, 0.093] =  11.7  certified/sky p=0.1   1.91 (right 0.976, claimed 0.980)  p=0.01   1.12 (right 1.000, claimed 0.998)
+   45 yr t1   12 loudest                  : known 12 (12-12)  right 0.160 [0.151, 0.168] =  21.5  certified/sky p=0.1   3.45 (right 0.974, claimed 0.974)  p=0.01   1.69 (right 1.000, claimed 0.998)
+   45 yr t1   30 loudest                  : known 30 (30-30)  right 0.349 [0.336, 0.362] =  47.1  certified/sky p=0.1  13.63 (right 0.975, claimed 0.971)  p=0.01   5.62 (right 1.000, claimed 0.998)
+   45 yr t1   100 loudest                 : known 100 (100-100)  right 0.631 [0.617, 0.646] =  85.2  certified/sky p=0.1  46.91 (right 0.980, claimed 0.979)  p=0.01  25.41 (right 0.997, claimed 0.998)
+   45 yr t1   every candidate             : known 730 (698-759)  right 0.823 [0.813, 0.833] = 111.1  certified/sky p=0.1  84.60 (right 0.987, claimed 0.987)  p=0.01  60.02 (right 0.999, claimed 0.998)
+   45 yr      prior alone: right 0.012 [0.012, 0.013]; certified by the prior alone per sky: p=0.1 1.00, p=0.01 0.00
+   45 yr t10  detectable set (SNR ≥ 3)    : known 5 (2-7)  right 0.085 [0.076, 0.095] =  11.5  certified/sky p=0.1   2.42 (right 0.975, claimed 0.982)  p=0.01   1.50 (right 0.997, claimed 0.999)
+   45 yr t10  detectable set at SNR ≥ 5   : known 1 (0-3)  right 0.027 [0.024, 0.031] =   3.7  certified/sky p=0.1   1.15 (right 0.969, claimed 0.984)  p=0.01   0.58 (right 0.991, claimed 0.999)
+   45 yr t10  1 loudest                   : known 1 (1-1)  right 0.016 [0.015, 0.017] =   2.2  certified/sky p=0.1   0.95 (right 0.968, claimed 0.984)  p=0.01   0.53 (right 0.991, claimed 0.998)
+   45 yr t10  3 loudest                   : known 3 (3-3)  right 0.041 [0.039, 0.044] =   5.6  certified/sky p=0.1   1.33 (right 0.985, claimed 0.987)  p=0.01   0.93 (right 1.000, claimed 0.999)
+   45 yr t10  7 loudest                   : known 7 (7-7)  right 0.121 [0.114, 0.128] =  16.3  certified/sky p=0.1   2.98 (right 0.978, claimed 0.978)  p=0.01   1.74 (right 0.994, claimed 0.999)
+   45 yr t10  12 loudest                  : known 12 (12-12)  right 0.221 [0.209, 0.233] =  29.8  certified/sky p=0.1   7.03 (right 0.967, claimed 0.974)  p=0.01   3.45 (right 0.997, claimed 0.998)
+   45 yr t10  30 loudest                  : known 30 (30-30)  right 0.454 [0.437, 0.471] =  61.3  certified/sky p=0.1  25.79 (right 0.972, claimed 0.976)  p=0.01  13.03 (right 0.998, claimed 0.998)
+   45 yr t10  100 loudest                 : known 100 (100-100)  right 0.722 [0.708, 0.736] =  97.4  certified/sky p=0.1  66.11 (right 0.983, claimed 0.984)  p=0.01  43.06 (right 0.999, claimed 0.998)
+   45 yr t10  every candidate             : known 730 (698-759)  right 0.876 [0.867, 0.884] = 118.2  certified/sky p=0.1  99.36 (right 0.991, claimed 0.991)  p=0.01  78.56 (right 0.999, claimed 0.999)
+   45 yr tinf detectable set (SNR ≥ 3)    : known 5 (2-7)  right 0.086 [0.077, 0.095] =  11.6  certified/sky p=0.1   2.48 (right 0.966, claimed 0.981)  p=0.01   1.53 (right 0.997, claimed 0.999)
+   45 yr tinf detectable set at SNR ≥ 5   : known 1 (0-3)  right 0.027 [0.024, 0.030] =   3.7  certified/sky p=0.1   1.16 (right 0.970, claimed 0.984)  p=0.01   0.58 (right 0.991, claimed 0.999)
+   45 yr tinf 1 loudest                   : known 1 (1-1)  right 0.017 [0.016, 0.018] =   2.3  certified/sky p=0.1   0.95 (right 0.968, claimed 0.984)  p=0.01   0.53 (right 0.991, claimed 0.998)
+   45 yr tinf 3 loudest                   : known 3 (3-3)  right 0.042 [0.039, 0.044] =   5.6  certified/sky p=0.1   1.33 (right 0.985, claimed 0.987)  p=0.01   0.92 (right 1.000, claimed 0.999)
+   45 yr tinf 7 loudest                   : known 7 (7-7)  right 0.123 [0.115, 0.130] =  16.6  certified/sky p=0.1   2.97 (right 0.978, claimed 0.979)  p=0.01   1.77 (right 0.994, claimed 0.999)
+   45 yr tinf 12 loudest                  : known 12 (12-12)  right 0.223 [0.211, 0.235] =  30.1  certified/sky p=0.1   7.19 (right 0.967, claimed 0.974)  p=0.01   3.56 (right 0.999, claimed 0.998)
+   45 yr tinf 30 loudest                  : known 30 (30-30)  right 0.457 [0.440, 0.473] =  61.6  certified/sky p=0.1  26.11 (right 0.973, claimed 0.976)  p=0.01  13.31 (right 0.998, claimed 0.998)
+   45 yr tinf 100 loudest                 : known 100 (100-100)  right 0.724 [0.710, 0.739] =  97.8  certified/sky p=0.1  66.45 (right 0.983, claimed 0.984)  p=0.01  43.31 (right 0.999, claimed 0.998)
+   45 yr tinf every candidate             : known 730 (698-759)  right 0.876 [0.867, 0.885] = 118.3  certified/sky p=0.1  99.55 (right 0.991, claimed 0.991)  p=0.01  78.81 (right 0.999, claimed 0.999)
+   30 yr t1   detectable set (SNR ≥ 3)    : known 3 (1-5)  right 0.032 [0.029, 0.035] =   4.3  certified/sky p=0.1   1.09 (right 0.972, claimed 0.984)  p=0.01   0.65 (right 0.992, claimed 0.998)
+   30 yr t1   detectable set at SNR ≥ 5   : known 1 (0-2)  right 0.018 [0.016, 0.020] =   2.4  certified/sky p=0.1   0.96 (right 0.990, claimed 0.982)  p=0.01   0.31 (right 1.000, claimed 0.998)
+   30 yr t1   1 loudest                   : known 1 (1-1)  right 0.017 [0.015, 0.018] =   2.2  certified/sky p=0.1   0.92 (right 0.978, claimed 0.986)  p=0.01   0.47 (right 1.000, claimed 0.997)
+   30 yr t1   3 loudest                   : known 3 (3-3)  right 0.028 [0.026, 0.030] =   3.8  certified/sky p=0.1   1.03 (right 0.976, claimed 0.985)  p=0.01   0.69 (right 0.993, claimed 0.998)
+   30 yr t1   7 loudest                   : known 7 (7-7)  right 0.063 [0.059, 0.066] =   8.4  certified/sky p=0.1   1.35 (right 0.985, claimed 0.982)  p=0.01   0.86 (right 0.994, claimed 0.998)
+   30 yr t1   12 loudest                  : known 12 (12-12)  right 0.102 [0.096, 0.108] =  13.7  certified/sky p=0.1   1.89 (right 0.981, claimed 0.978)  p=0.01   1.06 (right 0.991, claimed 0.998)
+   30 yr t1   30 loudest                  : known 30 (30-30)  right 0.208 [0.198, 0.218] =  28.0  certified/sky p=0.1   4.54 (right 0.967, claimed 0.970)  p=0.01   1.93 (right 0.995, claimed 0.998)
+   30 yr t1   100 loudest                 : known 100 (100-100)  right 0.378 [0.365, 0.391] =  51.0  certified/sky p=0.1  14.35 (right 0.972, claimed 0.970)  p=0.01   5.52 (right 0.999, claimed 0.997)
+   30 yr t1   every candidate             : known 559 (532-582)  right 0.521 [0.507, 0.535] =  70.3  certified/sky p=0.1  29.45 (right 0.977, claimed 0.974)  p=0.01  13.16 (right 0.998, claimed 0.997)
+   30 yr      prior alone: right 0.012 [0.012, 0.013]; certified by the prior alone per sky: p=0.1 1.00, p=0.01 0.00
+   20 yr t1   detectable set (SNR ≥ 3)    : known 2 (0-3)  right 0.020 [0.019, 0.022] =   2.7  certified/sky p=0.1   0.97 (right 0.985, claimed 0.984)  p=0.01   0.46 (right 0.989, claimed 0.997)
+   20 yr t1   detectable set at SNR ≥ 5   : known 0 (0-1)  right 0.015 [0.014, 0.016] =   2.0  certified/sky p=0.1   0.99 (right 0.975, claimed 0.980)  p=0.01   0.20 (right 0.974, claimed 0.997)
+   20 yr t1   1 loudest                   : known 1 (1-1)  right 0.016 [0.015, 0.017] =   2.1  certified/sky p=0.1   0.96 (right 0.974, claimed 0.982)  p=0.01   0.45 (right 0.989, claimed 0.996)
+   20 yr t1   3 loudest                   : known 3 (3-3)  right 0.024 [0.022, 0.026] =   3.2  certified/sky p=0.1   0.95 (right 0.989, claimed 0.987)  p=0.01   0.59 (right 1.000, claimed 0.997)
+   20 yr t1   7 loudest                   : known 7 (7-7)  right 0.043 [0.040, 0.046] =   5.8  certified/sky p=0.1   1.12 (right 0.991, claimed 0.983)  p=0.01   0.69 (right 1.000, claimed 0.998)
+   20 yr t1   12 loudest                  : known 12 (12-12)  right 0.067 [0.063, 0.071] =   9.0  certified/sky p=0.1   1.29 (right 0.992, claimed 0.983)  p=0.01   0.81 (right 1.000, claimed 0.998)
+   20 yr t1   30 loudest                  : known 30 (30-30)  right 0.119 [0.113, 0.125] =  16.0  certified/sky p=0.1   1.97 (right 0.980, claimed 0.976)  p=0.01   1.01 (right 1.000, claimed 0.998)
+   20 yr t1   100 loudest                 : known 100 (100-100)  right 0.207 [0.198, 0.216] =  28.0  certified/sky p=0.1   4.16 (right 0.966, claimed 0.969)  p=0.01   1.64 (right 1.000, claimed 0.998)
+   20 yr t1   every candidate             : known 442 (425-462)  right 0.287 [0.277, 0.297] =  38.7  certified/sky p=0.1   7.74 (right 0.967, claimed 0.966)  p=0.01   2.71 (right 0.998, claimed 0.997)
+   20 yr      prior alone: right 0.012 [0.012, 0.013]; certified by the prior alone per sky: p=0.1 1.00, p=0.01 0.00
+   15 yr t1   detectable set (SNR ≥ 3)    : known 1 (0-2)  right 0.017 [0.015, 0.018] =   2.2  certified/sky p=0.1   0.98 (right 0.954, claimed 0.981)  p=0.01   0.34 (right 0.985, claimed 0.997)
+   15 yr t1   detectable set at SNR ≥ 5   : known 0 (0-1)  right 0.014 [0.013, 0.015] =   1.8  certified/sky p=0.1   0.99 (right 0.965, claimed 0.980)  p=0.01   0.10 (right 1.000, claimed 0.997)
+   15 yr t1   1 loudest                   : known 1 (1-1)  right 0.014 [0.013, 0.015] =   1.9  certified/sky p=0.1   0.97 (right 0.943, claimed 0.982)  p=0.01   0.41 (right 0.988, claimed 0.995)
+   15 yr t1   3 loudest                   : known 3 (3-3)  right 0.022 [0.020, 0.024] =   2.9  certified/sky p=0.1   0.96 (right 0.964, claimed 0.983)  p=0.01   0.47 (right 0.989, claimed 0.997)
+   15 yr t1   7 loudest                   : known 7 (7-7)  right 0.036 [0.034, 0.039] =   4.9  certified/sky p=0.1   1.04 (right 0.986, claimed 0.982)  p=0.01   0.56 (right 0.991, claimed 0.997)
+   15 yr t1   12 loudest                  : known 12 (12-12)  right 0.049 [0.046, 0.052] =   6.6  certified/sky p=0.1   1.15 (right 0.983, claimed 0.983)  p=0.01   0.68 (right 0.993, claimed 0.997)
+   15 yr t1   30 loudest                  : known 30 (30-30)  right 0.077 [0.073, 0.082] =  10.4  certified/sky p=0.1   1.31 (right 0.985, claimed 0.981)  p=0.01   0.81 (right 1.000, claimed 0.998)
+   15 yr t1   100 loudest                 : known 100 (100-100)  right 0.124 [0.118, 0.130] =  16.7  certified/sky p=0.1   1.96 (right 0.964, claimed 0.974)  p=0.01   0.97 (right 0.995, claimed 0.998)
+   15 yr t1   every candidate             : known 388 (374-402)  right 0.159 [0.152, 0.167] =  21.5  certified/sky p=0.1   2.69 (right 0.965, claimed 0.971)  p=0.01   1.18 (right 1.000, claimed 0.998)
+   15 yr      prior alone: right 0.012 [0.012, 0.013]; certified by the prior alone per sky: p=0.1 1.00, p=0.01 0.00
+   45 yr t1   detectable set (SNR ≥ 3), unknown Earth terms removed: known 5 (2-7)  right 0.094 [0.084, 0.106] =  12.7  certified/sky p=0.1   2.67 (right 0.978, claimed 0.979)  p=0.01   1.45 (right 0.993, claimed 0.999)
+   45 yr t1   12 loudest, unknown Earth terms removed: known 12 (12-12)  right 0.275 [0.262, 0.289] =  37.2  certified/sky p=0.1   8.80 (right 0.970, claimed 0.973)  p=0.01   4.01 (right 0.996, claimed 0.998)
+   wrote paper/table1_headline.csv (60 rows)
+   45 yr detectable per sky: median 5 (10-90%: 2-7; mean 4.59); skies with none 0.005; at 5: median 1 (mean 1.38), none 0.235; independent-background count median 11
+   30 yr detectable per sky: median 3 (10-90%: 1-5; mean 2.71); skies with none 0.075; at 5: median 1 (mean 0.79), none 0.430; independent-background count median 7
+   20 yr detectable per sky: median 2 (10-90%: 0-3; mean 1.62); skies with none 0.175; at 5: median 0 (mean 0.42), none 0.645; independent-background count median 4
+   15 yr detectable per sky: median 1 (10-90%: 0-2; mean 1.14); skies with none 0.285; at 5: median 0 (mean 0.23), none 0.795; independent-background count median 3
+   twelve loudest: mean overlap with the Job 58b ranking (no patterns, independent background) 8.2 of 12
+
+================ Part 2: by pulsar ================
+   wrote paper/table2_by_pulsar.csv (135 rows)
+   45 yr detectable set (SNR ≥ 3): certified per sky at p=0.1: 1.71; of which sigma_d < 6 pc: 1.53 (0.89); J0437-4715: 0.95 (0.56)
+   45 yr detectable set (SNR ≥ 3): certified per sky at p=0.01: 0.98; of which sigma_d < 6 pc: 0.96 (0.97); J0437-4715: 0.77 (0.79)
+   45 yr 12 loudest: certified per sky at p=0.1: 3.45; of which sigma_d < 6 pc: 2.30 (0.67); J0437-4715: 0.96 (0.28)
+   45 yr 12 loudest: certified per sky at p=0.01: 1.68; of which sigma_d < 6 pc: 1.49 (0.88); J0437-4715: 0.91 (0.54)
+
+================ Part 3: running tally ================
+   detectable set (SNR ≥ 3): 56.5 -> 32.4 -> 10.7 -> 8.6 -> 11.5 -> 11.6 -> 4.3 -> 2.7 -> 2.2 -> 11.2
+   12 loudest: 131.2 -> 99.6 -> 28.5 -> 21.5 -> 29.8 -> 30.1 -> 13.7 -> 9.0 -> 6.6 -> 29.9
+   wrote paper/table3_running_tally.csv (20 rows)
+
+================ Part 4: mechanism ================
+   15 yr detectable set (SNR ≥ 3)   share as pulsar term : 10/50/90% [0.0028 0.1659 0.5691]; above 0.1 0.585; above 0.5 0.152  (30645 pairs)
+   15 yr detectable set (SNR ≥ 3)   share as Earth term  : 10/50/90% [0.0203 0.3363 0.6479]; above 0.1 0.779; above 0.5 0.271  (30645 pairs)
+   15 yr 12 loudest                 share as pulsar term : 10/50/90% [0.001  0.0414 0.2388]; above 0.1 0.283; above 0.5 0.022  (324000 pairs)
+   15 yr 12 loudest                 share as Earth term  : 10/50/90% [0.003  0.0669 0.3081]; above 0.1 0.383; above 0.5 0.036  (324000 pairs)
+   20 yr detectable set (SNR ≥ 3)   share as pulsar term : 10/50/90% [0.0033 0.1821 0.6043]; above 0.1 0.603; above 0.5 0.182  (43875 pairs)
+   20 yr detectable set (SNR ≥ 3)   share as Earth term  : 10/50/90% [0.0216 0.3524 0.6814]; above 0.1 0.783; above 0.5 0.300  (43875 pairs)
+   20 yr 12 loudest                 share as pulsar term : 10/50/90% [0.0014 0.0595 0.3109]; above 0.1 0.374; above 0.5 0.035  (324000 pairs)
+   20 yr 12 loudest                 share as Earth term  : 10/50/90% [0.0043 0.0964 0.3868]; above 0.1 0.489; above 0.5 0.056  (324000 pairs)
+   30 yr detectable set (SNR ≥ 3)   share as pulsar term : 10/50/90% [0.0046 0.2089 0.644 ]; above 0.1 0.635; above 0.5 0.215  (73305 pairs)
+   30 yr detectable set (SNR ≥ 3)   share as Earth term  : 10/50/90% [0.0259 0.3713 0.7198]; above 0.1 0.798; above 0.5 0.332  (73305 pairs)
+   30 yr 12 loudest                 share as pulsar term : 10/50/90% [0.0023 0.0921 0.4129]; above 0.1 0.481; above 0.5 0.064  (324000 pairs)
+   30 yr 12 loudest                 share as Earth term  : 10/50/90% [0.007  0.146  0.4957]; above 0.1 0.603; above 0.5 0.098  (324000 pairs)
+   45 yr detectable set (SNR ≥ 3)   share as pulsar term : 10/50/90% [0.0056 0.2319 0.6751]; above 0.1 0.658; above 0.5 0.232  (123930 pairs)
+   45 yr detectable set (SNR ≥ 3)   share as Earth term  : 10/50/90% [0.0259 0.3777 0.7471]; above 0.1 0.799; above 0.5 0.347  (123930 pairs)
+   45 yr 12 loudest                 share as pulsar term : 10/50/90% [0.0035 0.1383 0.5213]; above 0.1 0.570; above 0.5 0.111  (324000 pairs)
+   45 yr 12 loudest                 share as Earth term  : 10/50/90% [0.0108 0.2128 0.6025]; above 0.1 0.688; above 0.5 0.162  (324000 pairs)
+   wrote paper/table4_shares.csv (16 rows)
+   phase error against share, detectable set (SNR ≥ 3): measured <cos dphi> within 2 standard errors of the exact relation in 8 of 8 bins; largest |deviation| 0.009
+   phase error against share, 12 loudest: measured <cos dphi> within 2 standard errors of the exact relation in 6 of 8 bins; largest |deviation| 0.007
+   wrote paper/fig1_phase_error_vs_share.csv (16 rows)
+   wrote paper/fig1_exact_curve.csv (200 rows)
+   wrote paper/fig1_share_histogram.csv (81 rows)
+   per-bin model, detectable set (SNR ≥ 3)    census: right sky 0.069 model 0.069 (-0.000) | certified p=0.1 sky 0.016 model 0.015 (-0.002)
+   per-bin model, detectable set (SNR ≥ 3)       0.1: right sky 0.992 model 0.993 (+0.001) | certified p=0.1 sky 0.985 model 0.987 (+0.002)
+   per-bin model, detectable set (SNR ≥ 3)       0.3: right sky 0.841 model 0.840 (-0.000) | certified p=0.1 sky 0.493 model 0.494 (+0.001)
+   per-bin model, detectable set (SNR ≥ 3)         1: right sky 0.603 model 0.594 (-0.009) | certified p=0.1 sky 0.189 model 0.182 (-0.007)
+   per-bin model, detectable set (SNR ≥ 3)         3: right sky 0.392 model 0.386 (-0.006) | certified p=0.1 sky 0.072 model 0.069 (-0.003)
+   per-bin model, detectable set (SNR ≥ 3)        10: right sky 0.212 model 0.213 (+0.002) | certified p=0.1 sky 0.016 model 0.018 (+0.002)
+   per-bin model, detectable set (SNR ≥ 3)        30: right sky 0.118 model 0.118 (+0.001) | certified p=0.1 sky 0.004 model 0.004 (+0.000)
+   per-bin model, detectable set (SNR ≥ 3)       100: right sky 0.055 model 0.056 (+0.001) | certified p=0.1 sky 0.001 model 0.000 (-0.000)
+   per-bin model, detectable set (SNR ≥ 3)       300: right sky 0.028 model 0.024 (-0.003) | certified p=0.1 sky 0.000 model 0.000 (+0.000)
+   per-bin model, 12 loudest                  census: right sky 0.159 model 0.163 (+0.004) | certified p=0.1 sky 0.027 model 0.030 (+0.004)
+   per-bin model, 12 loudest                     0.1: right sky 0.996 model 0.995 (-0.001) | certified p=0.1 sky 0.992 model 0.993 (+0.001)
+   per-bin model, 12 loudest                     0.3: right sky 0.917 model 0.911 (-0.006) | certified p=0.1 sky 0.726 model 0.716 (-0.010)
+   per-bin model, 12 loudest                       1: right sky 0.772 model 0.764 (-0.008) | certified p=0.1 sky 0.431 model 0.410 (-0.022)
+   per-bin model, 12 loudest                       3: right sky 0.611 model 0.612 (+0.001) | certified p=0.1 sky 0.215 model 0.213 (-0.002)
+   per-bin model, 12 loudest                      10: right sky 0.435 model 0.439 (+0.004) | certified p=0.1 sky 0.083 model 0.086 (+0.003)
+   per-bin model, 12 loudest                      30: right sky 0.280 model 0.293 (+0.013) | certified p=0.1 sky 0.030 model 0.031 (+0.001)
+   per-bin model, 12 loudest                     100: right sky 0.175 model 0.177 (+0.002) | certified p=0.1 sky 0.007 model 0.009 (+0.002)
+   per-bin model, 12 loudest                     300: right sky 0.103 model 0.099 (-0.005) | certified p=0.1 sky 0.002 model 0.003 (+0.001)
+   wrote paper/table4_per_bin_model.csv (18 rows)
+   wrote paper/fig5_vs_prior_width.csv (16 rows)
+   time delay, detectable set (SNR ≥ 3): 0.079 [0.069, 0.089] | 0.064 [0.057, 0.071] | 0.017 [0.016, 0.019] | 0.017 [0.015, 0.018] | 0.21 / 0.67 / 0.96 | 0.3 / 3.5 / 14.3 | 0.76 | 0.20 / 0.43 / 0.51 | 0.22 / 0.47 / 0.54 | 0.004 / 0.083 / 0.540 | 0.009 / 0.039 / 0.108
+   time delay, 12 loudest: 0.211 [0.198, 0.224] | 0.160 [0.151, 0.168] | 0.053 [0.050, 0.057] | 0.049 [0.046, 0.052] | 0.29 / 0.77 / 0.98 | 0.1 / 2.0 / 11.0 | 0.64 | 0.24 / 0.45 / 0.50 | 0.25 / 0.47 / 0.52 | 0.002 / 0.071 / 0.491 | 0.013 / 0.049 / 0.138
+   wrote paper/table4_time_delay.csv (2 rows)
+
+================ Part 5: robustness ================
+   this configuration (same 40 skies)      45 yr (40 skies): detectable median 5; right det 0.066 [0.052, 0.083]; N=12 0.157 [0.138, 0.176]; certified/sky p=0.1 det 1.88, N=12 3.73; median share 0.147
+   this configuration (same 40 skies)      15 yr (40 skies): detectable median 1; right det 0.016 [0.014, 0.019]; N=12 0.053 [0.046, 0.060]; certified/sky p=0.1 det 0.97, N=12 1.15; median share 0.044
+   strain × 0.7                            45 yr (40 skies): detectable median 3; right det 0.048 [0.039, 0.059]; N=12 0.157 [0.140, 0.174]; certified/sky p=0.1 det 1.35, N=12 3.00; median share 0.137
+   strain × 0.7                            15 yr (40 skies): detectable median 1; right det 0.015 [0.013, 0.018]; N=12 0.047 [0.040, 0.054]; certified/sky p=0.1 det 1.02, N=12 1.12; median share 0.040
+   strain × 1.4                            45 yr (40 skies): detectable median 5; right det 0.055 [0.045, 0.067]; N=12 0.132 [0.117, 0.147]; certified/sky p=0.1 det 1.50, N=12 2.95; median share 0.114
+   strain × 1.4                            15 yr (40 skies): detectable median 1; right det 0.013 [0.011, 0.015]; N=12 0.046 [0.041, 0.052]; certified/sky p=0.1 det 0.95, N=12 0.97; median share 0.035
+   no upper-limit cut                      45 yr (40 skies): detectable median 4; right det 0.071 [0.056, 0.089]; N=12 0.172 [0.153, 0.194]; certified/sky p=0.1 det 1.98, N=12 4.35; median share 0.146
+   no upper-limit cut                      15 yr (40 skies): detectable median 1; right det 0.021 [0.017, 0.024]; N=12 0.055 [0.048, 0.062]; certified/sky p=0.1 det 1.00, N=12 1.23; median share 0.045
+   heavy-binary case (Job 57)              45 yr (40 skies): detectable median 6; right det 0.131 [0.105, 0.161]; N=12 0.259 [0.229, 0.291]; certified/sky p=0.1 det 3.88, N=12 9.75; median share 0.174
+   heavy-binary case (Job 57)              15 yr (40 skies): detectable median 2; right det 0.026 [0.020, 0.032]; N=12 0.073 [0.061, 0.087]; certified/sky p=0.1 det 1.10, N=12 1.55; median share 0.044
+   array resampled to 60 pulsars           45 yr (40 skies): detectable median 2; right det 0.035 [0.025, 0.048]; N=12 0.169 [0.145, 0.195]; certified/sky p=0.1 det 0.45, N=12 1.48; median share 0.144
+   array resampled to 60 pulsars           15 yr (40 skies): detectable median 0; right det 0.011 [0.007, 0.016]; N=12 0.046 [0.036, 0.057]; certified/sky p=0.1 det 0.42, N=12 0.42; median share 0.037
+   array resampled to 240 pulsars          45 yr (40 skies): detectable median 5; right det 0.074 [0.059, 0.090]; N=12 0.166 [0.148, 0.185]; certified/sky p=0.1 det 3.45, N=12 6.65; median share 0.146
+   array resampled to 240 pulsars          15 yr (40 skies): detectable median 1; right det 0.017 [0.014, 0.020]; N=12 0.055 [0.048, 0.061]; certified/sky p=0.1 det 1.73, N=12 1.93; median share 0.047
+   array resampled to 480 pulsars          45 yr (40 skies): detectable median 7; right det 0.105 [0.087, 0.124]; N=12 0.159 [0.142, 0.175]; certified/sky p=0.1 det 8.85, N=12 12.82; median share 0.139
+   array resampled to 480 pulsars          15 yr (40 skies): detectable median 2; right det 0.021 [0.018, 0.025]; N=12 0.052 [0.047, 0.057]; certified/sky p=0.1 det 3.67, N=12 4.00; median share 0.048
+   antenna patterns off                    45 yr (40 skies): detectable median 5; right det 0.053 [0.043, 0.064]; N=12 0.130 [0.114, 0.146]; certified/sky p=0.1 det 1.12, N=12 2.50; median share 0.168
+   antenna patterns off                    15 yr (40 skies): detectable median 1; right det 0.014 [0.012, 0.017]; N=12 0.037 [0.033, 0.042]; certified/sky p=0.1 det 0.82, N=12 0.95; median share 0.055
+   100-year span                          100 yr (20 skies): detectable median 12; right det 0.392 [0.343, 0.443]; N=12 0.413 [0.381, 0.446]; certified/sky p=0.1 det 20.55, N=12 19.35; median share 0.310
+   200-year span                          200 yr (10 skies): detectable median 22; right det 0.918 [0.870, 0.952]; N=12 0.675 [0.628, 0.717]; certified/sky p=0.1 det 110.90, N=12 60.20; median share 0.470
+   wrote paper/table5_robustness.csv (20 rows)
+   wrote paper/fig4_vs_number_known.csv (36 rows)
+
+wrote job61_data/job61.json and 9 markdown tables

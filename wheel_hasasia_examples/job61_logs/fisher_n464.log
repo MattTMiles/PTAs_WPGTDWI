@@ -1,0 +1,9 @@
+[n464] pulsars 464  N_max 4000  grid 128 points  skies 200  processes 5 x 3 threads
+   1 skies, 25 s wall, last sky 24.7 s, n_ok 4000
+   5 skies, 28 s wall, last sky 28.5 s, n_ok 4000
+   20 skies, 121 s wall, last sky 31.6 s, n_ok 4000
+   50 skies, 303 s wall, last sky 31.8 s, n_ok 4000
+   100 skies, 628 s wall, last sky 35.1 s, n_ok 4000
+   150 skies, 943 s wall, last sky 30.4 s, n_ok 4000
+   200 skies, 1258 s wall, last sky 22.6 s, n_ok 4000
+DONE n464 200 skies in 1258 s

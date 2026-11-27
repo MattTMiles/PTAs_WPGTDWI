@@ -1,0 +1,7 @@
+  N_s = 2: grid done, 85 s
+  N_s = 4: grid done, 153 s
+  N_s = 8: grid done, 229 s
+  N_s = 12: grid done, 327 s
+  N_s = 20: grid done, 560 s
+  N_s = 30: grid done, 804 s
+TOTAL 804 s

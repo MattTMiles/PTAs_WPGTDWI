@@ -1,5 +1,7 @@
 # JOB 53 — Parts 4 and 5: observing span, the six-worlds notebook
 
+> **Superseded in part (added by Job 55, 2026-11-12).** Part 4 (observing span) used the pulsar-term phase defect and skipped skies; `JOB54_DATA.md` supersedes it (N = 12, all 200 skies: 0.023 at 25 yr and 0.015 at 15 yr, against 0.032 and 0.022 here). Part 5 (the six-worlds notebook) does not use the machine and stands.
+
 HEAD: `74cdf93` (branch `MM_playground`). All Job 52 and Job 53 files are uncommitted (staged), written 2026-11-11/12.
 
 ## Five-line summary

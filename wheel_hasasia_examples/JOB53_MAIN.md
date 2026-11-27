@@ -1,5 +1,7 @@
 # JOB 53 — Parts 1 to 3: the pile-up split, the heatmap, the final curve
 
+> **Superseded in part (added by Job 55, 2026-11-12).** Natural skies, but with the pulsar-term phase defect (`JOB54_DATA.md`). `JOB54_DATA.md` supersedes: Part 3a census fractions (N = 7 0.029 → 0.028, N = 12 0.046 → 0.041, every candidate 0.260 → 0.238, Arm A 0.502 → 0.492); **all of Part 3b** (prior-width slice: N = 12 at 0.3 / 1 / 3 pc 0.96 / 0.72 / 0.39 → 0.79 / 0.50 / 0.29) and **all of Part 3c** (certification at 1 and 3 pc: 46 and 10 per sky → 3.9 and none); the Part 1 arm values by up to 0.006 (conclusions unchanged). Figures 3 and 4 are superseded (use `talk_data/curve.csv`, `prior_slice.csv`). Part 2 (the heatmap, Figures 1 and 2) has no skies and stands, except its overlay comparison with the sky values at 30 and 100 pc (0.077 and 0.032 → 0.068 and 0.033). The detectable-source band is superseded by `JOB55_MAIN.md`.
+
 HEAD: `74cdf93` (branch `MM_playground`). All Job 52 and Job 53 files are uncommitted (staged), written 2026-11-11/12. Part 0 is in `JOB53_SKIES.md`.
 
 **Natural skies here are 200 distinct populations** (skies 100–299, seeds 5100–5299; 15,800 pulsars; 13,255 with K ≥ 60; 4,638 with K ≥ 600). Constructed skies are Job 52's 20 (skies 100–119). Census priors unless stated. Intervals are 95%, from resampling populations.

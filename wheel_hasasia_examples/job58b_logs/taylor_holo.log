@@ -1,0 +1,16 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+<v4-cell-3>:344: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+<v4-cell-7>:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+<v4-cell-9>:171: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+<v4-cell-11>:142: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+shapes (140999,) (94,) (141,) (141, 1000) T_OBS yr 30.0 bin width*T [1. 1. 1.] n_above 1
+f 5 nHz: bin f 4.953  hc_mean 1.106e-14  hc_median 1.043e-14  power law 1.058e-14  ratio hc2 mean/pl 1.093  band(+-20%, 1 bins) 1.093  median/pl 0.972  discrete share 0.89  native45 f 5.281 ratio 1.131
+f 10 nHz: bin f 10.235  hc_mean 6.168e-15  hc_median 5.653e-15  power law 6.522e-15  ratio hc2 mean/pl 0.894  band(+-20%, 3 bins) 0.939  median/pl 0.751  discrete share 0.97  native45 f 10.211 ratio 1.055
+f 20 nHz: bin f 19.741  hc_mean 3.732e-15  hc_median 2.887e-15  power law 4.209e-15  ratio hc2 mean/pl 0.786  band(+-20%, 7 bins) 0.727  median/pl 0.471  discrete share 0.99  native45 f 20.069 ratio 1.158

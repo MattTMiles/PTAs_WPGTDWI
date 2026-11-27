@@ -1,0 +1,5 @@
+
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job57_data/holo_heavy: 40 realisations; fit_A median 2.452e-15 (1.02 x 2.4e-15)
+  h_c / 15-yr power law at 2, 4, 6, 10, 20 nHz: 1.47, 1.08, 1.01, 0.51, 0.34
+  redshifted chirp mass of the 12 loudest (2-30 nHz) per sky: median 7.31e+09 Msun (10-90% 3.02e+09-1.49e+10); f_pulsar/f_earth after 1000 pc: median 0.969 (10-90% 0.859-0.994)
+  per bin (2-30 nHz): loudest binary's share median 0.425; binaries above 1% of the bin: mean 9.36; above 10%: mean 1.86; 12 loudest hold 0.605 of the band power

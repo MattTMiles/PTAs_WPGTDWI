@@ -1,0 +1,17 @@
+[ipta] pulsars 135  N_max 6000  grid 82 points  skies 100  processes 5 x 3 threads
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job61_fisher.py:101: RuntimeWarning: All-NaN slice encountered
+  out = dict(cond=np.median(cond[grid-1], 1), marg=np.nanmedian(marg, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), full=np.nanmedian(full, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), n_ok=n_ok)
+   1 skies, 44 s wall, last sky 43.9 s, n_ok 3884
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job61_fisher.py:101: RuntimeWarning: All-NaN slice encountered
+  out = dict(cond=np.median(cond[grid-1], 1), marg=np.nanmedian(marg, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), full=np.nanmedian(full, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), n_ok=n_ok)
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job61_fisher.py:101: RuntimeWarning: All-NaN slice encountered
+  out = dict(cond=np.median(cond[grid-1], 1), marg=np.nanmedian(marg, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), full=np.nanmedian(full, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), n_ok=n_ok)
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job61_fisher.py:101: RuntimeWarning: All-NaN slice encountered
+  out = dict(cond=np.median(cond[grid-1], 1), marg=np.nanmedian(marg, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), full=np.nanmedian(full, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), n_ok=n_ok)
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job61_fisher.py:101: RuntimeWarning: All-NaN slice encountered
+  out = dict(cond=np.median(cond[grid-1], 1), marg=np.nanmedian(marg, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), full=np.nanmedian(full, 1) if n_ok >= grid[0] else np.full(len(grid), np.nan), n_ok=n_ok)
+   5 skies, 46 s wall, last sky 45.9 s, n_ok 3985
+   20 skies, 180 s wall, last sky 44.5 s, n_ok 4013
+   50 skies, 443 s wall, last sky 45.7 s, n_ok 3973
+   100 skies, 872 s wall, last sky 30.3 s, n_ok 3864
+DONE ipta 100 skies in 872 s

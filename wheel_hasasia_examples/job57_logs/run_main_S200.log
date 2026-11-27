@@ -1,0 +1,34 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 53 s  main_S200  skies 100-109  kwargs {'marg': False, 'rate': 1.0, 'sens_n': 1.0, 'fine': False, 'priors': 'census', 'cand_bg': 300, 'noskip': True, 'sea_scale': 'fixed', 'sky': 'holodeck', 'T': 200}
+  [main_S200 stat sky 103] 209 s  records 79
+[progress] stat 1/10, 263 s
+  [main_S200 stat sky 109] 210 s  records 79
+  [main_S200 stat sky 104] 238 s  records 79
+  [main_S200 stat sky 108] 239 s  records 79
+  [main_S200 stat sky 105] 239 s  records 79
+  [main_S200 stat sky 100] 241 s  records 79
+  [main_S200 stat sky 107] 241 s  records 79
+  [main_S200 stat sky 106] 241 s  records 79
+  [main_S200 stat sky 102] 241 s  records 79
+  [main_S200 stat sky 101] 241 s  records 79
+[stat] records 790 skies 10
+  [main_S200 joint sky 101] 467 s  records 79
+[progress] joint 1/10, 762 s
+  [main_S200 joint sky 100] 469 s  records 79
+  [main_S200 joint sky 102] 476 s  records 79
+  [main_S200 joint sky 106] 476 s  records 79
+  [main_S200 joint sky 107] 479 s  records 79
+  [main_S200 joint sky 108] 480 s  records 79
+  [main_S200 joint sky 105] 482 s  records 79
+  [main_S200 joint sky 104] 487 s  records 79
+  [main_S200 joint sky 103] 490 s  records 79
+  [main_S200 joint sky 109] 499 s  records 79
+[joint] records 790 skies 10
+TOTAL 794 s

@@ -1,0 +1,29 @@
+noise,order,step,what_is_added,span_yr,frac_right,lo95,hi95,count_of_135
+own,background_first,1,known binaries + timing noise only,45,0.7790,0.7527,0.8033,105.17
+own,background_first,2,add the faint background,45,0.3496,0.3263,0.3744,47.19
+own,background_first,3,add every other binary,45,0.0924,0.0847,0.1015,12.47
+own,background_first,4,add the pulsar term's time delay (the reference),45,0.0732,0.0670,0.0799,9.88
+own,background_first,5,timing x10 better,45,0.1331,0.1210,0.1453,17.97
+own,background_first,6,perfect timing,45,0.1386,0.1265,0.1510,18.71
+own,background_first,7_15yr,15-year span (timing x1),15,0.0286,0.0261,0.0313,3.86
+own,binaries_first,1,known binaries + timing noise only,45,0.7790,0.7527,0.8033,105.17
+own,binaries_first,2,add every other binary,45,0.0990,0.0902,0.1090,13.36
+own,binaries_first,3,add the faint background,45,0.0924,0.0847,0.1015,12.47
+own,binaries_first,4,add the pulsar term's time delay (the reference),45,0.0732,0.0670,0.0799,9.88
+own,binaries_first,5,timing x10 better,45,0.1331,0.1210,0.1453,17.97
+own,binaries_first,6,perfect timing,45,0.1386,0.1265,0.1510,18.71
+own,binaries_first,7_15yr,15-year span (timing x1),15,0.0286,0.0261,0.0313,3.86
+flat,background_first,1,known binaries + timing noise only,45,0.9853,0.9799,0.9899,133.01
+flat,background_first,2,add the faint background,45,0.8663,0.8441,0.8883,116.95
+flat,background_first,3,add every other binary,45,0.2099,0.1907,0.2300,28.33
+flat,background_first,4,add the pulsar term's time delay (the reference),45,0.1334,0.1232,0.1443,18.01
+flat,background_first,5,timing x10 better,45,0.1791,0.1651,0.1933,24.18
+flat,background_first,6,perfect timing,45,0.1804,0.1655,0.1949,24.35
+flat,background_first,7_15yr,15-year span (timing x1),15,0.0365,0.0336,0.0393,4.93
+flat,binaries_first,1,known binaries + timing noise only,45,0.9853,0.9799,0.9899,133.01
+flat,binaries_first,2,add every other binary,45,0.2227,0.2024,0.2439,30.06
+flat,binaries_first,3,add the faint background,45,0.2099,0.1907,0.2300,28.33
+flat,binaries_first,4,add the pulsar term's time delay (the reference),45,0.1334,0.1232,0.1443,18.01
+flat,binaries_first,5,timing x10 better,45,0.1791,0.1651,0.1933,24.18
+flat,binaries_first,6,perfect timing,45,0.1804,0.1655,0.1949,24.35
+flat,binaries_first,7_15yr,15-year span (timing x1),15,0.0365,0.0336,0.0393,4.93

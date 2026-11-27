@@ -1,0 +1,50 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 61 s  flat_C45_n60  skies 100-139  workers 2  pulsars 60  sum nfac^2 135.0
+  [flat_C45_n60 sky 101] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 100] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 102] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 103] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 104] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 105] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 106] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 107] stat 2 s  joint 3 s  records 60
+  [flat_C45_n60 sky 109] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 108] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 110] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 111] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 113] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 112] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 114] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 115] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 116] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 117] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 118] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 119] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 120] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 121] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 122] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 123] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 124] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 125] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 126] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 127] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 128] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 129] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 130] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 131] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 132] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 133] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 134] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 135] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 136] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 137] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 138] stat 2 s  joint 2 s  records 60
+  [flat_C45_n60 sky 139] stat 2 s  joint 2 s  records 60
+DONE 40 skies in 82 s

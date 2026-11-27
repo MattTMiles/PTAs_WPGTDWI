@@ -1,0 +1,13 @@
+N_known,order,step,what_is_added,skies,n_skies,n_pulsars,frac_all,frac_all_lo95,frac_all_hi95,count_of_80_pulsars,frac_K60_booked_list,frac_K60_booked_lo95,frac_K60_booked_hi95,n_pulsars_K60_booked,frac_K60_known_set,frac_K60_known_lo95,frac_K60_known_hi95,n_pulsars_K60_known
+30,sea_first,1,"known binaries + timing noise only (quiet sky, no retardation)",all 200,200,15800,1.000,1.000,1.000,79.99,1.000,1.000,1.000,13255,1.000,1.000,1.000,13190
+30,sea_first,2,add the sea,all 200,200,15800,0.996,0.994,0.997,79.65,0.995,0.993,0.996,13255,0.995,0.993,0.996,13190
+30,sea_first,3,add every other binary (no retardation anywhere),all 200,200,15800,0.361,0.346,0.376,28.86,0.310,0.294,0.327,13255,0.306,0.291,0.322,13190
+30,sea_first,4,add retardation (the reference),all 200,200,15800,0.098,0.092,0.103,7.80,0.054,0.049,0.058,13255,0.052,0.047,0.056,13190
+30,sea_first,5,step 4 with timing x10 better,all 200,200,15800,0.114,0.108,0.120,9.15,0.066,0.060,0.071,13255,0.063,0.058,0.068,13190
+30,sea_first,6,step 4 with timing noise / 1e6,all 200,200,15800,0.114,0.108,0.120,9.15,0.065,0.060,0.071,13255,0.063,0.058,0.068,13190
+30,binaries_first,1,"known binaries + timing noise only (quiet sky, no retardation)",all 200,200,15800,1.000,1.000,1.000,79.99,1.000,1.000,1.000,13255,1.000,1.000,1.000,13190
+30,binaries_first,2,"add every other binary (no sea, no retardation)",all 200,200,15800,0.387,0.372,0.403,30.99,0.337,0.321,0.354,13255,0.334,0.318,0.350,13190
+30,binaries_first,3,add the sea,all 200,200,15800,0.361,0.346,0.376,28.86,0.310,0.294,0.327,13255,0.306,0.291,0.322,13190
+30,binaries_first,4,add retardation (the reference),all 200,200,15800,0.098,0.092,0.103,7.80,0.054,0.049,0.058,13255,0.052,0.047,0.056,13190
+30,binaries_first,5,step 4 with timing x10 better,all 200,200,15800,0.114,0.108,0.120,9.15,0.066,0.060,0.071,13255,0.063,0.058,0.068,13190
+30,binaries_first,6,step 4 with timing noise / 1e6,all 200,200,15800,0.114,0.108,0.120,9.15,0.065,0.060,0.071,13255,0.063,0.058,0.068,13190

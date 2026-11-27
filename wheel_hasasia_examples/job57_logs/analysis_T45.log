@@ -1,0 +1,130 @@
+================ Part 1: the curve ================
+
+-- span 45 yr: 200 skies, 15800 pulsars; classes (K from the coarsest tooth of the 12 top-ranked binaries): all 15800, K<10 590, K10-60 1604, K60-600 8123, K>600 5483
+   detectable set per sky: strict (arr_bg >= 3) median 10 (10-90%: 6-13; mean 9.61; skies with none 0); optimal (arr_bg_opt >= 3) median 18 (13-22; mean 17.75); candidates 725
+   prior only: all 0.0061, K<10 0.1169, K10-60 0.0075, K60-600 0.0016, K>600 0.0004
+   45 yr reference           x1      N=     1: all 0.010 [0.008, 0.012] | K<10 0.188 | K10-60 0.017 | K60-600 0.002 | K>600 0.000 | 0.8 of 79
+   45 yr reference           x1      N=     3: all 0.026 [0.023, 0.029] | K<10 0.407 | K10-60 0.050 | K60-600 0.010 | K>600 0.001 | 2.0 of 79
+   45 yr reference           x1      N=     7: all 0.064 [0.060, 0.069] | K<10 0.590 | K10-60 0.168 | K60-600 0.044 | K>600 0.007 | 5.1 of 79
+   45 yr reference           x1      N=    12: all 0.120 [0.112, 0.127] | K<10 0.707 | K10-60 0.302 | K60-600 0.105 | K>600 0.025 | 9.4 of 79
+   45 yr reference           x1      N=    30: all 0.261 [0.248, 0.273] | K<10 0.858 | K10-60 0.541 | K60-600 0.274 | K>600 0.095 | 20.6 of 79
+   45 yr reference           x1      N=   100: all 0.503 [0.488, 0.518] | K<10 0.951 | K10-60 0.797 | K60-600 0.565 | K>600 0.278 | 39.8 of 79
+   45 yr reference           x1      N=   300: all 0.690 [0.677, 0.702] | K<10 0.990 | K10-60 0.926 | K60-600 0.771 | K>600 0.468 | 54.5 of 79
+   45 yr reference           x1      N=   all: all 0.730 [0.719, 0.741] | K<10 0.992 | K10-60 0.940 | K60-600 0.814 | K>600 0.517 | 57.7 of 79
+   45 yr reference           x1      N=   det: all 0.100 [0.092, 0.109] | K<10 0.656 | K10-60 0.250 | K60-600 0.086 | K>600 0.018 | 7.9 of 79
+   45 yr reference           x1      N=detopt: all 0.173 [0.161, 0.185] | K<10 0.775 | K10-60 0.405 | K60-600 0.169 | K>600 0.047 | 13.7 of 79
+   45 yr reference           x10     N=    12: all 0.151 [0.141, 0.161] | K<10 0.797 | K10-60 0.370 | K60-600 0.140 | K>600 0.033 | 11.9 of 79
+   45 yr reference           x10     N=   all: all 0.790 [0.779, 0.801] | K<10 0.998 | K10-60 0.969 | K60-600 0.871 | K>600 0.595 | 62.4 of 79
+   45 yr reference           x10     N=   det: all 0.126 [0.115, 0.137] | K<10 0.714 | K10-60 0.317 | K60-600 0.112 | K>600 0.028 | 10.0 of 79
+   45 yr reference           perfect N=    12: all 0.149 [0.140, 0.159] | K<10 0.792 | K10-60 0.374 | K60-600 0.138 | K>600 0.031 | 11.8 of 79
+   45 yr reference           perfect N=   all: all 0.790 [0.780, 0.802] | K<10 0.998 | K10-60 0.968 | K60-600 0.871 | K>600 0.597 | 62.4 of 79
+   45 yr reference           perfect N=   det: all 0.126 [0.116, 0.137] | K<10 0.712 | K10-60 0.319 | K60-600 0.113 | K>600 0.026 | 10.0 of 79
+   45 yr earth_terms_removed x1      N=     1: all 0.011 [0.009, 0.013] | K<10 0.192 | K10-60 0.019 | K60-600 0.003 | K>600 0.000 | 0.8 of 79
+   45 yr earth_terms_removed x1      N=     3: all 0.035 [0.032, 0.039] | K<10 0.493 | K10-60 0.074 | K60-600 0.016 | K>600 0.003 | 2.8 of 79
+   45 yr earth_terms_removed x1      N=     7: all 0.119 [0.112, 0.127] | K<10 0.729 | K10-60 0.286 | K60-600 0.106 | K>600 0.025 | 9.4 of 79
+   45 yr earth_terms_removed x1      N=    12: all 0.227 [0.213, 0.241] | K<10 0.851 | K10-60 0.495 | K60-600 0.236 | K>600 0.069 | 17.9 of 79
+   45 yr earth_terms_removed x1      N=    30: all 0.487 [0.470, 0.504] | K<10 0.954 | K10-60 0.793 | K60-600 0.549 | K>600 0.254 | 38.4 of 79
+   45 yr earth_terms_removed x1      N=   100: all 0.784 [0.773, 0.795] | K<10 0.997 | K10-60 0.965 | K60-600 0.867 | K>600 0.585 | 61.9 of 79
+   45 yr earth_terms_removed x1      N=   300: all 0.909 [0.903, 0.915] | K<10 1.000 | K10-60 0.994 | K60-600 0.967 | K>600 0.790 | 71.8 of 79
+   45 yr earth_terms_removed x1      N=   all: all 0.928 [0.923, 0.933] | K<10 1.000 | K10-60 0.998 | K60-600 0.976 | K>600 0.830 | 73.3 of 79
+   45 yr earth_terms_removed x1      N=   det: all 0.188 [0.172, 0.203] | K<10 0.768 | K10-60 0.406 | K60-600 0.191 | K>600 0.056 | 14.8 of 79
+   45 yr earth_terms_removed x1      N=detopt: all 0.335 [0.316, 0.354] | K<10 0.892 | K10-60 0.636 | K60-600 0.366 | K>600 0.141 | 26.5 of 79
+   wrote PAPER_figures/job57_P1_curve.csv (30 rows)
+   wrote PAPER_figures/job57_P1b_curve_by_span.csv (40 rows)
+   wrote Figures P1, P1b
+
+================ Part 2: prior width and certification (45 yr) ================
+   prior only: 0.1 pc 0.988  0.3 pc 0.599  1 pc 0.195  3 pc 0.066  10 pc 0.019  30 pc 0.007  100 pc 0.002  300 pc 0.001 | crosses 0.9/0.5/0.1 at 0.13/0.40/2.24 pc
+   ref N = 12                    : 0.1: 0.992  0.3: 0.905  1: 0.738  3: 0.548  10: 0.352  30: 0.220  100: 0.116  300: 0.064 | crosses 0.9/0.5/0.1 at 0.31/4.03/140.0 pc
+   ref detectable set (strict)   : 0.1: 0.991  0.3: 0.884  1: 0.695  3: 0.497  10: 0.306  30: 0.182  100: 0.094  300: 0.054 | crosses 0.9/0.5/0.1 at 0.25/2.95/91.6 pc
+   ref every candidate           : 0.1: 1.000  0.3: 0.996  1: 0.990  3: 0.974  10: 0.942  30: 0.895  100: 0.825  300: 0.738 | crosses 0.9/0.5/0.1 at 26.51/nan/nan pc
+     A N = 12                    : 0.1: 0.997  0.3: 0.959  1: 0.872  3: 0.740  10: 0.567  30: 0.412  100: 0.264  300: 0.169 | crosses 0.9/0.5/0.1 at 0.68/16.07/nan pc
+   wrote PAPER_figures/job57_P2_prior_width.csv (8 rows)
+   certification (Job 52 Part 3 gate, unchanged: train even skies, held out odd); largest 0.90-pure catalogue per sky of 79, and the fraction of it with K < 3
+         census | ref, N = 12                     :   1.52 per sky at purity 0.934 [0.892, 0.971]; K < 3: 0.59 of the catalogue (ungated 9.2 right per sky)
+         census | ref, detectable set (strict)    :   1.24 per sky at purity 0.960 [0.925, 0.990]; K < 3: 0.56 of the catalogue (ungated 7.7 right per sky)
+         census | ref, detectable set (optimal combination):   4.02 per sky at purity 0.893 [0.864, 0.920]; K < 3: 0.32 of the catalogue (ungated 13.7 right per sky)
+         census | ref, every candidate            :  57.91 per sky at purity 0.888 [0.877, 0.899]; K < 3: 0.09 of the catalogue (ungated 57.6 right per sky)
+         census | A, N = 12                       :   5.56 per sky at purity 0.912 [0.885, 0.936]; K < 3: 0.24 of the catalogue (ungated 17.6 right per sky)
+         census | A, detectable set (strict)      :   4.35 per sky at purity 0.931 [0.909, 0.952]; K < 3: 0.25 of the catalogue (ungated 14.7 right per sky)
+         0.1 pc | ref, N = 12                     :  79.00 per sky at purity 0.992 [0.990, 0.993]; K < 3: 1.00 of the catalogue (ungated 78.3 right per sky)
+         0.1 pc | ref, detectable set (strict)    :  79.00 per sky at purity 0.990 [0.988, 0.992]; K < 3: 1.00 of the catalogue (ungated 78.2 right per sky)
+         0.1 pc | ref, every candidate            :  79.00 per sky at purity 1.000 [0.999, 1.000]; K < 3: 1.00 of the catalogue (ungated 79.0 right per sky)
+         0.1 pc | A, N = 12                       :  79.00 per sky at purity 0.996 [0.995, 0.997]; K < 3: 1.00 of the catalogue (ungated 78.7 right per sky)
+         0.3 pc | ref, N = 12                     :  78.93 per sky at purity 0.909 [0.900, 0.918]; K < 3: 1.00 of the catalogue (ungated 71.8 right per sky)
+         0.3 pc | ref, detectable set (strict)    :  74.90 per sky at purity 0.908 [0.896, 0.919]; K < 3: 1.00 of the catalogue (ungated 70.1 right per sky)
+         0.3 pc | ref, every candidate            :  78.99 per sky at purity 0.997 [0.995, 0.998]; K < 3: 1.00 of the catalogue (ungated 78.7 right per sky)
+         0.3 pc | A, N = 12                       :  79.00 per sky at purity 0.959 [0.952, 0.965]; K < 3: 1.00 of the catalogue (ungated 75.7 right per sky)
+           1 pc | ref, N = 12                     :  45.98 per sky at purity 0.900 [0.887, 0.911]; K < 3: 0.95 of the catalogue (ungated 58.2 right per sky)
+           1 pc | ref, detectable set (strict)    :  38.91 per sky at purity 0.898 [0.883, 0.911]; K < 3: 0.91 of the catalogue (ungated 54.7 right per sky)
+           1 pc | ref, every candidate            :  78.99 per sky at purity 0.990 [0.988, 0.993]; K < 3: 1.00 of the catalogue (ungated 78.2 right per sky)
+           1 pc | A, N = 12                       :  74.18 per sky at purity 0.898 [0.885, 0.910]; K < 3: 0.95 of the catalogue (ungated 68.7 right per sky)
+           3 pc | ref, N = 12                     :  16.70 per sky at purity 0.903 [0.888, 0.917]; K < 3: 0.34 of the catalogue (ungated 43.1 right per sky)
+           3 pc | ref, detectable set (strict)    :  13.50 per sky at purity 0.905 [0.888, 0.921]; K < 3: 0.30 of the catalogue (ungated 39.2 right per sky)
+           3 pc | ref, every candidate            :  79.00 per sky at purity 0.974 [0.970, 0.978]; K < 3: 1.00 of the catalogue (ungated 77.0 right per sky)
+           3 pc | A, N = 12                       :  49.31 per sky at purity 0.904 [0.891, 0.916]; K < 3: 0.33 of the catalogue (ungated 57.9 right per sky)
+          10 pc | ref, N = 12                     :   3.27 per sky at purity 0.911 [0.882, 0.942]; K < 3: 0.00 of the catalogue (ungated 27.9 right per sky)
+          10 pc | ref, detectable set (strict)    :   3.23 per sky at purity 0.885 [0.854, 0.917]; K < 3: 0.00 of the catalogue (ungated 24.3 right per sky)
+          10 pc | ref, every candidate            :  79.00 per sky at purity 0.941 [0.934, 0.948]; K < 3: 1.00 of the catalogue (ungated 74.3 right per sky)
+          10 pc | A, N = 12                       :  23.69 per sky at purity 0.894 [0.880, 0.909]; K < 3: 0.01 of the catalogue (ungated 44.7 right per sky)
+          30 pc | ref, N = 12                     : none (best smoothed train purity 0.844; ungated 17.1 right per sky)
+          30 pc | ref, detectable set (strict)    : none (best smoothed train purity 0.849; ungated 14.4 right per sky)
+          30 pc | ref, every candidate            :  79.00 per sky at purity 0.893 [0.881, 0.904]; K < 3: 0.00 of the catalogue (ungated 70.6 right per sky)
+          30 pc | A, N = 12                       :   9.27 per sky at purity 0.889 [0.867, 0.910]; K < 3: 0.00 of the catalogue (ungated 32.4 right per sky)
+         100 pc | ref, N = 12                     : none (best smoothed train purity 0.650; ungated 9.3 right per sky)
+         100 pc | ref, detectable set (strict)    : none (best smoothed train purity 0.667; ungated 7.4 right per sky)
+         100 pc | ref, every candidate            :  66.46 per sky at purity 0.916 [0.907, 0.925]; K < 3: 0.00 of the catalogue (ungated 65.6 right per sky)
+         100 pc | A, N = 12                       :   2.53 per sky at purity 0.905 [0.855, 0.944]; K < 3: 0.00 of the catalogue (ungated 20.8 right per sky)
+         300 pc | ref, N = 12                     : none (best smoothed train purity 0.338; ungated 5.0 right per sky)
+         300 pc | ref, detectable set (strict)    : none (best smoothed train purity 0.428; ungated 4.3 right per sky)
+         300 pc | ref, every candidate            :  55.36 per sky at purity 0.901 [0.891, 0.912]; K < 3: 0.00 of the catalogue (ungated 58.5 right per sky)
+         300 pc | A, N = 12                       : none (best smoothed train purity 0.890; ungated 13.2 right per sky)
+   wrote PAPER_figures/job57_P2_certification.csv (38 rows)
+
+================ Part 3: the mechanism (45 yr) ================
+   share of its bin held by a known pulsar term, N = 12, retardation on: 189600 pairs; 10/50/90% [0.052  0.1649 0.4154]; above 0.1: 0.754; above 0.5: 0.057
+      phase error against share, 8 equal-count bins: measured <cos dphi> within 2 standard errors of the exact (Rice) value in 8 of 8
+   share of its bin held by a known pulsar term, N = 12, retardation off: 189600 pairs; 10/50/90% [0.1403 0.2537 0.5704]; above 0.1: 0.990; above 0.5: 0.152
+      phase error against share, 8 equal-count bins: measured <cos dphi> within 2 standard errors of the exact (Rice) value in 6 of 8
+   share of its bin held by a known pulsar term, detectable set (strict), retardation on: 151759 pairs; 10/50/90% [0.055  0.1909 0.4456]; above 0.1: 0.794; above 0.5: 0.070
+      phase error against share, 8 equal-count bins: measured <cos dphi> within 2 standard errors of the exact (Rice) value in 7 of 8
+   share of its bin held by a known pulsar term, detectable set (strict), retardation off: 151759 pairs; 10/50/90% [0.1775 0.2914 0.5994]; above 0.1: 1.000; above 0.5: 0.186
+      phase error against share, 8 equal-count bins: measured <cos dphi> within 2 standard errors of the exact (Rice) value in 7 of 8
+   wrote PAPER_figures/job57_P3_phase_error.csv (32 rows)
+   wrote PAPER_figures/job57_P3_share_hist.csv (61 rows)
+   per-bin model fed the real shares, tooth constants and offsets of 6000 (pulsar, N = 12 known set) cases | sky result (same pulsars) | model | difference
+       census | 0.123 | 0.121 +- 0.004 | -0.002
+          0.1 | 0.993 | 0.992 +- 0.001 | -0.000
+          0.3 | 0.902 | 0.906 +- 0.004 | +0.005
+            1 | 0.741 | 0.742 +- 0.006 | +0.001
+            3 | 0.546 | 0.554 +- 0.006 | +0.008
+           10 | 0.353 | 0.363 +- 0.006 | +0.011
+           30 | 0.215 | 0.223 +- 0.005 | +0.007
+          100 | 0.112 | 0.119 +- 0.004 | +0.007
+          300 | 0.063 | 0.065 +- 0.003 | +0.002
+      largest |difference| 0.011
+   wrote PAPER_figures/job57_P3_per_bin_model.csv (9 rows)
+   the running tally (fraction right, all pulsars [95%]; of 80)
+      N = 12                     background_first : 78.0 -> 67.5 -> 15.7 -> 9.6 -> 12.1 -> 11.9
+      N = 12                     binaries_first   : 78.0 -> 16.6 -> 15.7 -> 9.6 -> 12.1 -> 11.9
+      detectable set (strict)    background_first : 69.4 -> 55.0 -> 13.3 -> 8.0 -> 10.1 -> 10.1
+      detectable set (strict)    binaries_first   : 69.4 -> 13.6 -> 13.3 -> 8.0 -> 10.1 -> 10.1
+   wrote PAPER_figures/job57_P3_running_tally.csv (24 rows)
+
+================ Part 4: the older, weaker pulsar term (45 yr) ================
+   N = 12                    : off 0.197 [0.183, 0.210]; others only 0.205 [0.192, 0.219]; frequency only 0.179 [0.168, 0.192]; amplitude only 0.127 [0.119, 0.136]; on 0.120 [0.112, 0.127] | off/on 1.65; of the loss (others-only -> on): frequency only 0.30, amplitude only 0.91
+   detectable set (strict)   : off 0.166 [0.151, 0.182]; others only 0.173 [0.156, 0.190]; frequency only 0.152 [0.138, 0.166]; amplitude only 0.105 [0.096, 0.115]; on 0.100 [0.092, 0.109] | off/on 1.66; of the loss (others-only -> on): frequency only 0.29, amplitude only 0.93
+   every candidate           : off 0.894 [0.884, 0.904]; others only 0.895 [0.885, 0.905]; frequency only 0.847 [0.837, 0.857]; amplitude only 0.767 [0.755, 0.779]; on 0.730 [0.719, 0.741] | off/on 1.22; of the loss (others-only -> on): frequency only 0.29, amplitude only 0.78
+   N = 12 pairs: retarded / unretarded pulsar-term power 10/50/90% [0.261 0.719 0.959]; bins moved [ 0.23  2.4  11.17]
+   what a known pulsar term competes with (N = 12, retardation on): pulsar terms of other binaries (+ half the faint background) [0.283 0.444 0.501]; Earth terms (+ half) [0.314 0.488 0.546]; faint background in all [0.017 0.055 0.134]; timing noise [0.002 0.05  0.378]; arrivals from > 1 bin higher [0.003 0.075 0.171]
+   what a known pulsar term competes with (N = 12, retardation off): pulsar terms of other binaries (+ half the faint background) [0.165 0.427 0.497]; Earth terms (+ half) [0.165 0.427 0.497]; faint background in all [0.006 0.035 0.105]; timing noise [0.006 0.147 0.671]; arrivals from > 1 bin higher [0. 0. 0.]
+   pulsar-term power of all binaries, retarded / unretarded, below 5 nHz: median over pulsars 0.995 (10-90% 0.971-1.014)
+   pulsar-term power of all binaries, retarded / unretarded, 5-10 nHz: median over pulsars 0.927 (10-90% 0.739-1.018)
+   pulsar-term power of all binaries, retarded / unretarded, 10-20 nHz: median over pulsars 0.794 (10-90% 0.502-0.980)
+   pulsar-term power of all binaries, retarded / unretarded, above 20 nHz: median over pulsars 0.547 (10-90% 0.253-0.922)
+   shares against data span (machine runs):
+       45 yr N = 12                  : 189600 pairs; share 10/50/90% [0.052  0.1649 0.4154]; above 0.1: 0.754
+       45 yr detectable set (strict) : 151759 pairs; share 10/50/90% [0.055  0.1909 0.4456]; above 0.1: 0.794
+   wrote PAPER_figures/job57_P4_share_vs_span.csv (2 rows)
+
+wrote job57_data/analysis.json

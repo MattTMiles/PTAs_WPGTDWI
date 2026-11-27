@@ -1,0 +1,8 @@
+"# HEAD 31d823b; job61_fisher_fig.py; UNITS: knees and N in number of binaries, fractions dimensionless, no information column in this file; knee = surviving fraction falls through 0.5 (Job 48 definition); intervals: bootstrap over skies, 16-84%"
+arm,n_pulsars,n_skies,knee_distances_fixed,lo16,hi84,knee_per_pulsar,knee_full,lo16,hi84,knee_full_per_pulsar,N_at_peak_information_fixed,surviving_fraction_at_peak,surviving_fraction_at_knee_by_definition
+n30,30,200,108.62,107.41,109.96,3.6208,99.81,98.94,100.73,3.3271,111,0.4924,0.5
+n58,58,200,210.82,209.99,212.29,3.6349,197.33,196.20,199.06,3.4022,222,0.4800,0.5
+n116,116,200,428.79,427.18,430.61,3.6965,405.12,402.59,406.76,3.4924,445,0.4837,0.5
+n232,232,200,866.76,863.28,868.76,3.7360,817.36,814.80,819.80,3.5231,926,0.4682,0.5
+n464,464,200,1732.78,1726.68,1736.68,3.7344,1627.69,1623.46,1630.69,3.5079,1712,0.5060,0.5
+ipta,135,100,1852.28,1840.93,1860.44,13.7206,1825.18,1815.09,1832.79,13.5199,2746,0.3456,0.5

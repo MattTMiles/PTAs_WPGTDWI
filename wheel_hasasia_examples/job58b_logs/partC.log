@@ -1,0 +1,27 @@
+
+================ noise: own ================
+   N_psr  60: 12 known 0.078 [0.064, 0.094] =   4.7 right (K<3 of those: 0.30 known-set, 0.09 at 10 nHz); detectable set (strict) 0.018 [0.013, 0.025] =   1.1 right (K<3 of those: 0.39 known-set, 0.36 at 10 nHz); detectable set (optimal) 0.030 [0.021, 0.039] =   1.8 right (K<3 of those: 0.34 known-set, 0.23 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 1.6 (2); independent with real antenna patterns 1.6 (1); common Earth-term background 0.7 (1); timing noise only 645; optimal 2.8; equivalent 100-ns pulsars 20
+   N_psr 120: 12 known 0.073 [0.061, 0.085] =   8.8 right (K<3 of those: 0.30 known-set, 0.09 at 10 nHz); detectable set (strict) 0.035 [0.025, 0.046] =   4.2 right (K<3 of those: 0.35 known-set, 0.20 at 10 nHz); detectable set (optimal) 0.055 [0.043, 0.069] =   6.7 right (K<3 of those: 0.31 known-set, 0.12 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 3.8 (4); independent with real antenna patterns 3.8 (4); common Earth-term background 1.5 (1); timing noise only 684; optimal 7.0; equivalent 100-ns pulsars 40
+   N_psr 240: 12 known 0.080 [0.069, 0.093] =  19.1 right (K<3 of those: 0.31 known-set, 0.09 at 10 nHz); detectable set (strict) 0.068 [0.056, 0.082] =  16.3 right (K<3 of those: 0.30 known-set, 0.10 at 10 nHz); detectable set (optimal) 0.098 [0.083, 0.115] =  23.5 right (K<3 of those: 0.31 known-set, 0.07 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 9.0 (9); independent with real antenna patterns 9.0 (9); common Earth-term background 2.9 (3); timing noise only 707; optimal 15.5; equivalent 100-ns pulsars 76
+   N_psr 480: 12 known 0.076 [0.067, 0.087] =  36.7 right (K<3 of those: 0.30 known-set, 0.10 at 10 nHz); detectable set (strict) 0.105 [0.092, 0.120] =  50.6 right (K<3 of those: 0.30 known-set, 0.07 at 10 nHz); detectable set (optimal) 0.152 [0.136, 0.169] =  73.0 right (K<3 of those: 0.34 known-set, 0.05 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 18.8 (19); independent with real antenna patterns 19.4 (19); common Earth-term background 4.2 (4); timing noise only 730; optimal 33.5; equivalent 100-ns pulsars 163
+   growth of the detectable count with array size (independent): power-law index 1.20 over 60-480 pulsars (square root = 0.50)
+   growth of the detectable count with array size (independent, real patterns): power-law index 1.20 over 60-480 pulsars (square root = 0.50)
+   growth of the detectable count with array size (common): power-law index 0.87 over 60-480 pulsars (square root = 0.50)
+
+================ noise: 100 ns for all ================
+   N_psr  60: 12 known 0.132 [0.110, 0.155] =   7.9 right (K<3 of those: 0.20 known-set, 0.05 at 10 nHz); detectable set (strict) 0.049 [0.037, 0.062] =   2.9 right (K<3 of those: 0.24 known-set, 0.13 at 10 nHz); detectable set (optimal) 0.097 [0.076, 0.119] =   5.8 right (K<3 of those: 0.17 known-set, 0.07 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 4.3 (5); independent with real antenna patterns 4.4 (4); common Earth-term background 1.9 (2); timing noise only 703; optimal 8.4; equivalent 100-ns pulsars 60
+   N_psr 120: 12 known 0.134 [0.114, 0.153] =  16.1 right (K<3 of those: 0.16 known-set, 0.05 at 10 nHz); detectable set (strict) 0.113 [0.092, 0.135] =  13.6 right (K<3 of those: 0.18 known-set, 0.06 at 10 nHz); detectable set (optimal) 0.185 [0.160, 0.210] =  22.2 right (K<3 of those: 0.17 known-set, 0.04 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 9.6 (10); independent with real antenna patterns 9.3 (9); common Earth-term background 3.3 (4); timing noise only 723; optimal 17.2; equivalent 100-ns pulsars 120
+   N_psr 240: 12 known 0.130 [0.114, 0.148] =  31.2 right (K<3 of those: 0.18 known-set, 0.06 at 10 nHz); detectable set (strict) 0.206 [0.182, 0.229] =  49.5 right (K<3 of those: 0.18 known-set, 0.03 at 10 nHz); detectable set (optimal) 0.329 [0.303, 0.357] =  79.0 right (K<3 of those: 0.19 known-set, 0.02 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 19.6 (20); independent with real antenna patterns 19.1 (20); common Earth-term background 5.9 (6); timing noise only 740; optimal 34.7; equivalent 100-ns pulsars 240
+   N_psr 480: 12 known 0.135 [0.119, 0.150] =  64.6 right (K<3 of those: 0.19 known-set, 0.06 at 10 nHz); detectable set (strict) 0.347 [0.321, 0.374] = 166.8 right (K<3 of those: 0.20 known-set, 0.02 at 10 nHz); detectable set (optimal) 0.484 [0.458, 0.510] = 232.6 right (K<3 of those: 0.25 known-set, 0.02 at 10 nHz);
+            detectable binaries per sky, mean (median): independent 38.6 (40); independent with real antenna patterns 37.8 (39); common Earth-term background 7.5 (8); timing noise only 753; optimal 69.3; equivalent 100-ns pulsars 480
+   growth of the detectable count with array size (independent): power-law index 1.05 over 60-480 pulsars (square root = 0.50)
+   growth of the detectable count with array size (independent, real patterns): power-law index 1.03 over 60-480 pulsars (square root = 0.50)
+   growth of the detectable count with array size (common): power-law index 0.68 over 60-480 pulsars (square root = 0.50)
+   wrote PAPER_figures/job58b_C_array_size.png, job58b_C_array_size.csv, job58b_C_detectable_vs_size.csv

@@ -1,0 +1,15 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 191 s  raw_S15  skies 100-139  mode gpu2  workers 2  out job57_data/parts_raw_S15
+  [raw_S15 joint sky 134 gpu2] 3 s  records 79  hook 1 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [raw_S15 joint sky 133 gpu2] 3 s  records 79  hook 1 s  pool peak 429 MiB  nvidia-smi -1 MiB
+  [raw_S15 joint sky 137 gpu2] 3 s  records 79  hook 1 s  pool peak 315 MiB  nvidia-smi -1 MiB
+  [raw_S15 joint sky 138 gpu2] 3 s  records 79  hook 1 s  pool peak 235 MiB  nvidia-smi -1 MiB
+  [raw_S15 joint sky 139 gpu2] 2 s  records 79  hook 1 s  pool peak 429 MiB  nvidia-smi -1 MiB
+DONE 5 skies in 8 s wall = 1.6 s per sky = 2252 skies per hour (2 workers, gpu2)

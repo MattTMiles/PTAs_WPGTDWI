@@ -1,0 +1,13 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+real array: 135 pulsars; cos(mu) matrix (135, 400): singular values 1-5 / first = [1.       0.797998 0.574399 0.       0.      ]; rank(1e-9) = 3; |cos mu| max 1.0000
+   timing-noise power x nfac^2, max/min over pulsars: 1.000000000000; nfac range 0.028-4.276
+   prior widths equal the table: True; max |true offset| / sigma_d = 2.67
+synthetic 120 (Job 57): 79 pulsars; cos(mu) matrix (79, 400): singular values 1-5 / first = [1.       0.986966 0.973211 0.963715 0.946621]; rank(1e-9) = 79; |cos mu| max 0.9000
+   timing-noise power x nfac^2, max/min over pulsars: 1.000000000000; nfac range 1.000-1.000

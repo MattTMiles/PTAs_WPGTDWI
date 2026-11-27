@@ -1,5 +1,7 @@
 # JOB 52 — The best case: how many pulsar distances does the sky allow? (Parts 1 and 2)
 
+> **Superseded in part (added by Job 55, 2026-11-12).** Every decode fraction here is on constructed skies (`JOB53_SKIES.md`) with the pulsar-term phase defect (`JOB54_DATA.md`). `JOB54_DATA.md` supersedes: the Part 1 curve (census N = 7 to 12: 0.042–0.053 → 0.028–0.041 on natural skies, corrected; every candidate 0.271 → 0.238), the Part 2 Arm A census figures, and every harness-prior table and figure (do not quote). The detectability marks (6.5 / 10.8) are superseded by `JOB55_MAIN.md`. The qualitative findings (no plateau; flat with timing; Arm A doubles; Arms B and C small; Arm D falls at zero noise because bins above 33 nHz are treated as independent) stand.
+
 HEAD at the time of writing: `74cdf93` (branch `MM_playground`, in sync with `origin`). `wheel_hasasia_examples/` **is now committed** (420 files in that commit). All Job 52 files are uncommitted, written 2026-11-11.
 
 ## Five-line summary

@@ -1,0 +1,49 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+  [heavy six sky 102] 143 s
+  [heavy six sky 103] 147 s
+  [heavy six sky 100] 152 s
+  [heavy six sky 101] 172 s
+  [heavy six sky 105] 155 s
+  [heavy six sky 104] 162 s
+  [heavy six sky 106] 159 s
+  [heavy six sky 107] 152 s
+  [heavy six sky 109] 137 s
+  [heavy six sky 108] 143 s
+  [heavy six sky 111] 122 s
+  [heavy six sky 110] 136 s
+  [heavy six sky 112] 136 s
+  [heavy six sky 114] 134 s
+  [heavy six sky 113] 142 s
+  [heavy six sky 115] 142 s
+  [heavy six sky 118] 161 s
+  [heavy six sky 117] 170 s
+  [heavy six sky 119] 163 s
+  [heavy six sky 116] 178 s
+  [heavy six sky 123] 141 s
+  [heavy six sky 120] 160 s
+  [heavy six sky 122] 154 s
+  [heavy six sky 121] 157 s
+  [heavy six sky 126] 147 s
+  [heavy six sky 124] 160 s
+  [heavy six sky 127] 153 s
+  [heavy six sky 125] 163 s
+  [heavy six sky 130] 129 s
+  [heavy six sky 128] 146 s
+  [heavy six sky 129] 147 s
+  [heavy six sky 131] 145 s
+  [heavy six sky 133] 121 s
+  [heavy six sky 132] 145 s
+  [heavy six sky 135] 133 s
+  [heavy six sky 134] 144 s
+  [heavy six sky 136] 148 s
+  [heavy six sky 139] 122 s
+  [heavy six sky 137] 139 s
+  [heavy six sky 138] 146 s
+TOTAL 1655 s

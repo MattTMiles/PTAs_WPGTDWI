@@ -1,0 +1,9 @@
+psr,rank_by_sigma_d,rule,par_chi2r,sigma_d_pc_used,par_sigma_d_pc_if_px_err_times_sqrt_chi2r,sigma_d_pc_if_inflated,rank_if_inflated,note
+J0437-4715,1,1,145.41,0.11,33.25,0.11,1,prior comes from the checked table: unchanged
+J1909-3744,3,1,32.31,3.00,108.30,3.00,3,prior comes from the checked table: unchanged
+J1744-1134,4,2,2.26,3.68,5.53,4.51,4,inflated par error 5.5 pc is no longer tighter than the table (4.5 pc): rule 2 would fall back to the table
+J2145-0750,7,1,2.30,13.56,30.80,13.56,7,prior comes from the checked table: unchanged
+J1022+1001,9,1,2.29,17.78,60.74,17.78,9,prior comes from the checked table: unchanged
+J1600-3053,17,1,2.83,38.61,300.58,38.61,17,prior comes from the checked table: unchanged
+J1652-4838,27,2,2.03,64.58,93.29,93.29,33,prior comes from the par file
+J1045-4509,29,4,2.61,67.74,,67.74,29,prior comes from the dispersion measure: unchanged

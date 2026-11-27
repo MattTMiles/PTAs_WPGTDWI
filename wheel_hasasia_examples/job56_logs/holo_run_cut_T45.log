@@ -1,0 +1,100 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 54 s  cut_T45
+  [stat sky 110] 84 s  records 79 info 1
+[progress] stat 1/40, 138 s
+  [stat sky 101] 84 s  records 79 info 1
+  [stat sky 102] 84 s  records 79 info 1
+  [stat sky 115] 84 s  records 79 info 1
+  [stat sky 114] 84 s  records 79 info 1
+  [stat sky 107] 85 s  records 79 info 1
+  [stat sky 109] 86 s  records 79 info 1
+  [stat sky 106] 111 s  records 79 info 1
+  [stat sky 112] 111 s  records 79 info 1
+  [stat sky 108] 112 s  records 79 info 1
+  [stat sky 105] 113 s  records 79 info 1
+[progress] stat 11/40, 168 s
+  [stat sky 103] 114 s  records 79 info 1
+  [stat sky 104] 115 s  records 79 info 1
+  [stat sky 113] 115 s  records 79 info 1
+  [stat sky 100] 115 s  records 79 info 1
+  [stat sky 111] 116 s  records 79 info 1
+  [stat sky 117] 83 s  records 79 info 1
+  [stat sky 118] 83 s  records 79 info 1
+  [stat sky 116] 84 s  records 79 info 1
+  [stat sky 120] 83 s  records 79 info 1
+  [stat sky 119] 84 s  records 79 info 1
+[progress] stat 21/40, 223 s
+  [stat sky 121] 84 s  records 79 info 1
+  [stat sky 122] 83 s  records 79 info 1
+  [stat sky 125] 82 s  records 79 info 1
+  [stat sky 123] 90 s  records 79 info 1
+  [stat sky 124] 91 s  records 79 info 1
+  [stat sky 126] 106 s  records 79 info 1
+  [stat sky 127] 106 s  records 79 info 1
+  [stat sky 128] 106 s  records 79 info 1
+  [stat sky 129] 106 s  records 79 info 1
+  [stat sky 130] 106 s  records 79 info 1
+[progress] stat 31/40, 275 s
+  [stat sky 131] 106 s  records 79 info 1
+  [stat sky 132] 70 s  records 79 info 1
+  [stat sky 134] 70 s  records 79 info 1
+  [stat sky 135] 70 s  records 79 info 1
+  [stat sky 133] 71 s  records 79 info 1
+  [stat sky 137] 69 s  records 79 info 1
+  [stat sky 136] 70 s  records 79 info 1
+  [stat sky 138] 70 s  records 79 info 1
+  [stat sky 139] 52 s  records 79 info 1
+[stat] records 3160 skies 40
+  [joint sky 110] 158 s  records 79 info 1
+[progress] joint 1/40, 460 s
+  [joint sky 100] 165 s  records 79 info 1
+  [joint sky 109] 165 s  records 79 info 1
+  [joint sky 106] 165 s  records 79 info 1
+  [joint sky 114] 167 s  records 79 info 1
+  [joint sky 102] 168 s  records 79 info 1
+  [joint sky 115] 168 s  records 79 info 1
+  [joint sky 112] 168 s  records 79 info 1
+  [joint sky 105] 170 s  records 79 info 1
+  [joint sky 101] 233 s  records 79 info 1
+  [joint sky 108] 236 s  records 79 info 1
+[progress] joint 11/40, 538 s
+  [joint sky 104] 252 s  records 79 info 1
+  [joint sky 113] 257 s  records 79 info 1
+  [joint sky 107] 274 s  records 79 info 1
+  [joint sky 111] 286 s  records 79 info 1
+  [joint sky 103] 295 s  records 79 info 1
+  [joint sky 119] 160 s  records 79 info 1
+  [joint sky 116] 168 s  records 79 info 1
+  [joint sky 123] 159 s  records 79 info 1
+  [joint sky 118] 166 s  records 79 info 1
+  [joint sky 120] 165 s  records 79 info 1
+[progress] joint 21/40, 633 s
+  [joint sky 117] 168 s  records 79 info 1
+  [joint sky 124] 164 s  records 79 info 1
+  [joint sky 121] 167 s  records 79 info 1
+  [joint sky 122] 174 s  records 79 info 1
+  [joint sky 125] 228 s  records 79 info 1
+  [joint sky 126] 236 s  records 79 info 1
+  [joint sky 132] 152 s  records 79 info 1
+  [joint sky 135] 150 s  records 79 info 1
+  [joint sky 137] 151 s  records 79 info 1
+  [joint sky 138] 150 s  records 79 info 1
+[progress] joint 31/40, 786 s
+  [joint sky 136] 153 s  records 79 info 1
+  [joint sky 133] 160 s  records 79 info 1
+  [joint sky 139] 153 s  records 79 info 1
+  [joint sky 134] 162 s  records 79 info 1
+  [joint sky 127] 238 s  records 79 info 1
+  [joint sky 128] 237 s  records 79 info 1
+  [joint sky 129] 223 s  records 79 info 1
+  [joint sky 131] 206 s  records 79 info 1
+  [joint sky 130] 216 s  records 79 info 1
+[joint] records 3160 skies 40
+TOTAL 804 s

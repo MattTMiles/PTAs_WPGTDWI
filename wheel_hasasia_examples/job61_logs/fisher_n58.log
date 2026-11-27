@@ -1,0 +1,9 @@
+[n58] pulsars 58  N_max 500  grid 106 points  skies 200  processes 5 x 3 threads
+   1 skies, 0 s wall, last sky 0.1 s, n_ok 500
+   5 skies, 0 s wall, last sky 0.1 s, n_ok 500
+   20 skies, 1 s wall, last sky 0.1 s, n_ok 500
+   50 skies, 1 s wall, last sky 0.1 s, n_ok 500
+   100 skies, 3 s wall, last sky 0.1 s, n_ok 500
+   150 skies, 4 s wall, last sky 0.1 s, n_ok 500
+   200 skies, 6 s wall, last sky 0.1 s, n_ok 500
+DONE n58 200 skies in 6 s

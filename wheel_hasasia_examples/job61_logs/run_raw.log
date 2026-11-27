@@ -1,0 +1,93 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 52 s  population raw
+[start] raw_45  kind small  skies 100-139  workers 3  patterns on
+  [raw_45 sky 101] stat+count 3.8 s  fit 7 s  detectable 3 (at 5: 2)  records 135
+  [raw_45 sky 102] stat+count 3.8 s  fit 7 s  detectable 7 (at 5: 2)  records 135
+  [raw_45 sky 100] stat+count 3.9 s  fit 7 s  detectable 5 (at 5: 4)  records 135
+  [raw_45 sky 104] stat+count 3.5 s  fit 6 s  detectable 4 (at 5: 1)  records 135
+  [raw_45 sky 103] stat+count 3.6 s  fit 6 s  detectable 5 (at 5: 2)  records 135
+  [raw_45 sky 105] stat+count 3.5 s  fit 6 s  detectable 5 (at 5: 3)  records 135
+  [raw_45 sky 107] stat+count 3.7 s  fit 7 s  detectable 5 (at 5: 1)  records 135
+  [raw_45 sky 106] stat+count 3.7 s  fit 7 s  detectable 6 (at 5: 4)  records 135
+  [raw_45 sky 108] stat+count 3.8 s  fit 7 s  detectable 5 (at 5: 3)  records 135
+  [raw_45 sky 110] stat+count 3.6 s  fit 6 s  detectable 10 (at 5: 2)  records 135
+  [raw_45 sky 109] stat+count 3.6 s  fit 6 s  detectable 5 (at 5: 2)  records 135
+  [raw_45 sky 111] stat+count 3.6 s  fit 6 s  detectable 4 (at 5: 1)  records 135
+  [raw_45 sky 112] stat+count 3.6 s  fit 6 s  detectable 5 (at 5: 1)  records 135
+  [raw_45 sky 113] stat+count 3.6 s  fit 6 s  detectable 4 (at 5: 2)  records 135
+  [raw_45 sky 114] stat+count 3.6 s  fit 6 s  detectable 5 (at 5: 1)  records 135
+  [raw_45 sky 115] stat+count 3.6 s  fit 7 s  detectable 4 (at 5: 4)  records 135
+  [raw_45 sky 116] stat+count 3.7 s  fit 7 s  detectable 4 (at 5: 0)  records 135
+  [raw_45 sky 117] stat+count 3.7 s  fit 7 s  detectable 4 (at 5: 1)  records 135
+  [raw_45 sky 118] stat+count 3.6 s  fit 6 s  detectable 4 (at 5: 2)  records 135
+  [raw_45 sky 119] stat+count 3.6 s  fit 6 s  detectable 3 (at 5: 1)  records 135
+  [raw_45 sky 120] stat+count 3.6 s  fit 6 s  detectable 3 (at 5: 1)  records 135
+  [raw_45 sky 121] stat+count 3.6 s  fit 6 s  detectable 6 (at 5: 2)  records 135
+  [raw_45 sky 122] stat+count 3.7 s  fit 6 s  detectable 1 (at 5: 1)  records 135
+  [raw_45 sky 123] stat+count 3.6 s  fit 6 s  detectable 4 (at 5: 1)  records 135
+  [raw_45 sky 124] stat+count 3.6 s  fit 6 s  detectable 7 (at 5: 3)  records 135
+  [raw_45 sky 125] stat+count 3.7 s  fit 6 s  detectable 4 (at 5: 2)  records 135
+  [raw_45 sky 126] stat+count 3.6 s  fit 6 s  detectable 4 (at 5: 2)  records 135
+  [raw_45 sky 127] stat+count 3.7 s  fit 7 s  detectable 5 (at 5: 1)  records 135
+  [raw_45 sky 128] stat+count 3.6 s  fit 6 s  detectable 2 (at 5: 1)  records 135
+  [raw_45 sky 129] stat+count 3.6 s  fit 6 s  detectable 3 (at 5: 0)  records 135
+  [raw_45 sky 130] stat+count 3.7 s  fit 6 s  detectable 5 (at 5: 0)  records 135
+  [raw_45 sky 132] stat+count 3.6 s  fit 6 s  detectable 7 (at 5: 2)  records 135
+  [raw_45 sky 131] stat+count 3.7 s  fit 6 s  detectable 4 (at 5: 1)  records 135
+  [raw_45 sky 133] stat+count 3.6 s  fit 6 s  detectable 6 (at 5: 3)  records 135
+  [raw_45 sky 134] stat+count 3.6 s  fit 6 s  detectable 1 (at 5: 0)  records 135
+  [raw_45 sky 135] stat+count 3.7 s  fit 6 s  detectable 1 (at 5: 1)  records 135
+  [raw_45 sky 136] stat+count 3.6 s  fit 7 s  detectable 6 (at 5: 1)  records 135
+  [raw_45 sky 137] stat+count 3.7 s  fit 7 s  detectable 1 (at 5: 0)  records 135
+  [raw_45 sky 138] stat+count 3.6 s  fit 7 s  detectable 6 (at 5: 2)  records 135
+  [raw_45 sky 139] stat+count 3.2 s  fit 6 s  detectable 5 (at 5: 1)  records 135
+DONE raw_45 40 skies in 140 s
+[start] raw_15  kind small  skies 100-139  workers 3  patterns on
+  [raw_15 sky 102] stat+count 3.0 s  fit 6 s  detectable 2 (at 5: 1)  records 135
+  [raw_15 sky 101] stat+count 3.0 s  fit 6 s  detectable 2 (at 5: 1)  records 135
+  [raw_15 sky 100] stat+count 3.1 s  fit 6 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 103] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 104] stat+count 2.7 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 105] stat+count 2.7 s  fit 5 s  detectable 3 (at 5: 1)  records 135
+  [raw_15 sky 106] stat+count 2.8 s  fit 5 s  detectable 4 (at 5: 1)  records 135
+  [raw_15 sky 107] stat+count 2.8 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 108] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 109] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 111] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 110] stat+count 2.8 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 112] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 114] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 113] stat+count 2.8 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 115] stat+count 2.7 s  fit 5 s  detectable 3 (at 5: 1)  records 135
+  [raw_15 sky 116] stat+count 2.7 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 117] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 118] stat+count 2.7 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 119] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 120] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 121] stat+count 2.7 s  fit 5 s  detectable 2 (at 5: 1)  records 135
+  [raw_15 sky 122] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 123] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 124] stat+count 2.8 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 125] stat+count 2.8 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 126] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 128] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 127] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 129] stat+count 2.7 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 132] stat+count 2.8 s  fit 5 s  detectable 2 (at 5: 0)  records 135
+  [raw_15 sky 131] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 130] stat+count 2.8 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 133] stat+count 2.7 s  fit 5 s  detectable 3 (at 5: 0)  records 135
+  [raw_15 sky 134] stat+count 2.7 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 135] stat+count 2.7 s  fit 5 s  detectable 1 (at 5: 1)  records 135
+  [raw_15 sky 136] stat+count 2.8 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 138] stat+count 2.8 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+  [raw_15 sky 137] stat+count 2.8 s  fit 5 s  detectable 0 (at 5: 0)  records 135
+  [raw_15 sky 139] stat+count 2.3 s  fit 5 s  detectable 1 (at 5: 0)  records 135
+DONE raw_15 40 skies in 112 s

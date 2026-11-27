@@ -1,0 +1,17 @@
+order,step,what_is_added,span_yr,frac_right,lo95,hi95,count_of_135
+background first,1,Known binaries and timing noise only,45,0.4914,0.4443,0.5409,66.34
+background first,2,Add the faint background,45,0.2664,0.2326,0.2992,35.97
+background first,3,Add every other binary,45,0.0719,0.0624,0.0811,9.70
+background first,4,Add the pulsar term's time delay (the reference),45,0.0506,0.0455,0.0559,6.83
+background first,5,Timing ×10,45,0.0679,0.0613,0.0747,9.17
+background first,6,Perfect timing,45,0.0689,0.0622,0.0760,9.31
+background first,7,20-year span (timing ×1),20,0.0170,0.0156,0.0185,2.30
+background first,7,15-year span (timing ×1),15,0.0145,0.0134,0.0157,1.96
+binaries first,1,Known binaries and timing noise only,45,0.4914,0.4443,0.5409,66.34
+binaries first,2,Add every other binary,45,0.0741,0.0647,0.0834,10.00
+binaries first,3,Add the faint background,45,0.0719,0.0624,0.0811,9.70
+binaries first,4,Add the pulsar term's time delay (the reference),45,0.0506,0.0455,0.0559,6.83
+binaries first,5,Timing ×10,45,0.0679,0.0613,0.0747,9.17
+binaries first,6,Perfect timing,45,0.0689,0.0622,0.0760,9.31
+binaries first,7,20-year span (timing ×1),20,0.0170,0.0156,0.0185,2.30
+binaries first,7,15-year span (timing ×1),15,0.0145,0.0134,0.0157,1.96

@@ -1,0 +1,11 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+natural population: source counts x 0.2360
+[load] 87 s  natr_S45  skies 100-139  mode gpu2  workers 2  out job57_data/parts_natr_S45
+DONE 0 skies in 0 s wall = 0.1 s per sky = 0 skies per hour (2 workers, gpu2)

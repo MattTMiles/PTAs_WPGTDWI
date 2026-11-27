@@ -80,6 +80,55 @@ def natural_pop(j):
     return sd, f, h, h**2*f*NS["T_OBS"], S
 
 
+# ---- Job 56 Part B: third sky type, holodeck realisations (default off: only sky="holodeck" reaches this) ----
+HOLO_DIR = os.environ.get("JOB57_HOLO_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "job56_data", "holodeck"))
+HOLO_J0 = 100                                  # holodeck sky j uses realisation j - HOLO_J0 (real_000.npz ...)
+HOLO_UL = os.environ.get("JOB56_HOLO_UL", "cut")   # "cut": remove sources above the CW upper limit h95_of_f; "raw": keep all
+_HOLO = {}
+
+
+def _rebin_power(e_from, s_from, e_to):
+    """Sum-conserving rebin of a per-bin sum (sum of h^2 per bin, taken as flat in f inside each bin)."""
+    lo = np.maximum(e_from[:-1][None, :], e_to[:-1][:, None]); hi = np.minimum(e_from[1:][None, :], e_to[1:][:, None])
+    return (np.maximum(hi-lo, 0.0)/np.diff(e_from)[None, :]) @ s_from
+
+
+def holodeck_load(r, ul=None):
+    """Realisation r (job56_holo_gen.py) in the notebook's conventions.  Nothing rescaled.
+    f: uniform inside the source's 45-yr holodeck bin (holodeck puts every source at the bin centre);
+    h = KH (Mc (1+z))^(5/3) f^(2/3) / d_L  (notebook SRC_AMP form), d_L = (1+z) d_com(z_final) from holodeck's cosmology;
+    sea = holodeck background (everything below the 1,000 loudest per 45-yr bin), sum of h^2 rebinned onto the
+    30-yr machine bins and written as hc^2 per 30-yr bin = sum h^2 * bin_cent * T_OBS  (the units of S_faint)."""
+    ul = HOLO_UL if ul is None else ul
+    if (r, ul) in _HOLO: return _HOLO[(r, ul)]
+    d = np.load(os.path.join(HOLO_DIR, f"real_{r:03d}.npz"), allow_pickle=True)
+    e45 = d["edges45"]; b = d["bin"].astype(int); z = d["z_final"]; q = d["mrat"]
+    mc = d["mtot_msun"]*q**0.6/(1.0+q)**1.2                      # source-frame chirp mass [Msun]
+    f = e45[b]+np.random.default_rng(56000+r).uniform(0, 1, len(b))*np.diff(e45)[b]
+    dl = (1.0+z)*d["dcom_m"]
+    amp = NS["KH"]*(mc*NS["MSUN"]*(1.0+z))**(5.0/3.0)/dl
+    h = amp*f**(2.0/3.0)
+    s45 = d["hc_bg"]**2/(d["fcent"]*float(d["T45"]))            # background sum of h^2 per 45-yr bin (hc^2 = sum h^2 f/df)
+    be = NS["bin_edges"]; bc = NS["bin_cent"]
+    sea = _rebin_power(e45, s45, be)*bc*NS["T_OBS"]
+    above = h > NS["h95_of_f"](f)
+    kp = ~above if ul == "cut" else np.ones(len(f), bool)
+    out = dict(f=f[kp], h=h[kp], mc=mc[kp], z=z[kp], q=q[kp], dl=dl[kp], bin45=b[kp], sea=sea, e45=e45, s45=s45,
+               n_above=int(above.sum()), hc_bg=d["hc_bg"], hc_ss=d["hc_ss"], fcent=d["fcent"], amp_all=amp, bin_all=b)
+    _HOLO[(r, ul)] = out
+    return out
+
+
+def holodeck_pop(j):
+    """Holodeck sky for the machine: (realisation, f, h, P0 = h^2 f T_OBS, sea per 30-yr bin); fills NAT_TC, NAT_REJ."""
+    r = j-HOLO_J0; d = holodeck_load(r)
+    f, h = d["f"], d["h"]
+    NAT_REJ[j] = d["n_above"] if HOLO_UL == "cut" else 0
+    ts = TSUN*d["mc"]*((1.0+d["z"]) if MASS == "z" else 1.0)
+    NAT_TC[j] = (5.0/256.0)*ts**(-5.0/3.0)*(np.pi*f)**(-8.0/3.0)
+    return r, f, h, h**2*f*NS["T_OBS"], d["sea"]
+
+
 def census_priors():
     import csv
     rows = list(csv.DictReader(open(os.path.join(J.BASE, "job45_t2_parallax_census.csv"))))
@@ -114,7 +163,12 @@ def _decode_fine(c, kap, sd, kmax):
 
 def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors="harness",
               fine=True, arms=ARMS12, verbose=False, tau0=False, hook=None, arr_ovr=None,
-              fmax_cand=3e-8, cand_cap=1300, fgrid_max=3.3e-8, sky="constructed", mass="exact", noskip=False, cand_bg=0):
+              fmax_cand=3e-8, cand_cap=1300, fgrid_max=3.3e-8, sky="constructed", mass="exact", noskip=False, cand_bg=0, sea_scale="legacy", array=None):
+    # array (Job 58b, default None = Jobs 49-57 unchanged): a real pulsar array, dict of arrays over pulsars:
+    #   ra, dec [rad], dist_pc, sig_pc (prior width), nfac (timing-noise factor: this pulsar's white noise is 100 ns / nfac per 14 days).
+    #   One machine pulsar per row, none dropped for red noise; every source of a sky gets one random sky position, so all
+    #   pulsar-source angles of a sky are consistent (no clip of cos mu to +-0.9); array SNR sums nfac^2 over the pulsars in
+    #   place of 120; the booked 12-source decode list (Jobs 43-50) is not built (the joint fit does not use it).
     # noskip (Job 54): keep skies whose booked list has fewer than two usable sources (default: skip, as Jobs 49-53)
     # mass (natural skies only): "exact" = each source's own drawn (Mc, z); "lookup" = _mcz_tc as Jobs 50-52
     # Job 53 addition (default = Jobs 49-52): sky = "constructed" (_pop18: three sources per
@@ -130,6 +184,10 @@ def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors=
     depro_sigma = NS["depro_sigma"]; C = NS["C_PC_S"]; YR_S = NS["YR_S"]; T_OBS = NS["T_OBS"]
     TOOTH_W = NS["TOOTH_W"]; be = NS["bin_edges"]; bc = NS["bin_cent"]; alias24 = NS["alias_score24"]
     Ts = T*YR_S; half = 100.0/Ts; sc = Ts/T_OBS
+    # Job 57: the faint background ("sea") per bin of the fit.  sea[] is the summed h^2 f T_OBS of the faint sources in a
+    # 30-yr bin, the same units as P0.  A 1/Ts bin holds T_OBS/Ts times as many of them, each with Ts/T_OBS times the
+    # power, so the sum per bin does not depend on the span: factor 1 ("fixed").  Jobs 43-56 used T_OBS/Ts ("legacy").
+    SEAF = {"legacy": T_OBS/Ts, "fixed": 1.0}[sea_scale]
     if priors == "census":
         cD, cS = census_priors()
     # marg amplitude stream is sequential over skies 0..: replay it
@@ -141,21 +199,32 @@ def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors=
         rt = rts[j] if marg else (1.0 if rate is None else rate)
         if sky == "natural": sd, f2, h2, P0, sea = natural_pop(j)
         elif sky == "constructed": sd, f2, h2, P0, sea = _pop18(j % 50, 0.35)
+        elif sky == "holodeck": sd, f2, h2, P0, sea = holodeck_pop(j)
         else: raise ValueError(sky)
         rng = np.random.default_rng(seed0+sd+977*j); Np = 120
+        if array is not None: Np = len(array["sig_pc"])
         beta = np.arcsin(rng.uniform(-1, 1, Np)); Dk = rng.uniform(0.5, 3.0, Np)
         px = 2.34/np.cos(beta)**2*Dk**2*10.0*np.sqrt(30.0/T); pb = 3.0*(T/30.0)**(-2.5)
         pri = np.maximum(np.where(rng.random(Np) < 0.7, np.minimum(px, pb), px), 0.05)
         Arn, _g = rn_draw(Np); rncl = Arn == 0.0
         r = inv_rate(f2, h2, P0, sea, T, rate=rt)
+        NEFF = 120.0
+        if array is not None:
+            r = None; rncl = np.ones(Np, bool); nfac = np.asarray(array["nfac"], float); NEFF = float(np.sum(nfac**2))
+            ra_ = np.asarray(array["ra"], float); de_ = np.asarray(array["dec"], float)
+            phat = np.stack([np.cos(de_)*np.cos(ra_), np.cos(de_)*np.sin(ra_), np.sin(de_)], 1)
+            rs_ = np.random.default_rng([58, 1, seed0, j]); cz_ = rs_.uniform(-1, 1, len(f2)); az_ = rs_.uniform(0, 2*np.pi, len(f2))
+            shat = np.stack([np.sqrt(1-cz_**2)*np.cos(az_), np.sqrt(1-cz_**2)*np.sin(az_), cz_], 1)
         if r is None:
-            if not noskip: continue
+            if not noskip and array is None: continue
             ks = np.zeros(0, int); sig = fk = rp = arr = np.zeros(0)     # Job 54: no usable booked list; the joint fit does not need one
         else:
             ks, sig, fk, rp, arr = r
         if priors == "census":
             rc = np.random.default_rng([50, 7, seed0, j]); pick = rc.integers(0, len(cD), Np)
             Dk = cD[pick].copy(); pri = np.maximum(cS[pick], 0.05)
+        if array is not None:
+            Dk = np.asarray(array["dist_pc"], float)/1e3; pri = np.maximum(np.asarray(array["sig_pc"], float), 0.05)
         CB = J._sky_contrib(f2, P0, sea, ks, T, rt)
         sconf = np.sqrt(np.maximum(sig**2-1/np.maximum(rp, 1e-9)**2, 0.0))
         Dfac12 = np.array([depro_sigma(sconf[a], 1e15, fk[a], 0, "loo")**2/max(sconf[a]**2, 1e-300)
@@ -163,34 +232,35 @@ def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors=
         # ---- candidates (inv_rate l.490-494, with timing noise / sens_n) --------------
         nt = T*365.25/14.0
         rp_all = (h2/(2*np.pi*f2))*np.sqrt(nt/2)/(100.0*1e-9)*sens_n
-        arr_all = rp_all*np.sqrt(0.2*120)
+        arr_all = rp_all*np.sqrt(0.2*NEFF)
         cand = np.where((arr_all >= 3.0) & (f2 >= 2e-9) & (f2 <= fmax_cand) & (rp_all >= 3.0))[0]
         if len(cand) > cand_cap: cand = cand[np.argsort(rp_all[cand])[::-1][:cand_cap]]
         if cand_bg:      # Job 54: also admit the cand_bg in-band sources loudest against timing noise + background, whatever their single-pulsar SNR
             tg = np.where((arr_all >= 3.0) & (f2 >= 2e-9) & (f2 <= fmax_cand))[0]; gEt = np.zeros(len(tg))
             for lo in range(0, len(f2), 4000):
                 gEt += (np.sinc((f2[lo:lo+4000, None]-f2[None, tg])*Ts)**2*P0[lo:lo+4000, None]).sum(0)
-            bs_ = sea[np.clip(np.digitize(f2[tg], be)-1, 0, len(bc)-1)]*(T_OBS/Ts)
+            bs_ = sea[np.clip(np.digitize(f2[tg], be)-1, 0, len(bc)-1)]*SEAF
             oth_ = np.maximum(2*(gEt-P0[tg])*sc+2*bs_, 0)*rt; Nt_ = P0[tg]*sc*2.0/np.maximum(rp_all[tg], 1e-9)**2
             cand = np.union1d(cand, tg[np.argsort(arr_all[tg]/np.sqrt(1.0+oth_/Nt_))[::-1][:cand_bg]])
         cand = np.union1d(cand, ks)                      # booked list always inside
         pos12 = np.searchsorted(cand, ks)                # position of booked sources
         nC = len(cand); fc = f2[cand]; Pc = P0[cand]
-        tc_all = NAT_TC[j] if (sky == "natural" and mass == "exact") else _mcz_tc(f2, h2)
+        tc_all = NAT_TC[j] if (sky in ("natural", "holodeck") and mass == "exact") else _mcz_tc(f2, h2)
         # static Earth-term field gE(f) = sum_j sinc^2((f_j-f)T) P_j (T/T_OBS) on a fine grid
         fg8 = np.arange(0.3e-9, fgrid_max, 1.0/(8*Ts)); fg8T = (fg8*Ts).astype(np.float32)
         gE8 = np.zeros(len(fg8)); f32 = (f2*Ts).astype(np.float32); P32 = P0.astype(np.float32)
         for lo in range(0, len(f2), 6000):
             gE8 += (np.sinc(f32[lo:lo+6000, None]-fg8T[None, :])**2*P32[lo:lo+6000, None]).sum(0, dtype=np.float64)
         gEs = CubicSpline(fg8, gE8*sc)
-        bsea = lambda f: sea[np.clip(np.digitize(f, be)-1, 0, len(bc)-1)]*(T_OBS/Ts)
+        bsea = lambda f: sea[np.clip(np.digitize(f, be)-1, 0, len(bc)-1)]*SEAF
         Dc = lambda f: np.array([depro_sigma(1.0, 1e15, x, 0, "loo")**2 for x in np.atleast_1d(f)])
         D_off = Dc(fc)
         X_off = np.maximum(2*(gEs(fc)-Pc*sc)+2*bsea(fc), 0)*rt/(Pc*sc)
-        rho_off = rp_all[cand]
+        rho_off = rp_all[cand]; rho_ref = rho_off
         anchors = np.zeros(nC, int); nmov = []; ndrift = [0, 0]
         for i in range(Np):
             if not rncl[i]: continue
+            if array is not None: rho_off = rho_ref*nfac[i]
             # ---------------- booked stream, exactly as collect36m ----------------------
             sg = np.array([depro_sigma(np.sqrt(max(sig[a]**2-1/max(rp[a], 1e-9)**2, 0.0)),
                                        rp[a], fk[a], i, "loo") for a in range(len(ks))])
@@ -219,6 +289,7 @@ def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors=
             if Lt is None: Lt = Lt_aux
             mu_all = np.arccos(rx.uniform(-0.9, 0.9, len(f2)))
             un = rx.normal(0, 1, (3, nC)); uray = rx.rayleigh(1.0, nC)
+            if array is not None: mu_all = np.arccos(np.clip(shat @ phat[i], -1.0, 1.0))
             if mu12 is not None:
                 mu_all[ks[ia_ok]] = mu12
             mu = mu_all[cand]
@@ -331,6 +402,7 @@ def collect50(skies, T=45, marg=True, rate=None, seed0=8000, sens_n=1.0, priors=
                     rec["dL_"+rs] = float(dL)
             if hook is not None: rec.update(hook.psr(locals()))
             out.append(rec)
+        rho_off = rho_ref
         info.append(dict(sky=j, rate=rt, ncand=int(nC), n12=int(len(ks)), anchors=anchors,
                          is12=np.isin(cand, ks), nmov_med=float(np.median(nmov)), nsrc=int(len(f2)),
                          drift_gt1=ndrift[0], drift_n=ndrift[1],

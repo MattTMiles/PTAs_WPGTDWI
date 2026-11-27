@@ -1,0 +1,80 @@
+Collecting pygedm
+  Downloading pygedm-3.3.0.tar.gz (57 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × python setup.py egg_info did not run successfully.
+  │ exit code: 1
+  ╰─> [60 lines of output]
+      /home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/dist.py:599: SetuptoolsDeprecationWarning: Invalid dash-separated key 'description-file' in 'metadata' (setup.cfg), please use the underscore name 'description_file' instead.
+      !!
+      
+              ********************************************************************************
+              Usage of dash-separated 'description-file' will not be supported in future
+              versions. Please use the underscore name 'description_file' instead.
+      
+              This deprecation is overdue, please update your project and remove deprecated
+              calls to avoid build errors in the future.
+      
+              See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+              ********************************************************************************
+      
+      !!
+        opt = self._enforce_underscore(opt, section)
+      /home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/__init__.py:92: _DeprecatedInstaller: setuptools.installer and fetch_build_eggs are deprecated.
+      !!
+      
+              ********************************************************************************
+              Requirements should be satisfied by a PEP 517 installer.
+              If you are using pip, you can try `pip install --use-pep517`.
+      
+              This deprecation is overdue, please update your project and remove deprecated
+              calls to avoid build errors in the future.
+              ********************************************************************************
+      
+      !!
+        dist.fetch_build_eggs(dist.setup_requires)
+      Traceback (most recent call last):
+        File "<string>", line 2, in <module>
+        File "<pip-setuptools-caller>", line 35, in <module>
+        File "/tmp/pip-install-wtnxmj20/pygedm_2af3ac404c0c4f7597e9ff383642c1d9/setup.py", line 145, in <module>
+          setup(
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/__init__.py", line 114, in setup
+          _install_setup_requires(attrs)
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/__init__.py", line 87, in _install_setup_requires
+          _fetch_build_eggs(dist)
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/__init__.py", line 92, in _fetch_build_eggs
+          dist.fetch_build_eggs(dist.setup_requires)
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/dist.py", line 766, in fetch_build_eggs
+          return _fetch_build_eggs(self, requires)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/installer.py", line 54, in _fetch_build_eggs
+          resolved_dists = [_fetch_build_egg_no_warn(dist, req) for req in needed_reqs]
+                                                                           ^^^^^^^^^^^
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/installer.py", line 52, in <genexpr>
+          req for req in missing_reqs if not req.marker or req.marker.evaluate()
+                         ^^^^^^^^^^^^
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/installer.py", line 40, in _present
+          return any(_dist_matches_req(dist, req) for dist in metadata.distributions())
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/installer.py", line 40, in <genexpr>
+          return any(_dist_matches_req(dist, req) for dist in metadata.distributions())
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/setuptools/installer.py", line 64, in _dist_matches_req
+          packaging.utils.canonicalize_name(egg_dist.name)
+        File "/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/packaging/utils.py", line 96, in canonicalize_name
+          value = name.lower().replace("_", "-").replace(".", "-")
+                  ^^^^^^^^^^
+      AttributeError: 'NoneType' object has no attribute 'lower'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+EXIT 1

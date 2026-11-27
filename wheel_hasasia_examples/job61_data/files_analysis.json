@@ -1,0 +1,82 @@
+[
+ [
+  "table1_headline.csv",
+  "job61_analysis.py:Part 1",
+  ""
+ ],
+ [
+  "table2_by_pulsar.csv",
+  "job61_analysis.py:Part 2",
+  "one row per pulsar, sorted by sigma_d; fractions are over the 200 skies"
+ ],
+ [
+  "table3_running_tally.csv",
+  "job61_analysis.py:Part 3",
+  ""
+ ],
+ [
+  "table4_shares.csv",
+  "job61_analysis.py:Part 4.1",
+  "share = own power in its bins / (own + unmodelled power of the reference fit in the same bins, weighted by its leakage profile)"
+ ],
+ [
+  "fig1_phase_error_vs_share.csv",
+  "job61_analysis.py:Part 4.2 / figure 1",
+  "45 yr; eight equal-count bins of share; exact relation: <cos dphi> = sqrt(pi k)/2 exp(-k/2) [I0(k/2) + I1(k/2)], k = share/(1-share)"
+ ],
+ [
+  "fig1_exact_curve.csv",
+  "job61_analysis.py:Part 4.2 / figure 1",
+  ""
+ ],
+ [
+  "fig1_share_histogram.csv",
+  "job61_analysis.py:Part 4.2 / figure 1",
+  "45 yr, known pulsar terms"
+ ],
+ [
+  "fig1_phase_error_vs_share.png",
+  "job61_analysis.py:Part 4.2 / figure 1",
+  "quick look"
+ ],
+ [
+  "table4_per_bin_model.csv",
+  "job61_analysis.py:Part 4.3",
+  "45 yr; model: each known pulsar term = unit phasor + complex Gaussian of variance (1-share)/share, the fit's grid and prior; same pulsars in both columns"
+ ],
+ [
+  "fig5_vs_prior_width.png",
+  "job61_analysis.py:Part 4.3 / figure 5",
+  "quick look"
+ ],
+ [
+  "fig5_vs_prior_width.csv",
+  "job61_analysis.py:Part 4.3 / figure 5",
+  "45 yr, timing x1, 200 skies; every pulsar given the same prior width, truth kept at the same number of widths from the centre"
+ ],
+ [
+  "table4_time_delay.csv",
+  "job61_analysis.py:Part 4.4",
+  "45 yr diagnostics; half the faint background is counted with pulsar terms and half with Earth terms"
+ ],
+ [
+  "table5_robustness.csv",
+  "job61_analysis.py:Part 5",
+  "skies 100-139 unless n_skies says otherwise"
+ ],
+ [
+  "fig3_map_overlay.json",
+  "job61_analysis.py:Part 6.3",
+  "shares of known pulsar terms (10th / median / 90th percentile) and the 135 sigma_d values, for overlay on the Job 58a map"
+ ],
+ [
+  "fig4_vs_number_known.png",
+  "job61_analysis.py:Part 6.4",
+  "quick look"
+ ],
+ [
+  "fig4_vs_number_known.csv",
+  "job61_analysis.py:Part 6.4",
+  "timing x1; 'every candidate' plotted at the median number of candidates"
+ ]
+]

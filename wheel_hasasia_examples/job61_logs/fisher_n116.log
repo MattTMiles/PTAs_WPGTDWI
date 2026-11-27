@@ -1,0 +1,9 @@
+[n116] pulsars 116  N_max 1000  grid 128 points  skies 200  processes 5 x 3 threads
+   1 skies, 1 s wall, last sky 0.5 s, n_ok 1000
+   5 skies, 1 s wall, last sky 0.8 s, n_ok 1000
+   20 skies, 3 s wall, last sky 0.7 s, n_ok 1000
+   50 skies, 6 s wall, last sky 0.5 s, n_ok 1000
+   100 skies, 12 s wall, last sky 0.6 s, n_ok 1000
+   150 skies, 18 s wall, last sky 0.6 s, n_ok 1000
+   200 skies, 24 s wall, last sky 0.5 s, n_ok 1000
+DONE n116 200 skies in 24 s

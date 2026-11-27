@@ -1,0 +1,8 @@
+
+split shift +0.0 dex: 18468 discrete sources; sea / total power in 2-10 nHz: 0.220
+split shift +0.8 dex: 767 discrete sources; sea / total power in 2-10 nHz: 0.503
+
+span | total per-bin power, split +0.8 / split 0, median over bins 2-10 nHz: sea factor T_OBS/T (legacy) | sea factor 1 (fixed)
+   15 yr (4 bins) | 1.280 | 1.032   (mean ratio: 1.280 | 1.065)
+   45 yr (12 bins) | 0.756 | 0.885   (mean ratio: 0.895 | 1.005)
+   90 yr (23 bins) | 0.600 | 0.866   (mean ratio: 0.784 | 1.025)

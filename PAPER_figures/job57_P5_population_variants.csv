@@ -1,0 +1,13 @@
+population,span_yr,n_skies,frac_right_N12,lo95,hi95,frac_right_detectable,lo95,hi95,median_detectable_set_size,frac_right_detectable_optimal,median_optimal_set_size,frac_right_N12_earth_terms_removed,frac_right_N12_retardation_off,median_share_known_pulsar_term
+standard holodeck (same 40 skies),45,40,0.1111,0.0943,0.1294,0.0930,0.0747,0.1133,10,0.1636,18,0.2275,0.1899,0.1689
+standard holodeck (same 40 skies),15,40,0.0266,0.0212,0.0326,0.0146,0.0101,0.0190,2,0.0174,5,0.0509,0.0316,0.0540
+"holodeck, strain x 0.7 (counts x 0.49)",45,40,0.1212,0.1047,0.1367,0.0908,0.0759,0.1073,8,0.1519,15,0.2348,0.1756,0.1721
+"holodeck, strain x 0.7 (counts x 0.49)",15,40,0.0278,0.0228,0.0335,0.0111,0.0079,0.0142,2,0.0155,4,0.0513,0.0291,0.0518
+"holodeck, strain x 1.4 (counts x 1.96)",45,40,0.0772,0.0652,0.0902,0.0741,0.0576,0.0915,10,0.1478,21,0.1804,0.1709,0.1406
+"holodeck, strain x 1.4 (counts x 1.96)",15,40,0.0218,0.0168,0.0269,0.0108,0.0066,0.0152,3,0.0171,6,0.0446,0.0342,0.0451
+"holodeck, no upper-limit cut",45,40,0.1304,0.1111,0.1509,0.1060,0.0870,0.1275,10,0.1880,18,0.2579,0.2316,0.1761
+"holodeck, no upper-limit cut",15,40,0.0316,0.0263,0.0373,0.0158,0.0114,0.0203,3,0.0168,5,0.0595,0.0456,0.0567
+"hand-built, renormalised to the holodeck amplitude (counts x 0.236)",45,40,0.0712,0.0614,0.0816,0.0655,0.0528,0.0785,10,0.1297,21,0.1538,0.1778,0.1211
+"hand-built, renormalised to the holodeck amplitude (counts x 0.236)",15,40,0.0222,0.0168,0.0278,0.0098,0.0070,0.0127,3,0.0146,6,0.0408,0.0354,0.0380
+"holodeck, heavy-binary case",45,40,0.2165,0.1956,0.2389,0.2142,0.1940,0.2355,12,nan,21,0.3883,0.3861,0.2121
+"holodeck, heavy-binary case",15,40,0.0459,0.0389,0.0528,0.0174,0.0123,0.0225,3,nan,6,0.0832,0.0658,0.0583

@@ -1,0 +1,55 @@
+================ Part A: the heavy case beside standard holodeck ================
+   standard: fit_A 3.075e-15 (1.28 x 15-yr); h_c / 15-yr line at 2, 4, 6, 10, 20 nHz: 1.25, 1.22, 1.27, 1.06, 0.79; 12 loudest redshifted chirp mass 3.23e+09 (1.3e+09-7.2e+09) Msun; per bin: loudest share 0.27, above 1%: 11.2, above 10%: 1.51; 12 loudest hold 0.20 of band power
+   heavy   : fit_A 2.452e-15 (1.02 x 15-yr); h_c / 15-yr line at 2, 4, 6, 10, 20 nHz: 1.47, 1.08, 1.01, 0.51, 0.34; 12 loudest redshifted chirp mass 7.31e+09 (3.0e+09-1.5e+10) Msun; per bin: loudest share 0.42, above 1%: 9.4, above 10%: 1.86; 12 loudest hold 0.60 of band power
+   standard, 200 skies: detectable per sky, strict (arr_bg >= 3) mean 9.61 (10-90% 6-13); optimal (arr_bg_opt >= 3) mean 17.75 (13-22)
+   heavy, 40 skies: detectable per sky, strict (arr_bg >= 3) mean 11.75 (10-90% 9-14); optimal (arr_bg_opt >= 3) mean 21.10 (17-26)
+   standard 15 yr: detectable per sky, strict (arr_bg >= 3) mean 2.60 (10-90% 1-4); optimal (arr_bg_opt >= 3) mean 5.01 (2-8)
+   heavy 15 yr: detectable per sky, strict (arr_bg >= 3) mean 3.62 (10-90% 2-5); optimal (arr_bg_opt >= 3) mean 6.40 (5-9)
+
+================ Part B: the six binaries with the largest Earth-term share, per pulsar (2-30 nHz, 45 yr) ================
+   standard (200 skies, 15800 pulsars, 94800 binaries):
+      share as an Earth term 0.55 (0.35-0.83); as a pulsar term 0.22 (0.036-0.57); pulsar / Earth share 0.42 (0.066-0.95)
+      f_pulsar / f_earth 0.79 (0.48-0.96); pulsar-term / Earth-term power 0.57 (0.18-0.9); bins moved 5.9 (1-17); Earth frequency 22 (11-29) nHz; redshifted chirp mass 1.5e+09 (5.8e+08-3.5e+09) Msun
+      of the six, above 10% of their bin: as Earth terms 6 (median 6); as pulsar terms 4.4 (median 5, 10-90% 2-6)
+      share with only the weakening applied 0.28 (0.1-0.51); with only the move applied 0.39 (0.13-0.91); fraction of the log loss from weakening alone 0.66, from the move alone 0.34 (binaries that lose more than 5%: 0.9)
+   heavy (40 skies, 3160 pulsars, 18960 binaries):
+      share as an Earth term 0.79 (0.59-0.96); as a pulsar term 0.33 (0.048-0.77); pulsar / Earth share 0.44 (0.063-0.95)
+      f_pulsar / f_earth 0.78 (0.46-0.95); pulsar-term / Earth-term power 0.55 (0.16-0.9); bins moved 5.3 (0.94-17); Earth frequency 20 (7.9-28) nHz; redshifted chirp mass 1.6e+09 (5.2e+08-6e+09) Msun
+      of the six, above 10% of their bin: as Earth terms 6 (median 6); as pulsar terms 4.9 (median 5, 10-90% 3-6)
+      share with only the weakening applied 0.41 (0.14-0.67); with only the move applied 0.64 (0.17-1.4); fraction of the log loss from weakening alone 0.72, from the move alone 0.28 (binaries that lose more than 5%: 0.9)
+
+================ Part C: the run on the heavy skies (census priors; fraction right [95%], of 80) ================
+   heavy, 45 yr (40 skies, 3160 pulsars; prior only 0.004; median size of the detectable set 12):
+      N= 12: retardation on, timing x1 0.216 [0.196, 0.239]; x10 0.238; retardation off x1 0.386 [0.346, 0.428]; x10 0.514; off / on 1.78
+              largest 90%-pure catalogue: 5.85 per sky at purity 0.821; K < 3: 0.25 of it
+              tally of 80: quiet 79.2 -> + faint background 79.6 -> + other binaries 30.9 -> + time delay 17.3 -> timing x10 19.0   (other order: 79.2 -> + other binaries 31.0 -> + faint background 30.9)
+      N=det: retardation on, timing x1 0.214 [0.194, 0.235]; x10 0.247; retardation off x1 0.371 [0.326, 0.418]; x10 0.516; off / on 1.73
+              largest 90%-pure catalogue: 4.95 per sky at purity 0.899; K < 3: 0.28 of it
+              tally of 80: quiet 78.6 -> + faint background 78.4 -> + other binaries 29.7 -> + time delay 17.1 -> timing x10 19.7   (other order: 78.6 -> + other binaries 30.3 -> + faint background 29.7)
+      share of a known pulsar term (N = 12): 0.21 (0.066-0.52)
+   heavy, 15 yr (40 skies, 3160 pulsars; prior only 0.007; median size of the detectable set 3):
+      N= 12: retardation on, timing x1 0.046 [0.039, 0.053]; x10 0.050; retardation off x1 0.066 [0.057, 0.075]; x10 0.099; off / on 1.43
+              largest 90%-pure catalogue: no 0.90 catalogue (best 0.65)
+              tally of 80: quiet 76.8 -> + faint background 59.2 -> + other binaries 5.3 -> + time delay 3.7 -> timing x10 4.0   (other order: 76.8 -> + other binaries 5.5 -> + faint background 5.3)
+      N=det: retardation on, timing x1 0.017 [0.012, 0.022]; x10 0.017; retardation off x1 0.020 [0.015, 0.025]; x10 0.028; off / on 1.16
+              largest 90%-pure catalogue: no 0.90 catalogue (best 0.39)
+              tally of 80: quiet 20.5 -> + faint background 13.4 -> + other binaries 1.6 -> + time delay 1.4 -> timing x10 1.4   (other order: 20.5 -> + other binaries 1.6 -> + faint background 1.6)
+      share of a known pulsar term (N = 12): 0.058 (0.016-0.21)
+   standard (all skies run), 45 yr (200 skies, 15800 pulsars; prior only 0.006; median size of the detectable set 10):
+      N= 12: retardation on, timing x1 0.120 [0.112, 0.127]; x10 0.151; retardation off x1 0.197 [0.183, 0.210]; x10 nan; off / on 1.65
+              largest 90%-pure catalogue: 1.52 per sky at purity 0.934; K < 3: 0.59 of it
+              tally of 80: quiet 78.0 -> + faint background 67.5 -> + other binaries 15.7 -> + time delay 9.6 -> timing x10 12.1   (other order: 78.0 -> + other binaries 16.6 -> + faint background 15.7)
+      N=det: retardation on, timing x1 0.100 [0.092, 0.109]; x10 0.126; retardation off x1 0.166 [0.151, 0.182]; x10 nan; off / on 1.66
+              largest 90%-pure catalogue: 1.24 per sky at purity 0.960; K < 3: 0.56 of it
+              tally of 80: quiet 69.4 -> + faint background 55.0 -> + other binaries 13.3 -> + time delay 8.0 -> timing x10 10.1   (other order: 69.4 -> + other binaries 13.6 -> + faint background 13.3)
+      share of a known pulsar term (N = 12): 0.16 (0.052-0.42)
+   standard (all skies run), 15 yr (200 skies, 15800 pulsars; prior only 0.006; median size of the detectable set 3):
+      N= 12: retardation on, timing x1 0.034 [0.031, 0.037]; x10 0.038; retardation off x1 0.040 [0.037, 0.044]; x10 nan; off / on 1.18
+              largest 90%-pure catalogue: no 0.90 catalogue (best 0.62)
+      N=det: retardation on, timing x1 0.015 [0.013, 0.017]; x10 0.016; retardation off x1 0.014 [0.012, 0.017]; x10 nan; off / on 0.94
+              largest 90%-pure catalogue: no 0.90 catalogue (best 0.37)
+      share of a known pulsar term (N = 12): 0.052 (0.016-0.17)
+
+================ Part D: dot-plot data ================
+   standard: sky 100, pulsar 82 (six-binary median Earth share 0.540; population median 0.548); wrote PAPER_figures/dotplot_standard.json (356 kB) and .png; marked six: Earth share [0.78, 0.73, 0.54, 0.54, 0.49, 0.36] -> pulsar share [0.21, 0.64, 0.07, 0.13, 0.48, 0.19]
+   heavy: sky 100, pulsar 63 (six-binary median Earth share 0.792; population median 0.791); wrote PAPER_figures/dotplot_heavy.json (353 kB) and .png; marked six: Earth share [0.9, 0.86, 0.81, 0.77, 0.73, 0.73] -> pulsar share [0.27, 0.48, 0.16, 0.43, 0.78, 0.57]

@@ -1,0 +1,54 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 55 s  main_S100  skies 100-119  kwargs {'marg': False, 'rate': 1.0, 'sens_n': 1.0, 'fine': False, 'priors': 'census', 'cand_bg': 300, 'noskip': True, 'sea_scale': 'fixed', 'sky': 'holodeck', 'T': 100}
+  [main_S100 stat sky 113] 189 s  records 79
+[progress] stat 1/20, 244 s
+  [main_S100 stat sky 110] 189 s  records 79
+  [main_S100 stat sky 111] 198 s  records 79
+  [main_S100 stat sky 105] 199 s  records 79
+  [main_S100 stat sky 118] 202 s  records 79
+  [main_S100 stat sky 116] 202 s  records 79
+  [main_S100 stat sky 109] 205 s  records 79
+  [main_S100 stat sky 102] 216 s  records 79
+  [main_S100 stat sky 101] 223 s  records 79
+  [main_S100 stat sky 107] 232 s  records 79
+  [main_S100 stat sky 112] 234 s  records 79
+  [main_S100 stat sky 115] 236 s  records 79
+  [main_S100 stat sky 117] 236 s  records 79
+  [main_S100 stat sky 106] 237 s  records 79
+  [main_S100 stat sky 114] 238 s  records 79
+  [main_S100 stat sky 100] 239 s  records 79
+  [main_S100 stat sky 104] 244 s  records 79
+  [main_S100 stat sky 119] 246 s  records 79
+  [main_S100 stat sky 103] 250 s  records 79
+  [main_S100 stat sky 108] 250 s  records 79
+[stat] records 1580 skies 20
+  [main_S100 joint sky 104] 430 s  records 79
+[progress] joint 1/20, 736 s
+  [main_S100 joint sky 112] 431 s  records 79
+  [main_S100 joint sky 101] 455 s  records 79
+  [main_S100 joint sky 119] 466 s  records 79
+  [main_S100 joint sky 105] 474 s  records 79
+  [main_S100 joint sky 113] 476 s  records 79
+  [main_S100 joint sky 114] 480 s  records 79
+  [main_S100 joint sky 117] 489 s  records 79
+  [main_S100 joint sky 107] 493 s  records 79
+  [main_S100 joint sky 111] 495 s  records 79
+  [main_S100 joint sky 103] 496 s  records 79
+  [main_S100 joint sky 115] 496 s  records 79
+  [main_S100 joint sky 109] 501 s  records 79
+  [main_S100 joint sky 108] 503 s  records 79
+  [main_S100 joint sky 116] 503 s  records 79
+  [main_S100 joint sky 100] 505 s  records 79
+  [main_S100 joint sky 110] 508 s  records 79
+  [main_S100 joint sky 102] 512 s  records 79
+  [main_S100 joint sky 106] 518 s  records 79
+  [main_S100 joint sky 118] 520 s  records 79
+[joint] records 1580 skies 20
+TOTAL 826 s

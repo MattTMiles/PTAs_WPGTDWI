@@ -1,0 +1,18 @@
+"# HEAD 31d823b; made by job61_analysis.py:Part 4.2 / figure 1; standard holodeck skies (upper-limit cut, faint background fixed); 135 pulsars of ipta_array.csv; 100 ns per 14 d; antenna patterns on; known sets ranked by common-background array SNR; 45 yr; eight equal-count bins of share; exact relation: <cos dphi> = sqrt(pi k)/2 exp(-k/2) [I0(k/2) + I1(k/2)], k = share/(1-share)"
+known_set,share_lo,share_hi,share_median,n_pairs,cos_dphi_measured,standard_error,cos_dphi_exact,deviation_in_se
+detectable set (SNR ≥ 3),0.000000,0.009352,0.001987,15492,0.0414,0.0057,0.0406,0.14
+detectable set (SNR ≥ 3),0.009352,0.047300,0.023996,15491,0.1481,0.0056,0.1389,1.63
+detectable set (SNR ≥ 3),0.047300,0.123103,0.080827,15491,0.2611,0.0054,0.2574,0.69
+detectable set (SNR ≥ 3),0.123103,0.231871,0.174148,15491,0.3915,0.0051,0.3864,1.00
+detectable set (SNR ≥ 3),0.231871,0.355474,0.292497,15491,0.5201,0.0046,0.5164,0.80
+detectable set (SNR ≥ 3),0.355474,0.480439,0.417780,15491,0.6364,0.0039,0.6364,-0.01
+detectable set (SNR ≥ 3),0.480439,0.637934,0.553413,15491,0.7625,0.0030,0.7566,1.94
+detectable set (SNR ≥ 3),0.637934,0.968217,0.743076,15492,0.8974,0.0016,0.8979,-0.35
+12 loudest,0.000000,0.005789,0.001234,40500,0.0294,0.0035,0.0320,-0.75
+12 loudest,0.005789,0.028562,0.014594,40500,0.1107,0.0035,0.1080,0.77
+12 loudest,0.028562,0.073587,0.048200,40500,0.2001,0.0034,0.1972,0.84
+12 loudest,0.073587,0.138305,0.103801,40500,0.2863,0.0033,0.2931,-2.08
+12 loudest,0.138305,0.219195,0.176493,40500,0.3903,0.0031,0.3897,0.17
+12 loudest,0.219195,0.321474,0.266317,40500,0.4941,0.0029,0.4906,1.22
+12 loudest,0.321474,0.475312,0.387343,40500,0.6134,0.0025,0.6115,0.75
+12 loudest,0.475312,0.969464,0.613665,40500,0.8182,0.0016,0.8147,2.23

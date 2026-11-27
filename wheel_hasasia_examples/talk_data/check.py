@@ -24,6 +24,10 @@ r = rd("beta_hist.csv"); print("pairs:", sum(int(x["n_pairs_retardation_on"]) fo
 r = rd("ladder.csv"); v = [x for x in r if x["N_known"] == "12" and x["order"] == "sea_first" and x["skies"] == "all 200"]; print("N = 12 ladder:", " -> ".join(x["frac_all"] for x in v))
 r = rd("answers_example.csv"); print(f"right: {sum(int(x['right_within_0.25pc']) for x in r)} of {len(r)}; marked {sum(int(x['marked_for_animation_every_4th_row']) for x in r)}")
 r = rd("fisher_curves.csv"); print("modes:", sorted({x["mode"] for x in r}))
+if os.path.exists(P("curve_full_detectable.csv")):
+    r = rd("curve_full_detectable.csv"); g = lambda pool, n: [x for x in r if x["candidate_pool"] == pool and x["arm"] == "reference" and x["timing"] == "x1" and x["N_known"] == n][0]["frac_all"]
+    print(f"reference N = 12 / 30: enlarged pool {g('enlarged', '12')} / {g('enlarged', '30')}; old pool {g('old', '12')} / {g('old', '30')} (old pool N = 12 equals curve.csv)")
+    r = rd("ladder_N30.csv"); print("N = 30 ladder:", " -> ".join(x["frac_all"] for x in r if x["order"] == "sea_first"))
 for f in ("sensitivity_vs_nph.csv", "sources_strain.csv", "localisation.csv"):
     if os.path.exists(P(f)): r = rd(f); print("columns:", list(r[0].keys())[:6])
 if os.path.exists(P("skymaps.npz")):

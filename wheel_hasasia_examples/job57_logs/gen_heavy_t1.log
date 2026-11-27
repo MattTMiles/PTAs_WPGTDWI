@@ -1,0 +1,9 @@
+PARAMS {'gsmf_phi0_log10': -2.8297382846050425, 'gsmf_mchar0_log10': 11.4, 'mmb_mamp_log10': 8.97, 'mmb_scatter_dex': 0.3, 'hard_time': 3.0, 'hard_gamma_inner': -1.0} OUT job57_data/holo_heavy_t1
+16:22:58 INFO : Adding MMbulge scatter (3.0000e-01) [sam.py:static_binary_density]
+16:22:59 INFO : 	dens bef: (1.90e-173, 1.42e-72, 1.56e-16, 3.26e-05, 1.11e-03, 4.80e-03, 2.94e-02) [sam.py:static_binary_density]
+16:23:13 INFO : Scatter added after 14.838346 sec [sam.py:static_binary_density]
+16:23:14 INFO : 	dens aft: (1.55e-24, 1.36e-11, 1.71e-08, 6.85e-05, 1.58e-03, 5.75e-03, 2.25e-02) [sam.py:static_binary_density]
+16:23:14 INFO : 	mass: 2.35e-02 ==> 2.47e-02 || change = 5.0397e-02 [sam.py:static_binary_density]
+16:23:14 INFO : zeroing out 5.60e+05/7.44e+05 = 7.53e-01 bins stalled from GMT [sam.py:static_binary_density]
+gwb (141, 5, 1000) (141, 5) (4, 141, 5, 1000) 211 s
+saved 5 realisations from 0, 213 s

@@ -1,0 +1,29 @@
+JOB 61 Part 8 -- Fisher curve across array sizes.  HEAD 31d823b
+Estimators: 'fixed' = each binary's phase and log-amplitude unknown, other pulsars' distances held fixed (the existing figures);
+            'full'  = other pulsars' distances unknown too.  'truth' = every other binary held at truth.
+
+arm | pulsars | skies | N_max | knee fixed [16-84%] | knee/N_psr | knee full [16-84%] | knee/N_psr | turnover (peak of fixed information): N, surviving fraction there | Cholesky complete in
+n30 | 30 | 200 | 259 | 108.6 [107.4, 110.0] | 3.621 | 99.8 [98.9, 100.7] | 3.327 | 111, 0.492 | 200/200 skies  (2 s wall)
+n58 | 58 | 200 | 500 | 210.8 [210.0, 212.3] | 3.635 | 197.3 [196.2, 199.1] | 3.402 | 222, 0.480 | 200/200 skies  (6 s wall)
+n116 | 116 | 200 | 1000 | 428.8 [427.2, 430.6] | 3.696 | 405.1 [402.6, 406.8] | 3.492 | 445, 0.484 | 200/200 skies  (24 s wall)
+n232 | 232 | 200 | 2000 | 866.8 [863.3, 868.8] | 3.736 | 817.4 [814.8, 819.8] | 3.523 | 926, 0.468 | 200/200 skies  (126 s wall)
+n464 | 464 | 200 | 4000 | 1732.8 [1726.7, 1736.7] | 3.734 | 1627.7 [1623.5, 1630.7] | 3.508 | 1712, 0.506 | 200/200 skies  (1258 s wall)
+ipta | 135 | 100 | 6000 | 1852.3 [1840.9, 1860.4] | 13.721 | 1825.2 [1815.1, 1832.8] | 13.520 | 2746, 0.346 | 0/100 skies  (872 s wall)
+
+fit knee = a * N_psr^b over [30, 58, 116, 232, 464] (distances fixed): a = 3.463 [3.405, 3.543], b = 1.013 [1.009, 1.016]
+   N_psr 30: knee 108.6, fit 108.6, earlier law 0.410 N^1.017 x 8.047 bins = 104.9; N_psr 58: knee 210.8, fit 211.7, earlier law 0.410 N^1.017 x 8.047 bins = 205.0; N_psr 116: knee 428.8, fit 427.3, earlier law 0.410 N^1.017 x 8.047 bins = 414.9; N_psr 232: knee 866.8, fit 862.4, earlier law 0.410 N^1.017 x 8.047 bins = 839.7; N_psr 464: knee 1732.8, fit 1740.4, earlier law 0.410 N^1.017 x 8.047 bins = 1699.3
+
+fit knee = a * N_psr^b over [30, 58, 116, 232, 464] (full estimator): a = 3.130 [3.084, 3.187], b = 1.020 [1.017, 1.023]
+   N_psr 30: knee 99.8, fit 100.7, earlier law 0.410 N^1.017 x 8.047 bins = 104.9; N_psr 58: knee 197.3, fit 197.2, earlier law 0.410 N^1.017 x 8.047 bins = 205.0; N_psr 116: knee 405.1, fit 400.1, earlier law 0.410 N^1.017 x 8.047 bins = 414.9; N_psr 232: knee 817.4, fit 811.7, earlier law 0.410 N^1.017 x 8.047 bins = 839.7; N_psr 464: knee 1627.7, fit 1646.5, earlier law 0.410 N^1.017 x 8.047 bins = 1699.3
+   earlier campaign law: knee / (T df) = 0.410 N_psr^1.017, with T df = 8.047 bins -> knee = 3.299 N_psr^1.017
+   464-pulsar knee / (4 x 116-pulsar knee), fixed: 1.010
+   464-pulsar knee / (4 x 116-pulsar knee), fullk: 1.004
+
+collapse on binaries per pulsar (surviving fraction, distances fixed), against the 464-pulsar curve:
+   N_psr 30: largest difference 0.034 at 0.90 binaries per pulsar; fraction of the axis where each median lies inside the other's 16-84% sky band: 0.65
+   N_psr 58: largest difference 0.018 at 0.64 binaries per pulsar; fraction of the axis where each median lies inside the other's 16-84% sky band: 0.90
+   N_psr 116: largest difference 0.012 at 0.05 binaries per pulsar; fraction of the axis where each median lies inside the other's 16-84% sky band: 0.92
+   N_psr 232: largest difference 0.005 at 0.05 binaries per pulsar; fraction of the axis where each median lies inside the other's 16-84% sky band: 0.98
+   N_psr 464: largest difference 0.000 at 0.05 binaries per pulsar; fraction of the axis where each median lies inside the other's 16-84% sky band: 0.98
+
+wrote PAPER_figures/paper/fisher_array_size.png, fisher_array_size_fraction.png, fisher_array_size.csv, fisher_array_size_knees.csv; copied the three existing Fisher figures and CSVs

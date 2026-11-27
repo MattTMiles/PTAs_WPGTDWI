@@ -1,0 +1,77 @@
+================ Part 1: the detectable set, background common to all pulsars ================
+   45 yr: prior alone 0.012 [0.012, 0.013]; skies with at least one detectable binary 1.000 (threshold 5: 0.770)
+
+--- P1_headline ---
+| Span | Timing | Detectable per sky, median | 10th–90th pct | mean | Skies with none | At threshold 5: median (mean) | Skies with none at 5 | Old count (independent), median | Fraction right [95%] | of 135 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 45 yr | ×1 | 5 | 2–7 | 4.66 | 0.00 | 1 (1.32) | 0.23 | 11 | 0.051 [0.046, 0.056] | 6.8 |
+| 45 yr | ×10 | 5 | 2–7 | 4.66 | 0.00 | 1 (1.32) | 0.23 | 11 | 0.068 [0.061, 0.075] | 9.2 |
+
+   wrote PAPER_figures/job59_P1_detectable.csv (2 rows)
+
+--- P1_by_count ---
+| Detectable binaries in the sky | Skies | Fraction right [95%] |
+|---|---|---|
+| 1–2 | 27 | 0.019 [0.015, 0.023] |
+| 3–4 | 69 | 0.028 [0.024, 0.032] |
+| 5–7 | 92 | 0.066 [0.061, 0.072] |
+| 8 or more | 12 | 0.131 [0.108, 0.153] |
+
+
+--- P1_tally ---
+| Step | What is added | Right, of 135 | Fraction [95%] |
+|---|---|---|---|
+| 1 | Known binaries and timing noise only | 66.3 | 0.491 [0.444, 0.541] |
+| 2 | Add the faint background | 36.0 | 0.266 [0.233, 0.299] |
+| 3 | Add every other binary | 9.7 | 0.072 [0.062, 0.081] |
+| 4 | Add the pulsar term's time delay (the reference) | 6.8 | 0.051 [0.046, 0.056] |
+| 5 | Timing ×10 | 9.2 | 0.068 [0.061, 0.075] |
+| 6 | Perfect timing | 9.3 | 0.069 [0.062, 0.076] |
+| 2–3 swapped | Binaries first, then the faint background | 66.34 → 10.00 → 9.70 |  |
+
+   wrote PAPER_figures/job59_P1_running_tally.csv (12 rows)
+
+================ Part 2: certified = posterior probability within 0.25 pc of the tallest peak >= 1 - p ================
+
+--- P2_certified ---
+| Span | Timing | Known | Gate: certified per sky | p = 0.1: certified per sky | right among them [95%] | mean claimed | p = 0.01: certified per sky | right among them [95%] | mean claimed |
+|---|---|---|---|---|---|---|---|---|---|
+| 45 yr | ×1 | 12 binaries | 3.7 (purity 0.92) | 2.50 | 0.990 [0.980, 0.998] | 0.978 | 1.33 | 0.996 [0.988, 1.000] | 0.999 |
+| 45 yr | ×10 | 12 binaries | 5.5 (purity 0.93) | 4.63 | 0.974 [0.963, 0.984] | 0.973 | 2.15 | 1.000 [1.000, 1.000] | 0.998 |
+| 45 yr | ×1 | detectable set (common count) | none reaches 90% | 1.25 | 0.988 [0.973, 1.000] | 0.985 | 0.87 | 1.000 [1.000, 1.000] | 0.999 |
+| 45 yr | ×10 | detectable set (common count) | 1.9 (purity 0.96) | 1.74 | 0.986 [0.969, 0.997] | 0.982 | 1.11 | 0.995 [0.985, 1.000] | 0.999 |
+| 45 yr | ×1 | every candidate | 106.1 (purity 0.89) | 77.25 | 0.986 [0.984, 0.988] | 0.986 | 53.53 | 0.998 [0.997, 0.999] | 0.998 |
+| 45 yr | ×10 | every candidate | 122.7 (purity 0.89) | 93.44 | 0.990 [0.989, 0.992] | 0.990 | 73.06 | 0.999 [0.998, 0.999] | 0.999 |
+
+   wrote PAPER_figures/job59_P2_certified.csv (6 rows)
+   wrote PAPER_figures/job59_P2_who.csv (135 rows)
+
+--- P2_who ---
+| Pulsar | σ_d [pc] | 12 known: p = 0.1 | p = 0.01 | gate | Detectable set: p = 0.1 | p = 0.01 | gate | 12 known, timing ×10: p = 0.1 | p = 0.01 | gate | 12 known, 20 yr: p = 0.1 | 12 known, 15 yr: p = 0.1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| J0437−4715 | 0.11 | 0.975 | 0.910 | 0.960 | 0.940 | 0.775 |  | 0.990 | 0.940 | 0.990 |  |  |
+| J2222−0137 | 0.97 | 0.575 | 0.255 | 0.550 | 0.195 | 0.075 |  | 0.760 | 0.435 | 0.750 |  |  |
+| J1909−3744 | 3.00 | 0.140 | 0.025 | 0.200 | 0.015 | 0.000 |  | 0.260 | 0.090 | 0.280 |  |  |
+| J1744−1134 | 3.68 | 0.275 | 0.055 | 0.350 | 0.045 | 0.015 |  | 0.410 | 0.170 | 0.420 |  |  |
+| J0030+0451 | 5.41 | 0.125 | 0.030 | 0.220 | 0.030 | 0.005 |  | 0.305 | 0.140 | 0.350 |  |  |
+| J1713+0747 | 12.91 | 0.020 | 0.005 | 0.030 | 0.000 | 0.000 |  | 0.055 | 0.005 | 0.040 |  |  |
+| J2145−0750 | 13.56 | 0.035 | 0.010 | 0.090 | 0.000 | 0.000 |  | 0.100 | 0.025 | 0.140 |  |  |
+| J1730−2304 | 13.88 | 0.025 | 0.005 | 0.080 | 0.005 | 0.000 |  | 0.150 | 0.015 | 0.190 |  |  |
+| J1022+1001 | 17.78 | 0.010 | 0.005 | 0.070 | 0.000 | 0.000 |  | 0.080 | 0.005 | 0.100 |  |  |
+| J0636−3044 | 19.40 | 0.050 | 0.010 | 0.130 | 0.005 | 0.000 |  | 0.155 | 0.040 | 0.190 |  |  |
+| J2124−3358 | 19.74 | 0.020 | 0.000 | 0.050 | 0.005 | 0.000 |  | 0.085 | 0.010 | 0.130 |  |  |
+| J0711−6830 | 21.24 | 0.045 | 0.010 | 0.090 | 0.000 | 0.000 |  | 0.190 | 0.065 | 0.210 |  |  |
+| J1518+4904 | 21.51 | 0.015 | 0.000 | 0.020 | 0.000 | 0.000 |  | 0.040 | 0.010 | 0.060 |  |  |
+| J1630+3734 | 25.88 | 0.060 | 0.005 | 0.100 | 0.000 | 0.000 |  | 0.225 | 0.060 | 0.230 |  |  |
+
+   45 yr, 12 binaries, timing ×1, p = 0.1: 2.49 per sky; the five with sigma_d < 6 pc hold 2.09; top: J0437-4715 0.97, J2222-0137 0.57, J1744-1134 0.28, J1909-3744 0.14, J0030+0451 0.12, J1630+3734 0.06, J0636-3044 0.05, J0711-6830 0.04
+   45 yr, 12 binaries, timing ×1, p = 0.01: 1.33 per sky; the five with sigma_d < 6 pc hold 1.27; top: J0437-4715 0.91, J2222-0137 0.26, J1744-1134 0.06, J0030+0451 0.03, J1909-3744 0.03, J2145-0750 0.01, J0711-6830 0.01, J0636-3044 0.01
+   45 yr, 12 binaries, timing ×10, p = 0.1: 4.63 per sky; the five with sigma_d < 6 pc hold 2.72; top: J0437-4715 0.99, J2222-0137 0.76, J1744-1134 0.41, J0030+0451 0.30, J1909-3744 0.26, J1630+3734 0.23, J0711-6830 0.19, J0636-3044 0.15
+   45 yr, 12 binaries, timing ×10, p = 0.01: 2.15 per sky; the five with sigma_d < 6 pc hold 1.78; top: J0437-4715 0.94, J2222-0137 0.43, J1744-1134 0.17, J0030+0451 0.14, J1909-3744 0.09, J0711-6830 0.07, J1630+3734 0.06, J0636-3044 0.04
+   45 yr, detectable set (common count), timing ×1, p = 0.1: 1.25 per sky; the five with sigma_d < 6 pc hold 1.22; top: J0437-4715 0.94, J2222-0137 0.20, J1744-1134 0.04, J0030+0451 0.03, J1909-3744 0.01, J1643-1224 0.01, J0636-3044 0.01, J1730-2304 0.01
+   45 yr, detectable set (common count), timing ×1, p = 0.01: 0.87 per sky; the five with sigma_d < 6 pc hold 0.87; top: J0437-4715 0.78, J2222-0137 0.07, J1744-1134 0.01, J0030+0451 0.01
+Traceback (most recent call last):
+  File "/home/mattm/projects/HSYMT/wheel_hasasia_examples/job59_analysis.py", line 119, in <module>
+    x = who[(T, kn, t, p)]; tot = x.sum(); top = np.argsort(-x)[:8]
+        ~~~^^^^^^^^^^^^^^^
+KeyError: (20, 12, 't1', 0.1)

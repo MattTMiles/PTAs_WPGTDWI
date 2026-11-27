@@ -1,0 +1,28 @@
+/home/mattm/projects/HSYMT/wheel_hasasia_examples/job57_hk_fisher.py:33: RuntimeWarning: divide by zero encountered in divide
+  sec = a.secondary_yaxis("right", functions=(lambda I: 1e3/np.sqrt(I), lambda s: (1e3/s)**2))
+npz sha1 2e3c63dfa15ff3ac7885cced24130ebd28af8ec8 ; matplotlib 3.10.8
+saved job57_fisher_fixed_per_source_strain
+saved job57_fisher_fixed_total_power
+saved surviving
+N grid [1, 2, 3, 4, 6, 10, 16, 25, 40, 63, 100, 158, 251, 398, 631, 1000]
+N_star 8.0472 knee_N 422.64 knee/(N_psr N_star) 0.453 n_skies 30
+max |ps ratio - tot ratio| = 2.804242948961644e-12
+  N=    1 ps cond 1.9403e+09 marg 1.9220e+09 ratio 0.991 | tot cond 1.9312e+11 marg 1.9129e+11 ratio 0.991
+  N=    2 ps cond 3.7588e+09 marg 3.7063e+09 ratio 0.986 | tot cond 1.8705e+11 marg 1.8444e+11 ratio 0.986
+  N=    3 ps cond 6.4042e+09 marg 6.3760e+09 ratio 0.996 | tot cond 2.1246e+11 marg 2.1153e+11 ratio 0.996
+  N=    4 ps cond 8.1145e+09 marg 8.0472e+09 ratio 0.992 | tot cond 2.0190e+11 marg 2.0023e+11 ratio 0.992
+  N=    6 ps cond 1.3869e+10 marg 1.3717e+10 ratio 0.989 | tot cond 2.3005e+11 marg 2.2753e+11 ratio 0.989
+  N=   10 ps cond 2.0539e+10 marg 2.0254e+10 ratio 0.986 | tot cond 2.0442e+11 marg 2.0158e+11 ratio 0.986
+  N=   16 ps cond 3.4359e+10 marg 3.3348e+10 ratio 0.971 | tot cond 2.1373e+11 marg 2.0744e+11 ratio 0.971
+  N=   25 ps cond 5.4282e+10 marg 5.1335e+10 ratio 0.946 | tot cond 2.1610e+11 marg 2.0437e+11 ratio 0.946
+  N=   40 ps cond 8.1928e+10 marg 7.8350e+10 ratio 0.956 | tot cond 2.0385e+11 marg 1.9495e+11 ratio 0.956
+  N=   63 ps cond 1.2816e+11 marg 1.1756e+11 ratio 0.917 | tot cond 2.0247e+11 marg 1.8573e+11 ratio 0.917
+  N=  100 ps cond 2.0947e+11 marg 1.8305e+11 ratio 0.874 | tot cond 2.0848e+11 marg 1.8219e+11 ratio 0.874
+  N=  158 ps cond 3.2216e+11 marg 2.5965e+11 ratio 0.806 | tot cond 2.0293e+11 marg 1.6356e+11 ratio 0.806
+  N=  251 ps cond 5.3762e+11 marg 3.8039e+11 ratio 0.708 | tot cond 2.1318e+11 marg 1.5083e+11 ratio 0.708
+  N=  398 ps cond 8.3485e+11 marg 4.4328e+11 ratio 0.531 | tot cond 2.0877e+11 marg 1.1085e+11 ratio 0.531
+  N=  631 ps cond 1.3455e+12 marg 3.9464e+11 ratio 0.293 | tot cond 2.1223e+11 marg 6.2245e+10 ratio 0.293
+  N= 1000 ps cond 2.0948e+12 marg 1.7699e+11 ratio 0.084 | tot cond 2.0849e+11 marg 1.7615e+10 ratio 0.084
+job57_fisher_fixed_per_source_strain vs job46_info_fixed_per_source_strain: shape (933, 1305, 4), pixels differing 0 of 1217565, max abs diff 0.0000
+job57_fisher_fixed_total_power vs job46_info_fixed_total_power: shape (933, 1357, 4), pixels differing 0 of 1266081, max abs diff 0.0000
+job57_fisher_surviving_fraction vs job46_info_surviving_fraction: shape (933, 1147, 4), pixels differing 0 of 1070151, max abs diff 0.0000

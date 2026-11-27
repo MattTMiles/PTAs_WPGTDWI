@@ -1,0 +1,38 @@
+"# HEAD 31d823b; made by job61_analysis.py:Part 6.4; standard holodeck skies (upper-limit cut, faint background fixed); 135 pulsars of ipta_array.csv; 100 ns per 14 d; antenna patterns on; known sets ranked by common-background array SNR; timing x1; 'every candidate' plotted at the median number of candidates"
+span_yr,known_set,binaries_known_median,frac_right,lo95,hi95,certified_per_sky_p0.1,certified_per_sky_p0.01
+45,1 loudest,1,0.0167,0.0156,0.0177,0.945,0.490
+45,3 loudest,3,0.0350,0.0327,0.0374,1.165,0.750
+45,7 loudest,7,0.0869,0.0813,0.0927,1.910,1.120
+45,12 loudest,12,0.1595,0.1513,0.1680,3.450,1.685
+45,30 loudest,30,0.3489,0.3356,0.3622,13.635,5.625
+45,100 loudest,100,0.6308,0.6166,0.6456,46.905,25.405
+45,every candidate,730,0.8233,0.8134,0.8335,84.600,60.025
+45,detectable set (SNR >= 3),5,0.0636,0.0570,0.0707,1.715,0.980
+45,detectable range p10-p90,2-7,,,,,
+30,1 loudest,1,0.0165,0.0155,0.0177,0.915,0.470
+30,3 loudest,3,0.0281,0.0263,0.0302,1.030,0.695
+30,7 loudest,7,0.0626,0.0588,0.0664,1.350,0.865
+30,12 loudest,12,0.1018,0.0961,0.1078,1.885,1.065
+30,30 loudest,30,0.2077,0.1983,0.2176,4.540,1.930
+30,100 loudest,100,0.3780,0.3648,0.3915,14.345,5.520
+30,every candidate,559,0.5207,0.5069,0.5348,29.450,13.160
+30,detectable set (SNR >= 3),3,0.0320,0.0289,0.0354,1.090,0.645
+30,detectable range p10-p90,1-5,,,,,
+20,1 loudest,1,0.0156,0.0145,0.0166,0.960,0.450
+20,3 loudest,3,0.0239,0.0223,0.0255,0.950,0.590
+20,7 loudest,7,0.0429,0.0402,0.0458,1.125,0.695
+20,12 loudest,12,0.0668,0.0630,0.0709,1.295,0.810
+20,30 loudest,30,0.1188,0.1128,0.1250,1.970,1.015
+20,100 loudest,100,0.2071,0.1984,0.2159,4.155,1.635
+20,every candidate,442,0.2867,0.2769,0.2968,7.740,2.705
+20,detectable set (SNR >= 3),2,0.0203,0.0186,0.0220,0.970,0.455
+20,detectable range p10-p90,0-3,,,,,
+15,1 loudest,1,0.0144,0.0134,0.0153,0.970,0.415
+15,3 loudest,3,0.0217,0.0201,0.0235,0.965,0.470
+15,7 loudest,7,0.0363,0.0336,0.0389,1.045,0.565
+15,12 loudest,12,0.0489,0.0459,0.0519,1.145,0.675
+15,30 loudest,30,0.0773,0.0730,0.0816,1.310,0.805
+15,100 loudest,100,0.1239,0.1178,0.1301,1.955,0.975
+15,every candidate,388,0.1594,0.1521,0.1666,2.685,1.175
+15,detectable set (SNR >= 3),1,0.0166,0.0153,0.0180,0.985,0.340
+15,detectable range p10-p90,0-2,,,,,

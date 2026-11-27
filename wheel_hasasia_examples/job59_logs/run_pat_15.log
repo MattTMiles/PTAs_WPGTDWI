@@ -1,0 +1,110 @@
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mattm/miniforge3/envs/discotech/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+==========================================================================
+JOB 43B -- T1: DIAGNOSING THE COLLAPSE FAILURE AT A = 5.0e-15
+==========================================================================
+[load] 53 s  pat_15  skies 100-199  workers 3
+  [pat_15 sky 102] count 0.0 s  fit 6 s  known(common) 3  records 135
+  [pat_15 sky 101] count 0.0 s  fit 6 s  known(common) 2  records 135
+  [pat_15 sky 100] count 0.0 s  fit 6 s  known(common) 1  records 135
+  [pat_15 sky 104] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 103] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 105] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 106] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 107] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 108] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 109] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 111] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 110] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 112] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 114] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 113] count 0.0 s  fit 5 s  known(common) 3  records 135
+  [pat_15 sky 115] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 116] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 117] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 118] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 119] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 120] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 122] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 121] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 123] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 124] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 125] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 126] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 128] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 127] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 129] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 132] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 131] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 130] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 133] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 134] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 135] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 137] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 136] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 138] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 141] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 139] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 140] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 144] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 143] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 142] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 145] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 147] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 146] count 0.0 s  fit 5 s  known(common) 3  records 135
+  [pat_15 sky 148] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 150] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 149] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 151] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 153] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 152] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 154] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 156] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 155] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 157] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 158] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 159] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 160] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 161] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 162] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 163] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 165] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 164] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 166] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 167] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 168] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 169] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 170] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 171] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 172] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 173] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 174] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 175] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 176] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 177] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 179] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 178] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 180] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 181] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 183] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 182] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 184] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 185] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 186] count 0.0 s  fit 5 s  known(common) 3  records 135
+  [pat_15 sky 187] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 189] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 188] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 192] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 190] count 0.0 s  fit 5 s  known(common) 4  records 135
+  [pat_15 sky 191] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 193] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 194] count 0.0 s  fit 5 s  known(common) 0  records 135
+  [pat_15 sky 195] count 0.0 s  fit 5 s  known(common) 3  records 135
+  [pat_15 sky 196] count 0.0 s  fit 5 s  known(common) 1  records 135
+  [pat_15 sky 197] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 198] count 0.0 s  fit 5 s  known(common) 2  records 135
+  [pat_15 sky 199] count 0.0 s  fit 5 s  known(common) 0  records 135
+DONE pat_15 100 skies in 182 s

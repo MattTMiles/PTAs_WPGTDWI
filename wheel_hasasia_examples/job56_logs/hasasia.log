@@ -1,0 +1,15 @@
+hasasia 1.2.3; A_gwb (fit_A on natural sky 100) = 6.526e-15; Tspan 45.00 yr; n_toa 1174
+check: own sum with all weights 1 vs hasasia pulsar_term=False: max |ratio-1| = 0.0e+00; all weights 2 vs pulsar_term=True: 0.0e+00
+
+ n_known | binaries above the curve, 2-16 nHz | 2-100 nHz | curve / none-known at 5, 10, 30 nHz
+     0 |   7 |  13 | 1.000 / 1.000 / 1.000
+    10 |   7 |  13 | 0.959 / 0.959 / 0.959
+    20 |   8 |  15 | 0.924 / 0.924 / 0.924
+    40 |  12 |  20 | 0.862 / 0.862 / 0.862
+    80 |  17 |  29 | 0.769 / 0.769 / 0.769
+   116 |  20 |  35 | 0.707 / 0.707 / 0.707
+none-known / all-known at 5, 10, 30 nHz: 1.414 / 1.414 / 1.414
+none-known strain at SNR 3 at 5, 10, 30 nHz: 3.61e-15 / 1.66e-15 / 7.61e-16
+wrote talk_data/sensitivity_hasasia.csv (1800 rows), talk_data/sources_strain_full.csv (1425 rows); 174 s
+Job 54 (B) n = 0: strain at SNR 3 at 5, 10, 30 nHz 4.76e-15 / 2.11e-15 / 5.88e-16 ; hasasia / Job 54: 0.76 / 0.78 / 1.30
+Job 54 (B) n = 116: strain at SNR 3 at 5, 10, 30 nHz 3.38e-15 / 1.55e-15 / 4.63e-16 ; hasasia / Job 54: 0.76 / 0.76 / 1.16

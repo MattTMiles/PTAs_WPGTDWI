@@ -1,0 +1,144 @@
+src 0 sky snr 10: h 1.17e-02 deg, cells 2.02e+06, mask 272 deg2, box 397, t 24s, maxrel 0.25, sum rho2_p 51.5
+   nd : 0 2 4 13 19 27 40 60 105 135
+   A90: 87.1 85.2 83.5 23.2 10.2 0.0247 0.000262 9.05e-05 4.39e-05 3.15e-05
+   isl: 1 165 363 5695 4990 80 1 1 1 1
+   pmin/h: inf 17.9 6.9 4.3 4.3 4.3 3.1 2.1 1.2 0.7  zoomfrac: 0.00 0.00 0.00 0.02 0.22 0.88 1.00 1.00 1.00 1.00
+src 0 h_like 1.166e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [0, 2, 4, 13, 19, 27, 40, 60, 105, 135]; t 24s
+   k 1: n_phased   0 (pulsar-term SNR of phased 0.00)  like A90 87.1 deg2  islands 1  truth-island 87.1  F_taylor 0.748  F_taylor_cond 0.414  F_same 44.1  like/F_taylor_cond 210  like/F_same 1.97  pmin/h inf zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   2 (pulsar-term SNR of phased 0.76)  like A90 85.2 deg2  islands 165  truth-island 83  F_taylor 0.0226  F_taylor_cond 0.0182  F_same 0.124  like/F_taylor_cond 4.68e+03  like/F_same 687  pmin/h 17.9 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   4 (pulsar-term SNR of phased 1.01)  like A90 83.5 deg2  islands 363  truth-island 77.9  F_taylor 0.00367  F_taylor_cond 0.00315  F_same 0.0377  like/F_taylor_cond 2.65e+04  like/F_same 2.22e+03  pmin/h 6.9 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  13 (pulsar-term SNR of phased 3.10)  like A90 23.2 deg2  islands 5695  truth-island 0.0276  F_taylor 0.000824  F_taylor_cond 0.000736  F_same 0.00116  like/F_taylor_cond 3.15e+04  like/F_same 2e+04  pmin/h 4.3 zoomfrac 0.02 truth_in 1
+   k 0.0056: n_phased  19 (pulsar-term SNR of phased 3.76)  like A90 10.2 deg2  islands 4990  truth-island 0.0138  F_taylor 0.000431  F_taylor_cond 0.000398  F_same 0.000743  like/F_taylor_cond 2.55e+04  like/F_same 1.37e+04  pmin/h 4.3 zoomfrac 0.22 truth_in 1
+   k 0.00316: n_phased  27 (pulsar-term SNR of phased 4.38)  like A90 0.0247 deg2  islands 80  truth-island 0.00216  F_taylor 0.000235  F_taylor_cond 0.000216  F_same 0.000414  like/F_taylor_cond 114  like/F_same 59.7  pmin/h 4.3 zoomfrac 0.88 truth_in 1
+   k 0.00178: n_phased  40 (pulsar-term SNR of phased 4.96)  like A90 0.000262 deg2  islands 1  truth-island 0.000262  F_taylor 0.000137  F_taylor_cond 0.000119  F_same 0.000237  like/F_taylor_cond 2.2  like/F_same 1.1  pmin/h 3.1 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  60 (pulsar-term SNR of phased 5.93)  like A90 9.05e-05 deg2  islands 1  truth-island 9.05e-05  F_taylor 8.89e-05  F_taylor_cond 7.21e-05  F_same 8.42e-05  like/F_taylor_cond 1.26  like/F_same 1.07  pmin/h 2.1 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 105 (pulsar-term SNR of phased 6.92)  like A90 4.39e-05 deg2  islands 1  truth-island 4.39e-05  F_taylor 5.77e-05  F_taylor_cond 3.88e-05  F_same 4.18e-05  like/F_taylor_cond 1.13  like/F_same 1.05  pmin/h 1.2 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.17)  like A90 3.15e-05 deg2  islands 1  truth-island 3.15e-05  F_taylor 5.2e-05  F_taylor_cond 3.11e-05  F_same 2.99e-05  like/F_taylor_cond 1.01  like/F_same 1.05  pmin/h 0.7 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 87.1 islands 1 F_same 44.1 ratio 1.97 pmin/h inf
+   n_phased 135: like A90 3.15e-05 islands 1 F_same 2.99e-05 ratio 1.05 pmin/h 0.7
+src 1 sky snr 10: h 1.29e-02 deg, cells 2.02e+06, mask 332 deg2, box 504, t 22s, maxrel 0.18, sum rho2_p 54.1
+   nd : 0 1 4 8 16 21 38 53 71 125 135
+   A90: 78.9 60.5 38.1 25.5 10.5 2.49 0.00035 0.0002 0.000101 3.59e-05 2.69e-05
+   isl: 1 17 2381 2526 4048 2332 1 1 1 1 1
+   pmin/h: inf 36.7 5.7 5.7 3.2 3.2 3.2 2.8 2.0 0.8 0.6  zoomfrac: 0.00 0.00 0.00 0.01 0.22 0.62 1.00 1.00 1.00 1.00 1.00
+src 1 h_like 1.288e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 4, 8, 16, 21, 38, 53, 71, 125, 135]; t 22s
+   k 1: n_phased   1 (pulsar-term SNR of phased 1.23)  like A90 60.5 deg2  islands 17  truth-island 34.9  F_taylor 0.066  F_taylor_cond 0.0613  F_same 1.5  like/F_taylor_cond 987  like/F_same 40.3  pmin/h 36.7 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   4 (pulsar-term SNR of phased 2.05)  like A90 38.1 deg2  islands 2381  truth-island 12.6  F_taylor 0.00749  F_taylor_cond 0.00446  F_same 0.00717  like/F_taylor_cond 8.54e+03  like/F_same 5.31e+03  pmin/h 5.7 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   8 (pulsar-term SNR of phased 2.66)  like A90 25.5 deg2  islands 2526  truth-island 2  F_taylor 0.00214  F_taylor_cond 0.00153  F_same 0.00387  like/F_taylor_cond 1.66e+04  like/F_same 6.58e+03  pmin/h 5.7 zoomfrac 0.01 truth_in 1
+   k 0.01: n_phased  16 (pulsar-term SNR of phased 3.56)  like A90 10.5 deg2  islands 4048  truth-island 0.0568  F_taylor 0.000574  F_taylor_cond 0.000465  F_same 0.00112  like/F_taylor_cond 2.25e+04  like/F_same 9.31e+03  pmin/h 3.2 zoomfrac 0.22 truth_in 1
+   k 0.0056: n_phased  21 (pulsar-term SNR of phased 3.98)  like A90 2.49 deg2  islands 2332  truth-island 0.0143  F_taylor 0.000308  F_taylor_cond 0.000253  F_same 0.000631  like/F_taylor_cond 9.83e+03  like/F_same 3.95e+03  pmin/h 3.2 zoomfrac 0.62 truth_in 1
+   k 0.00316: n_phased  38 (pulsar-term SNR of phased 4.87)  like A90 0.00035 deg2  islands 1  truth-island 0.00035  F_taylor 0.000172  F_taylor_cond 0.00014  F_same 0.00031  like/F_taylor_cond 2.5  like/F_same 1.13  pmin/h 3.2 zoomfrac 1.00 truth_in 1
+   k 0.00178: n_phased  53 (pulsar-term SNR of phased 5.41)  like A90 0.0002 deg2  islands 1  truth-island 0.0002  F_taylor 0.000103  F_taylor_cond 8.12e-05  F_same 0.000184  like/F_taylor_cond 2.46  like/F_same 1.09  pmin/h 2.8 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  71 (pulsar-term SNR of phased 6.03)  like A90 0.000101 deg2  islands 1  truth-island 0.000101  F_taylor 6.96e-05  F_taylor_cond 5.18e-05  F_same 9.33e-05  like/F_taylor_cond 1.95  like/F_same 1.08  pmin/h 2.0 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 125 (pulsar-term SNR of phased 7.18)  like A90 3.59e-05 deg2  islands 1  truth-island 3.58e-05  F_taylor 4.63e-05  F_taylor_cond 3.02e-05  F_same 3.39e-05  like/F_taylor_cond 1.19  like/F_same 1.06  pmin/h 0.8 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.36)  like A90 2.69e-05 deg2  islands 1  truth-island 2.69e-05  F_taylor 4.22e-05  F_taylor_cond 2.57e-05  F_same 2.51e-05  like/F_taylor_cond 1.05  like/F_same 1.07  pmin/h 0.6 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 78.9 islands 1 F_same 49.1 ratio 1.61 pmin/h inf
+   n_phased 135: like A90 2.69e-05 islands 1 F_same 2.51e-05 ratio 1.07 pmin/h 0.6
+src 2 sky snr 10: h 2.24e-02 deg, cells 2.05e+06, mask 1001 deg2, box 1347, t 22s, maxrel 0.13, sum rho2_p 51.7
+   nd : 0 1 2 5 12 18 25 42 63 121 135
+   A90: 262 172 162 143 41.1 20.4 13.1 0.000272 9.15e-05 3.09e-05 2.55e-05
+   isl: 1 35 366 4624 16299 12612 10218 1 1 1 1
+   pmin/h: inf 37.1 10.1 2.2 2.2 2.2 1.8 1.8 0.5 0.5 0.3  zoomfrac: 0.00 0.00 0.00 0.00 0.02 0.18 0.36 0.99 1.00 1.00 1.00
+src 2 h_like 2.237e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 2, 5, 12, 18, 25, 42, 63, 121, 135]; t 22s
+   k 1: n_phased   1 (pulsar-term SNR of phased 1.35)  like A90 172 deg2  islands 35  truth-island 10.1  F_taylor 0.234  F_taylor_cond 0.143  F_same 3.71  like/F_taylor_cond 1.2e+03  like/F_same 46.4  pmin/h 37.1 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   2 (pulsar-term SNR of phased 1.58)  like A90 162 deg2  islands 366  truth-island 78.8  F_taylor 0.0176  F_taylor_cond 0.00647  F_same 1.14  like/F_taylor_cond 2.5e+04  like/F_same 142  pmin/h 10.1 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   5 (pulsar-term SNR of phased 2.03)  like A90 143 deg2  islands 4624  truth-island 62  F_taylor 0.00347  F_taylor_cond 0.00197  F_same 0.00468  like/F_taylor_cond 7.26e+04  like/F_same 3.05e+04  pmin/h 2.2 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  12 (pulsar-term SNR of phased 3.40)  like A90 41.1 deg2  islands 16299  truth-island 0.111  F_taylor 0.000759  F_taylor_cond 0.000597  F_same 0.000949  like/F_taylor_cond 6.88e+04  like/F_same 4.33e+04  pmin/h 2.2 zoomfrac 0.02 truth_in 1
+   k 0.0056: n_phased  18 (pulsar-term SNR of phased 3.93)  like A90 20.4 deg2  islands 12612  truth-island 0.0154  F_taylor 0.000386  F_taylor_cond 0.00032  F_same 0.000676  like/F_taylor_cond 6.36e+04  like/F_same 3.02e+04  pmin/h 2.2 zoomfrac 0.18 truth_in 1
+   k 0.00316: n_phased  25 (pulsar-term SNR of phased 4.10)  like A90 13.1 deg2  islands 10218  truth-island 0.0143  F_taylor 0.000201  F_taylor_cond 0.000166  F_same 0.000496  like/F_taylor_cond 7.91e+04  like/F_same 2.65e+04  pmin/h 1.8 zoomfrac 0.36 truth_in 1
+   k 0.00178: n_phased  42 (pulsar-term SNR of phased 4.89)  like A90 0.000272 deg2  islands 1  truth-island 0.000272  F_taylor 0.00011  F_taylor_cond 8.82e-05  F_same 0.000237  like/F_taylor_cond 3.09  like/F_same 1.15  pmin/h 1.8 zoomfrac 0.99 truth_in 1
+   k 0.001: n_phased  63 (pulsar-term SNR of phased 5.70)  like A90 9.15e-05 deg2  islands 1  truth-island 9.13e-05  F_taylor 6.73e-05  F_taylor_cond 5.26e-05  F_same 7.82e-05  like/F_taylor_cond 1.74  like/F_same 1.17  pmin/h 0.5 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 121 (pulsar-term SNR of phased 7.05)  like A90 3.09e-05 deg2  islands 1  truth-island 3.1e-05  F_taylor 4.01e-05  F_taylor_cond 2.94e-05  F_same 2.89e-05  like/F_taylor_cond 1.05  like/F_same 1.07  pmin/h 0.5 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.19)  like A90 2.55e-05 deg2  islands 1  truth-island 2.54e-05  F_taylor 3.48e-05  F_taylor_cond 2.46e-05  F_same 2.39e-05  like/F_taylor_cond 1.04  like/F_same 1.07  pmin/h 0.3 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 262 islands 1 F_same 113 ratio 2.32 pmin/h inf
+   n_phased 135: like A90 2.55e-05 islands 1 F_same 2.39e-05 ratio 1.07 pmin/h 0.3
+src 3 sky snr 10: h 1.08e-02 deg, cells 2.02e+06, mask 231 deg2, box 336, t 21s, maxrel 0.24, sum rho2_p 52.0
+   nd : 0 2 6 11 17 34 51 68 118 135
+   A90: 70.5 60.8 50.1 18.5 13.3 0.000284 0.000103 6e-05 3.28e-05 3.03e-05
+   isl: 1 30 1976 9346 12094 1 1 1 1 1
+   pmin/h: inf 20.7 4.5 4.5 4.5 3.0 2.8 1.7 0.8 0.6  zoomfrac: 0.00 0.00 0.00 0.01 0.04 0.96 1.00 1.00 1.00 1.00
+src 3 h_like 1.075e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [0, 2, 6, 11, 17, 34, 51, 68, 118, 135]; t 21s
+   k 1: n_phased   0 (pulsar-term SNR of phased 0.00)  like A90 70.5 deg2  islands 1  truth-island 70.5  F_taylor 0.593  F_taylor_cond 0.289  F_same 48.4  like/F_taylor_cond 244  like/F_same 1.46  pmin/h inf zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   2 (pulsar-term SNR of phased 1.10)  like A90 60.8 deg2  islands 30  truth-island 45.4  F_taylor 0.0145  F_taylor_cond 0.00696  F_same 0.73  like/F_taylor_cond 8.73e+03  like/F_same 83.2  pmin/h 20.7 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   6 (pulsar-term SNR of phased 1.81)  like A90 50.1 deg2  islands 1976  truth-island 37.9  F_taylor 0.00261  F_taylor_cond 0.00167  F_same 0.00438  like/F_taylor_cond 2.99e+04  like/F_same 1.14e+04  pmin/h 4.5 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  11 (pulsar-term SNR of phased 2.94)  like A90 18.5 deg2  islands 9346  truth-island 0.0186  F_taylor 0.000561  F_taylor_cond 0.000423  F_same 0.000931  like/F_taylor_cond 4.38e+04  like/F_same 1.99e+04  pmin/h 4.5 zoomfrac 0.01 truth_in 1
+   k 0.0056: n_phased  17 (pulsar-term SNR of phased 3.44)  like A90 13.3 deg2  islands 12094  truth-island 0.0126  F_taylor 0.000286  F_taylor_cond 0.000223  F_same 0.000495  like/F_taylor_cond 5.94e+04  like/F_same 2.68e+04  pmin/h 4.5 zoomfrac 0.04 truth_in 1
+   k 0.00316: n_phased  34 (pulsar-term SNR of phased 4.56)  like A90 0.000284 deg2  islands 1  truth-island 0.000284  F_taylor 0.000156  F_taylor_cond 0.000123  F_same 0.000216  like/F_taylor_cond 2.31  like/F_same 1.32  pmin/h 3.0 zoomfrac 0.96 truth_in 1
+   k 0.00178: n_phased  51 (pulsar-term SNR of phased 5.50)  like A90 0.000103 deg2  islands 1  truth-island 0.000103  F_taylor 9.32e-05  F_taylor_cond 7.29e-05  F_same 9.65e-05  like/F_taylor_cond 1.42  like/F_same 1.07  pmin/h 2.8 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  68 (pulsar-term SNR of phased 6.23)  like A90 6e-05 deg2  islands 1  truth-island 6e-05  F_taylor 6.28e-05  F_taylor_cond 4.85e-05  F_same 5.67e-05  like/F_taylor_cond 1.24  like/F_same 1.06  pmin/h 1.7 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 118 (pulsar-term SNR of phased 7.11)  like A90 3.28e-05 deg2  islands 1  truth-island 3.28e-05  F_taylor 4.23e-05  F_taylor_cond 3.19e-05  F_same 3.13e-05  like/F_taylor_cond 1.03  like/F_same 1.05  pmin/h 0.8 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.21)  like A90 3.03e-05 deg2  islands 1  truth-island 3.03e-05  F_taylor 3.91e-05  F_taylor_cond 2.92e-05  F_same 2.88e-05  like/F_taylor_cond 1.04  like/F_same 1.05  pmin/h 0.6 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 70.5 islands 1 F_same 48.4 ratio 1.46 pmin/h inf
+   n_phased 135: like A90 3.03e-05 islands 1 F_same 2.88e-05 ratio 1.05 pmin/h 0.6
+src 4 sky snr 10: h 2.23e-02 deg, cells 2.03e+06, mask 992 deg2, box 1275, t 20s, maxrel 0.36, sum rho2_p 49.8
+   nd : 0 1 3 4 11 19 25 41 62 108 135
+   A90: 302 246 198 194 69.8 30.8 15.3 0.000241 0.000113 4.28e-05 2.67e-05
+   isl: 1 44 2155 3009 27970 24531 15338 1 1 1 1
+   pmin/h: inf 18.8 11.0 2.2 2.2 2.2 2.1 1.6 1.3 0.4 0.3  zoomfrac: 0.00 0.00 0.00 0.00 0.00 0.11 0.38 0.99 1.00 1.00 1.00
+src 4 h_like 2.227e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 3, 4, 11, 19, 25, 41, 62, 108, 135]; t 21s
+   k 1: n_phased   1 (pulsar-term SNR of phased 1.21)  like A90 246 deg2  islands 44  truth-island 156  F_taylor 0.251  F_taylor_cond 0.0847  F_same 2.33  like/F_taylor_cond 2.9e+03  like/F_same 105  pmin/h 18.8 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   3 (pulsar-term SNR of phased 1.80)  like A90 198 deg2  islands 2155  truth-island 138  F_taylor 0.0212  F_taylor_cond 0.00992  F_same 0.0313  like/F_taylor_cond 2e+04  like/F_same 6.34e+03  pmin/h 11.0 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   4 (pulsar-term SNR of phased 1.92)  like A90 194 deg2  islands 3009  truth-island 139  F_taylor 0.00438  F_taylor_cond 0.00311  F_same 0.00816  like/F_taylor_cond 6.25e+04  like/F_same 2.38e+04  pmin/h 2.2 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  11 (pulsar-term SNR of phased 3.20)  like A90 69.8 deg2  islands 27970  truth-island 0.0342  F_taylor 0.000848  F_taylor_cond 0.000752  F_same 0.00103  like/F_taylor_cond 9.28e+04  like/F_same 6.79e+04  pmin/h 2.2 zoomfrac 0.00 truth_in 1
+   k 0.0056: n_phased  19 (pulsar-term SNR of phased 3.93)  like A90 30.8 deg2  islands 24531  truth-island 0.0158  F_taylor 0.000419  F_taylor_cond 0.000376  F_same 0.000536  like/F_taylor_cond 8.19e+04  like/F_same 5.75e+04  pmin/h 2.2 zoomfrac 0.11 truth_in 1
+   k 0.00316: n_phased  25 (pulsar-term SNR of phased 4.19)  like A90 15.3 deg2  islands 15338  truth-island 0.0117  F_taylor 0.000224  F_taylor_cond 0.000196  F_same 0.000472  like/F_taylor_cond 7.79e+04  like/F_same 3.24e+04  pmin/h 2.1 zoomfrac 0.38 truth_in 1
+   k 0.00178: n_phased  41 (pulsar-term SNR of phased 5.02)  like A90 0.000241 deg2  islands 1  truth-island 0.000241  F_taylor 0.000127  F_taylor_cond 0.000106  F_same 0.000215  like/F_taylor_cond 2.28  like/F_same 1.12  pmin/h 1.6 zoomfrac 0.99 truth_in 1
+   k 0.001: n_phased  62 (pulsar-term SNR of phased 5.73)  like A90 0.000113 deg2  islands 1  truth-island 0.000113  F_taylor 7.89e-05  F_taylor_cond 6.15e-05  F_same 0.000105  like/F_taylor_cond 1.84  like/F_same 1.07  pmin/h 1.3 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 108 (pulsar-term SNR of phased 6.69)  like A90 4.28e-05 deg2  islands 1  truth-island 4.29e-05  F_taylor 4.4e-05  F_taylor_cond 3.11e-05  F_same 3.84e-05  like/F_taylor_cond 1.38  like/F_same 1.12  pmin/h 0.4 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.06)  like A90 2.67e-05 deg2  islands 1  truth-island 2.68e-05  F_taylor 3.68e-05  F_taylor_cond 2.5e-05  F_same 2.41e-05  like/F_taylor_cond 1.07  like/F_same 1.11  pmin/h 0.3 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 302 islands 1 F_same 139 ratio 2.18 pmin/h inf
+   n_phased 135: like A90 2.67e-05 islands 1 F_same 2.41e-05 ratio 1.11 pmin/h 0.3
+src 5 sky snr 10: h 1.10e-02 deg, cells 2.01e+06, mask 244 deg2, box 410, t 20s, maxrel 0.01, sum rho2_p 49.9
+   nd : 0 1 2 8 14 21 26 40 55 104 135
+   A90: 80.2 79.4 79.4 6.79 4.69 0.91 0.019 0.000248 0.000148 6.15e-05 3.73e-05
+   isl: 1 4 44 1048 1594 854 30 1 1 1 1
+   pmin/h: inf 33.7 21.1 14.5 4.8 4.8 4.8 4.5 3.4 1.6 0.7  zoomfrac: 0.00 0.00 0.00 0.02 0.07 0.52 0.86 1.00 1.00 1.00 1.00
+src 5 h_like 1.105e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 2, 8, 14, 21, 26, 40, 55, 104, 135]; t 20s
+   k 1: n_phased   1 (pulsar-term SNR of phased 0.55)  like A90 79.4 deg2  islands 4  truth-island 77.8  F_taylor 0.665  F_taylor_cond 0.409  F_same 3.36  like/F_taylor_cond 194  like/F_same 23.7  pmin/h 33.7 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   2 (pulsar-term SNR of phased 0.63)  like A90 79.4 deg2  islands 44  truth-island 78.9  F_taylor 0.0176  F_taylor_cond 0.0167  F_same 0.212  like/F_taylor_cond 4.75e+03  like/F_same 374  pmin/h 21.1 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   8 (pulsar-term SNR of phased 3.25)  like A90 6.79 deg2  islands 1048  truth-island 0.0617  F_taylor 0.00327  F_taylor_cond 0.00292  F_same 0.00591  like/F_taylor_cond 2.33e+03  like/F_same 1.15e+03  pmin/h 14.5 zoomfrac 0.02 truth_in 1
+   k 0.01: n_phased  14 (pulsar-term SNR of phased 3.67)  like A90 4.69 deg2  islands 1594  truth-island 0.0232  F_taylor 0.000968  F_taylor_cond 0.000861  F_same 0.00137  like/F_taylor_cond 5.45e+03  like/F_same 3.41e+03  pmin/h 4.8 zoomfrac 0.07 truth_in 1
+   k 0.0056: n_phased  21 (pulsar-term SNR of phased 4.26)  like A90 0.91 deg2  islands 854  truth-island 0.0058  F_taylor 0.000541  F_taylor_cond 0.000495  F_same 0.000705  like/F_taylor_cond 1.84e+03  like/F_same 1.29e+03  pmin/h 4.8 zoomfrac 0.52 truth_in 1
+   k 0.00316: n_phased  26 (pulsar-term SNR of phased 4.51)  like A90 0.019 deg2  islands 30  truth-island 0.00294  F_taylor 0.000305  F_taylor_cond 0.000278  F_same 0.00063  like/F_taylor_cond 68.2  like/F_same 30.1  pmin/h 4.8 zoomfrac 0.86 truth_in 1
+   k 0.00178: n_phased  40 (pulsar-term SNR of phased 5.40)  like A90 0.000248 deg2  islands 1  truth-island 0.000248  F_taylor 0.000178  F_taylor_cond 0.000155  F_same 0.000227  like/F_taylor_cond 1.6  like/F_same 1.09  pmin/h 4.5 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  55 (pulsar-term SNR of phased 5.91)  like A90 0.000148 deg2  islands 1  truth-island 0.000148  F_taylor 0.000114  F_taylor_cond 9.33e-05  F_same 0.000138  like/F_taylor_cond 1.58  like/F_same 1.07  pmin/h 3.4 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 104 (pulsar-term SNR of phased 6.76)  like A90 6.15e-05 deg2  islands 1  truth-island 6.15e-05  F_taylor 6.84e-05  F_taylor_cond 4.81e-05  F_same 5.79e-05  like/F_taylor_cond 1.28  like/F_same 1.06  pmin/h 1.6 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.07)  like A90 3.73e-05 deg2  islands 1  truth-island 3.73e-05  F_taylor 5.91e-05  F_taylor_cond 3.69e-05  F_same 3.49e-05  like/F_taylor_cond 1.01  like/F_same 1.07  pmin/h 0.7 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 80.2 islands 1 F_same 74 ratio 1.08 pmin/h inf
+   n_phased 135: like A90 3.73e-05 islands 1 F_same 3.49e-05 ratio 1.07 pmin/h 0.7
+src 6 sky snr 10: h 1.86e-02 deg, cells 2.02e+06, mask 689 deg2, box 928, t 20s, maxrel 0.13, sum rho2_p 50.3
+   nd : 0 1 3 5 20 30 46 63 76 125 135
+   A90: 212 206 192 149 35.7 4.68 0.000274 0.000142 9.58e-05 3.73e-05 3.3e-05
+   isl: 1 12 5562 7024 15546 4355 1 1 1 1 1
+   pmin/h: inf 19.6 2.9 2.9 2.7 2.7 2.4 1.6 1.4 0.5 0.4  zoomfrac: 0.00 0.00 0.00 0.00 0.13 0.70 1.00 1.00 1.00 1.00 1.00
+src 6 h_like 1.856e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 3, 5, 20, 30, 46, 63, 76, 125, 135]; t 21s
+   k 1: n_phased   1 (pulsar-term SNR of phased 0.74)  like A90 206 deg2  islands 12  truth-island 197  F_taylor 0.268  F_taylor_cond 0.103  F_same 2.7  like/F_taylor_cond 2.01e+03  like/F_same 76.1  pmin/h 19.6 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   3 (pulsar-term SNR of phased 1.21)  like A90 192 deg2  islands 5562  truth-island 176  F_taylor 0.0105  F_taylor_cond 0.00538  F_same 0.0118  like/F_taylor_cond 3.57e+04  like/F_same 1.63e+04  pmin/h 2.9 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   5 (pulsar-term SNR of phased 1.86)  like A90 149 deg2  islands 7024  truth-island 120  F_taylor 0.00202  F_taylor_cond 0.00137  F_same 0.00396  like/F_taylor_cond 1.09e+05  like/F_same 3.76e+04  pmin/h 2.9 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  20 (pulsar-term SNR of phased 3.68)  like A90 35.7 deg2  islands 15546  truth-island 0.0262  F_taylor 0.000521  F_taylor_cond 0.000413  F_same 0.000719  like/F_taylor_cond 8.65e+04  like/F_same 4.97e+04  pmin/h 2.7 zoomfrac 0.13 truth_in 1
+   k 0.0056: n_phased  30 (pulsar-term SNR of phased 4.12)  like A90 4.68 deg2  islands 4355  truth-island 0.00985  F_taylor 0.000291  F_taylor_cond 0.000234  F_same 0.000619  like/F_taylor_cond 2e+04  like/F_same 7.57e+03  pmin/h 2.7 zoomfrac 0.70 truth_in 1
+   k 0.00316: n_phased  46 (pulsar-term SNR of phased 5.07)  like A90 0.000274 deg2  islands 1  truth-island 0.000274  F_taylor 0.000172  F_taylor_cond 0.000135  F_same 0.000252  like/F_taylor_cond 2.03  like/F_same 1.09  pmin/h 2.4 zoomfrac 1.00 truth_in 1
+   k 0.00178: n_phased  63 (pulsar-term SNR of phased 5.78)  like A90 0.000142 deg2  islands 1  truth-island 0.000142  F_taylor 0.000108  F_taylor_cond 8.07e-05  F_same 0.000132  like/F_taylor_cond 1.76  like/F_same 1.07  pmin/h 1.6 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  76 (pulsar-term SNR of phased 6.16)  like A90 9.58e-05 deg2  islands 1  truth-island 9.58e-05  F_taylor 7.4e-05  F_taylor_cond 5.25e-05  F_same 8.91e-05  like/F_taylor_cond 1.82  like/F_same 1.08  pmin/h 1.4 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 125 (pulsar-term SNR of phased 7.00)  like A90 3.73e-05 deg2  islands 1  truth-island 3.73e-05  F_taylor 5.08e-05  F_taylor_cond 3.33e-05  F_same 3.35e-05  like/F_taylor_cond 1.12  like/F_same 1.11  pmin/h 0.5 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 7.09)  like A90 3.3e-05 deg2  islands 1  truth-island 3.31e-05  F_taylor 4.73e-05  F_taylor_cond 3e-05  F_same 2.96e-05  like/F_taylor_cond 1.1  like/F_same 1.12  pmin/h 0.4 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 212 islands 1 F_same 104 ratio 2.04 pmin/h inf
+   n_phased 135: like A90 3.3e-05 islands 1 F_same 2.96e-05 ratio 1.12 pmin/h 0.4
+src 7 sky snr 10: h 2.07e-02 deg, cells 2.02e+06, mask 855 deg2, box 1207, t 21s, maxrel 0.42, sum rho2_p 47.5
+   nd : 0 1 3 6 14 23 29 41 58 113 135
+   A90: 243 216 85.8 85 51 15.8 0.484 0.000335 0.000173 6.27e-05 4.7e-05
+   isl: 1 21 6209 6338 8873 8165 623 1 1 1 1
+   pmin/h: inf 17.6 11.6 2.8 2.6 2.6 1.9 1.9 1.9 0.4 0.4  zoomfrac: 0.00 0.00 0.00 0.00 0.01 0.28 0.82 1.00 1.00 1.00 1.00
+src 7 h_like 2.067e-02 deg; nph at k=[1.0, 0.1, 0.0316, 0.01, 0.0056, 0.00316, 0.00178, 0.001, 0.000316, 0.0001]: [1, 3, 6, 14, 23, 29, 41, 58, 113, 135]; t 21s
+   k 1: n_phased   1 (pulsar-term SNR of phased 1.02)  like A90 216 deg2  islands 21  truth-island 176  F_taylor 0.353  F_taylor_cond 0.145  F_same 2.17  like/F_taylor_cond 1.49e+03  like/F_same 99.4  pmin/h 17.6 zoomfrac 0.00 truth_in 1
+   k 0.1: n_phased   3 (pulsar-term SNR of phased 2.20)  like A90 85.8 deg2  islands 6209  truth-island 0.258  F_taylor 0.0144  F_taylor_cond 0.00963  F_same 0.0164  like/F_taylor_cond 8.9e+03  like/F_same 5.23e+03  pmin/h 11.6 zoomfrac 0.00 truth_in 1
+   k 0.0316: n_phased   6 (pulsar-term SNR of phased 2.29)  like A90 85 deg2  islands 6338  truth-island 0.256  F_taylor 0.00398  F_taylor_cond 0.00312  F_same 0.00754  like/F_taylor_cond 2.72e+04  like/F_same 1.13e+04  pmin/h 2.8 zoomfrac 0.00 truth_in 1
+   k 0.01: n_phased  14 (pulsar-term SNR of phased 3.22)  like A90 51 deg2  islands 8873  truth-island 0.0468  F_taylor 0.000954  F_taylor_cond 0.000843  F_same 0.00162  like/F_taylor_cond 6.05e+04  like/F_same 3.14e+04  pmin/h 2.6 zoomfrac 0.01 truth_in 1
+   k 0.0056: n_phased  23 (pulsar-term SNR of phased 4.02)  like A90 15.8 deg2  islands 8165  truth-island 0.0171  F_taylor 0.000504  F_taylor_cond 0.000455  F_same 0.00074  like/F_taylor_cond 3.46e+04  like/F_same 2.13e+04  pmin/h 2.6 zoomfrac 0.28 truth_in 1
+   k 0.00316: n_phased  29 (pulsar-term SNR of phased 4.43)  like A90 0.484 deg2  islands 623  truth-island 0.00405  F_taylor 0.000283  F_taylor_cond 0.000256  F_same 0.000521  like/F_taylor_cond 1.89e+03  like/F_same 929  pmin/h 1.9 zoomfrac 0.82 truth_in 1
+   k 0.00178: n_phased  41 (pulsar-term SNR of phased 5.04)  like A90 0.000335 deg2  islands 1  truth-island 0.000336  F_taylor 0.000167  F_taylor_cond 0.000149  F_same 0.000302  like/F_taylor_cond 2.26  like/F_same 1.11  pmin/h 1.9 zoomfrac 1.00 truth_in 1
+   k 0.001: n_phased  58 (pulsar-term SNR of phased 5.73)  like A90 0.000173 deg2  islands 1  truth-island 0.000173  F_taylor 0.000109  F_taylor_cond 9.48e-05  F_same 0.000162  like/F_taylor_cond 1.82  like/F_same 1.07  pmin/h 1.9 zoomfrac 1.00 truth_in 1
+   k 0.000316: n_phased 113 (pulsar-term SNR of phased 6.70)  like A90 6.27e-05 deg2  islands 1  truth-island 6.27e-05  F_taylor 6.78e-05  F_taylor_cond 5.54e-05  F_same 5.78e-05  like/F_taylor_cond 1.13  like/F_same 1.09  pmin/h 0.4 zoomfrac 1.00 truth_in 1
+   k 0.0001: n_phased 135 (pulsar-term SNR of phased 6.89)  like A90 4.7e-05 deg2  islands 1  truth-island 4.7e-05  F_taylor 5.81e-05  F_taylor_cond 4.55e-05  F_same 4.37e-05  like/F_taylor_cond 1.03  like/F_same 1.08  pmin/h 0.4 zoomfrac 1.00 truth_in 1
+   n_phased 0: like A90 243 islands 1 F_same 119 ratio 2.04 pmin/h inf
+   n_phased 135: like A90 4.7e-05 islands 1 F_same 4.37e-05 ratio 1.08 pmin/h 0.4

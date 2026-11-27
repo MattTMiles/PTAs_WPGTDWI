@@ -158,19 +158,24 @@ class Joint54:
                     n = nC if n_ == "all" else min(n_, nC)
                     out[f"Kfin|{n_}"] = float(6*sd*G["on"]["kq"][:n].max()/(2*np.pi)); out[f"Kco|{n_}"] = float(6*sd*G["on"]["kq"][:n].min()/(2*np.pi))
         if self.diag:
-            n = min(12, nC); nb = B["nb"]; f32 = np.float32
-            for st, var in (("on", "ref"), ("off", "off")):
-                Gd, G = keep[st]; D = ST[st]; d, Pun, PEu, PPu = setup(B, G, var, n, "t1")
-                cp2 = D["cP"][:n]**2; own = cp2.sum(1); w_ = cp2/own[:, None]; unm = w_ @ Pun
-                eP = G[st]["eP"][:n]; r = d[None, :]-(eP.sum(0)[None, :]-eP)
-                out[f"d_dphi_{st}"] = np.angle((r*np.conj(eP)).sum(1)).astype(f32)
-                out[f"d_inf_{st}"] = (cp2/Pun[None, :]).sum(1).astype(f32)      # sum over bins of own power / unmodelled power (inverse-variance combination)
-                out[f"d_own_{st}"] = own.astype(f32); out[f"d_unm_{st}"] = unm.astype(f32); out[f"d_bun_{st}"] = (own/(own+unm)).astype(f32)
-                PPfar = D["cumPPfar"][-1]-D["cumPPfar"][n]+D["PPn_far"]
-                out[f"d_cmp_{st}"] = np.stack([w_ @ PEu, w_ @ PPfar, w_ @ (PPu-PPfar), w_ @ B["seab"], w_ @ B["Nb"]], 1).astype(f32)
-                out[f"d_kap_{st}"] = D["kap"][:n].astype(np.float64); out[f"d_fP_{st}"] = D["fP"][:n].astype(np.float64)
+            nb = B["nb"]; f32 = np.float32
+            for n_d, sfx in getattr(self, "diag_ns", ((12, ""),)):          # Job 57: diagnostics for more than one known-set size
+                n = min(int(n_d), nC)
+                if n < 1: continue
+                for st, var in (("on", "ref"), ("off", "off")):
+                    Gd, G = keep[st]; D = ST[st]; d, Pun, PEu, PPu = setup(B, G, var, n, "t1")
+                    cp2 = D["cP"][:n]**2; own = cp2.sum(1); w_ = cp2/own[:, None]; unm = w_ @ Pun
+                    eP = G[st]["eP"][:n]; r = d[None, :]-(eP.sum(0)[None, :]-eP)
+                    out[f"d_dphi_{st}{sfx}"] = np.angle((r*np.conj(eP)).sum(1)).astype(f32)
+                    out[f"d_inf_{st}{sfx}"] = (cp2/Pun[None, :]).sum(1).astype(f32)
+                    out[f"d_own_{st}{sfx}"] = own.astype(f32); out[f"d_unm_{st}{sfx}"] = unm.astype(f32); out[f"d_bun_{st}{sfx}"] = (own/(own+unm)).astype(f32)
+                    PPfar = D["cumPPfar"][-1]-D["cumPPfar"][n]+D["PPn_far"]
+                    out[f"d_cmp_{st}{sfx}"] = np.stack([w_ @ PEu, w_ @ PPfar, w_ @ (PPu-PPfar), w_ @ B["seab"], w_ @ B["Nb"]], 1).astype(f32)
+                    out[f"d_kap_{st}{sfx}"] = D["kap"][:n].astype(np.float64); out[f"d_fP_{st}{sfx}"] = D["fP"][:n].astype(np.float64)
+                out["d_mov"+sfx] = ((B["fE"][:n]-ST["on"]["fP"][:n])*B["Ts"]).astype(f32); out["d_pf"+sfx] = ST["on"]["pf"][:n].astype(f32)
+            for st in ("on", "off"):
+                D = ST[st]
                 out[f"b_PP_{st}"] = (D["cumPP"][-1]+D["PPn"]).astype(f32)
                 out[f"b_cnt_{st}"] = np.bincount(np.clip(np.rint(D["fP"]*B["Ts"]).astype(int)-1, 0, nb-1), minlength=nb).astype(np.int16)
-            out["d_mov"] = ((B["fE"][:n]-ST["on"]["fP"][:n])*B["Ts"]).astype(f32); out["d_pf"] = ST["on"]["pf"][:n].astype(f32)
             out["b_PE"] = (B["cumPE"][-1]+B["PEn"]).astype(f32); out["b_sea"] = B["seab"].astype(f32)
         return out

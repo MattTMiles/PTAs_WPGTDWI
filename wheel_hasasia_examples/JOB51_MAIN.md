@@ -1,5 +1,7 @@
 # JOB 51 — Is confusion the limit, or template accuracy?
 
+> **Superseded in part (added by Job 55, 2026-11-12).** All decode fractions here are on constructed skies (`JOB53_SKIES.md`) with the pulsar-term phase defect (`JOB54_DATA.md`): unknown candidates' pulsar terms had no random phase, which inflates results for tight priors. The harness-prior results (Parts 1 and 2: 0.24 / 0.08 / 0.80 and every table labelled harness) are the most affected and should not be quoted; census-prior fractions are superseded by `JOB54_DATA.md` (natural skies, corrected: N = 12 0.041, every candidate 0.238). The array signal-to-noise definitions of Part 3 and the provenance findings stand; the count of detectable sources (Part 3) is superseded by `JOB55_MAIN.md` (enlarged candidate pool).
+
 ## Five-line summary
 
 1. **The oracle ceiling is real.** A proper joint fit over every candidate, with perfect templates, decodes 24% of K ≥ 60 pulsars at today's timing and 27% at 10× better timing (Job 50's stack: 24%). Prediction R1 (above 50%) is wrong.

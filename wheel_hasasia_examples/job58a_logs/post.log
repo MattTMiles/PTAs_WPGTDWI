@@ -1,0 +1,39 @@
+== check: purity among exactly-certified pulsars (pooled over all cells of a panel; must be >= 1 - p)
+   N_s =  2, p = 0.1: certified 150679 of 800000; fraction right among them 0.9837 (required >= 0.9); lowest cell with >= 200 certified: 0.917
+   N_s =  2, p = 0.01: certified 102251 of 800000; fraction right among them 0.9985 (required >= 0.99); lowest cell with >= 200 certified: 0.989
+   N_s =  2, gate: held-out purity, median over cells where it certifies > 1%: 0.914 (10th percentile 0.857)
+   N_s =  4, p = 0.1: certified 279628 of 800000; fraction right among them 0.9893 (required >= 0.9); lowest cell with >= 200 certified: 0.895
+   N_s =  4, p = 0.01: certified 216224 of 800000; fraction right among them 0.9993 (required >= 0.99); lowest cell with >= 200 certified: 0.992
+   N_s =  4, gate: held-out purity, median over cells where it certifies > 1%: 0.938 (10th percentile 0.874)
+   N_s =  8, p = 0.1: certified 422952 of 800000; fraction right among them 0.9938 (required >= 0.9); lowest cell with >= 200 certified: 0.917
+   N_s =  8, p = 0.01: certified 369840 of 800000; fraction right among them 0.9996 (required >= 0.99); lowest cell with >= 200 certified: 0.990
+   N_s =  8, gate: held-out purity, median over cells where it certifies > 1%: 0.996 (10th percentile 0.893)
+   N_s = 12, p = 0.1: certified 476161 of 800000; fraction right among them 0.9951 (required >= 0.9); lowest cell with >= 200 certified: 0.927
+   N_s = 12, p = 0.01: certified 428663 of 800000; fraction right among them 0.9996 (required >= 0.99); lowest cell with >= 200 certified: 0.985
+   N_s = 12, gate: held-out purity, median over cells where it certifies > 1%: 1.000 (10th percentile 0.895)
+   N_s = 20, p = 0.1: certified 532131 of 800000; fraction right among them 0.9964 (required >= 0.9); lowest cell with >= 200 certified: 0.928
+   N_s = 20, p = 0.01: certified 489374 of 800000; fraction right among them 0.9997 (required >= 0.99); lowest cell with >= 200 certified: 0.990
+   N_s = 20, gate: held-out purity, median over cells where it certifies > 1%: 1.000 (10th percentile 0.898)
+   N_s = 30, p = 0.1: certified 572948 of 800000; fraction right among them 0.9969 (required >= 0.9); lowest cell with >= 200 certified: 0.922
+   N_s = 30, p = 0.01: certified 533099 of 800000; fraction right among them 0.9998 (required >= 0.99); lowest cell with >= 200 certified: 0.991
+   N_s = 30, gate: held-out purity, median over cells where it certifies > 1%: 1.000 (10th percentile 0.897)
+
+== prior width [pc] at which 90% are right / certified (dedicated rows, 40 widths, 2000 realisations each); prior alone gives 90% right at 0.152 pc
+   N_s | beta | 90% right | 90% certified, exact p = 0.1 | ratio | exact p = 0.01 | gate
+    12 | 0.1 | 0.172 | 0.113 | 1.53 | below 0.1 | 0.195
+    12 | 0.2 | 0.236 | 0.128 | 1.84 | below 0.1 | 0.348
+    12 | 0.3 | 0.603 | 0.189 | 3.18 | 0.105 | 0.829
+    12 | 0.5 | 11.6 | 2.78 | 4.19 | 0.666 | 23.3
+    12 | 0.8 | beyond 300 | beyond 300 | nan | beyond 300 | beyond 300
+     4 | 0.1 | 0.157 | 0.122 | 1.29 | below 0.1 | 0.159
+     4 | 0.2 | 0.16 | 0.115 | 1.40 | below 0.1 | 0.182
+     4 | 0.3 | 0.185 | 0.12 | 1.54 | below 0.1 | 0.196
+     4 | 0.5 | 0.283 | 0.144 | 1.96 | below 0.1 | 0.418
+     4 | 0.8 | 2.39 | 0.744 | 3.22 | 0.296 | 3.4
+    30 | 0.1 | 0.284 | 0.139 | 2.04 | below 0.1 | 0.322
+    30 | 0.2 | 2.32 | 0.54 | 4.31 | 0.145 | 6.02
+    30 | 0.3 | 44.8 | 9.5 | 4.72 | 2.27 | 115
+    30 | 0.5 | beyond 300 | beyond 300 | nan | beyond 300 | beyond 300
+    30 | 0.8 | beyond 300 | beyond 300 | nan | beyond 300 | beyond 300
+
+wrote PAPER_figures/job58a_cert_heatmap.png, job58a_cert_heatmap.csv, job58a_cert_contours.csv, job58a_cert_table.csv
