@@ -1,0 +1,23 @@
+skies 200, (pulsar, sky) cases 27000
+   wrote paper/fig2_stacked_pairs.csv (5540 rows)
+   wrote paper/fig2_stacked_conditional.csv (80 rows)
+   wrote paper/fig2_stacked_counts.csv (480 rows)
+   all         Earth share above 0.5:  30.266 per pulsar; median pulsar-term share 0.291; median ratio 0.42 | per pulsar above 0.1: E 150.37 P 96.98; above 0.5: E 30.266 P 12.636
+   all         Earth share 0.2–0.5  :  53.800 per pulsar; median pulsar-term share 0.125; median ratio 0.42 | per pulsar above 0.1: E 150.37 P 96.98; above 0.5: E 30.266 P 12.636
+   all         Earth share 0.1–0.2  :  66.308 per pulsar; median pulsar-term share 0.069; median ratio 0.50 | per pulsar above 0.1: E 150.37 P 96.98; above 0.5: E 30.266 P 12.636
+   all         Earth share 0.03–0.1 : 217.736 per pulsar; median pulsar-term share 0.031; median ratio 0.67 | per pulsar above 0.1: E 150.37 P 96.98; above 0.5: E 30.266 P 12.636
+   le33        Earth share above 0.5:   4.159 per pulsar; median pulsar-term share 0.395; median ratio 0.59 | per pulsar above 0.1: E 35.49 P 25.70; above 0.5: E 4.159 P 1.938
+   le33        Earth share 0.2–0.5  :  12.561 per pulsar; median pulsar-term share 0.201; median ratio 0.68 | per pulsar above 0.1: E 35.49 P 25.70; above 0.5: E 4.159 P 1.938
+   le33        Earth share 0.1–0.2  :  18.769 per pulsar; median pulsar-term share 0.104; median ratio 0.87 | per pulsar above 0.1: E 35.49 P 25.70; above 0.5: E 4.159 P 1.938
+   le33        Earth share 0.03–0.1 :  72.532 per pulsar; median pulsar-term share 0.037; median ratio 0.96 | per pulsar above 0.1: E 35.49 P 25.70; above 0.5: E 4.159 P 1.938
+   twelve      Earth share above 0.5:   2.521 per pulsar; median pulsar-term share 0.437; median ratio 0.64 | per pulsar above 0.1: E 8.66 P 6.75; above 0.5: E 2.521 P 1.220
+   twelve      Earth share 0.2–0.5  :   4.213 per pulsar; median pulsar-term share 0.238; median ratio 0.87 | per pulsar above 0.1: E 8.66 P 6.75; above 0.5: E 2.521 P 1.220
+   twelve      Earth share 0.1–0.2  :   1.928 per pulsar; median pulsar-term share 0.108; median ratio 0.82 | per pulsar above 0.1: E 8.66 P 6.75; above 0.5: E 2.521 P 1.220
+   twelve      Earth share 0.03–0.1 :   1.600 per pulsar; median pulsar-term share 0.033; median ratio 0.58 | per pulsar above 0.1: E 8.66 P 6.75; above 0.5: E 2.521 P 1.220
+   detectable  Earth share above 0.5:   1.951 per pulsar; median pulsar-term share 0.470; median ratio 0.66 | per pulsar above 0.1: E 3.87 P 3.04; above 0.5: E 1.951 P 0.981
+   detectable  Earth share 0.2–0.5  :   1.544 per pulsar; median pulsar-term share 0.272; median ratio 0.88 | per pulsar above 0.1: E 3.87 P 3.04; above 0.5: E 1.951 P 0.981
+   detectable  Earth share 0.1–0.2  :   0.377 per pulsar; median pulsar-term share 0.061; median ratio 0.42 | per pulsar above 0.1: E 3.87 P 3.04; above 0.5: E 1.951 P 0.981
+   detectable  Earth share 0.03–0.1 :   0.334 per pulsar; median pulsar-term share 0.019; median ratio 0.32 | per pulsar above 0.1: E 3.87 P 3.04; above 0.5: E 1.951 P 0.981
+   definition check, twelve loudest, pulsar term: median share Part 4.1 0.138, here 0.134; pair by pair here / Part 4.1: median 1.00 (16-84%: 0.67-1.35); within a factor 2: 0.89; correlation of logs 0.976
+   definition check, twelve loudest, earth term: median share Part 4.1 0.213, here 0.241; pair by pair here / Part 4.1: median 1.10 (16-84%: 0.75-1.91); within a factor 2: 0.81; correlation of logs 0.947
+   wrote paper/fig2_stacked.png

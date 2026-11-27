@@ -1,0 +1,5 @@
+15 yr: realistic: WRONG (peak at +446.45 pc); clean: right (peak at +0.00 pc); clean_tally_step1: right (peak at +0.00 pc); detectable 3; checked against the 200-sky run: yes
+20 yr: realistic: WRONG (peak at +311.20 pc); clean: right (peak at +0.00 pc); clean_tally_step1: right (peak at +0.00 pc); detectable 3; checked against the 200-sky run: yes
+30 yr: realistic: WRONG (peak at +458.75 pc); clean: right (peak at +0.00 pc); clean_tally_step1: right (peak at +0.00 pc); detectable 3; checked against the 200-sky run: yes
+45 yr: realistic: WRONG (peak at +497.30 pc); clean: right (peak at +0.00 pc); clean_tally_step1: right (peak at +0.00 pc); detectable 6; checked against the 200-sky run: yes
+wrote fig1_likelihood_surfaces.json/.png and fig2_dotplot_{15,20,30,45}yr.json

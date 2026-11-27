@@ -1,0 +1,13 @@
+15 yr (200 skies) clean (time delay on): clean right 0.897; realistic right 0.049; clean right & realistic wrong 0.848 [0.834, 0.863]; both right 0.048; both wrong 0.103; clean wrong & realistic right 0.001
+15 yr (200 skies) clean (tally step 1, time delay off): clean right 0.887; realistic right 0.049; clean right & realistic wrong 0.840 [0.824, 0.855]; both right 0.048; both wrong 0.111; clean wrong & realistic right 0.001
+   J1629-6902 over the 200 skies: clean right 0.940 (step 1: 0.895), realistic right 0.040, clean right & realistic wrong 0.900
+20 yr (200 skies) clean (time delay on): clean right 0.925; realistic right 0.067; clean right & realistic wrong 0.859 [0.846, 0.871]; both right 0.066; both wrong 0.074; clean wrong & realistic right 0.001
+20 yr (200 skies) clean (tally step 1, time delay off): clean right 0.918; realistic right 0.067; clean right & realistic wrong 0.853 [0.839, 0.866]; both right 0.066; both wrong 0.081; clean wrong & realistic right 0.001
+   J1629-6902 over the 200 skies: clean right 0.955 (step 1: 0.945), realistic right 0.005, clean right & realistic wrong 0.950
+30 yr (200 skies) clean (time delay on): clean right 0.960; realistic right 0.102; clean right & realistic wrong 0.858 [0.848, 0.868]; both right 0.101; both wrong 0.040; clean wrong & realistic right 0.000
+30 yr (200 skies) clean (tally step 1, time delay off): clean right 0.950; realistic right 0.102; clean right & realistic wrong 0.849 [0.838, 0.859]; both right 0.101; both wrong 0.049; clean wrong & realistic right 0.001
+   J1629-6902 over the 200 skies: clean right 0.960 (step 1: 0.970), realistic right 0.075, clean right & realistic wrong 0.885
+45 yr (200 skies) clean (time delay on): clean right 0.978; realistic right 0.160; clean right & realistic wrong 0.819 [0.809, 0.828]; both right 0.159; both wrong 0.022; clean wrong & realistic right 0.000
+45 yr (200 skies) clean (tally step 1, time delay off): clean right 0.972; realistic right 0.160; clean right & realistic wrong 0.813 [0.803, 0.822]; both right 0.159; both wrong 0.028; clean wrong & realistic right 0.001
+   J1629-6902 over the 200 skies: clean right 1.000 (step 1: 0.980), realistic right 0.135, clean right & realistic wrong 0.865
+wrote paper/fig2_stacked_histograms.csv (960 rows) and .png
