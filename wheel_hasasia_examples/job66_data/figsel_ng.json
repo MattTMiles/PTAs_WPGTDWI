@@ -1,0 +1,3270 @@
+{
+ "pulsar": "J1629-6902",
+ "index": 61,
+ "shares": {
+  "15": {
+   "n_skies": 200,
+   "n_cases": 27000,
+   "clean_right_real_right": 0.05048148148148148,
+   "clean_right_real_wrong": 0.8444814814814815,
+   "clean_wrong_real_right": 0.0005925925925925926,
+   "clean_wrong_real_wrong": 0.10444444444444445
+  },
+  "20": {
+   "n_skies": 200,
+   "n_cases": 27000,
+   "clean_right_real_right": 0.06951851851851852,
+   "clean_right_real_wrong": 0.8618148148148148,
+   "clean_wrong_real_right": 0.0005185185185185185,
+   "clean_wrong_real_wrong": 0.06814814814814815
+  },
+  "30": {
+   "n_skies": 200,
+   "n_cases": 27000,
+   "clean_right_real_right": 0.11385185185185186,
+   "clean_right_real_wrong": 0.8516296296296296,
+   "clean_wrong_real_right": 0.00044444444444444447,
+   "clean_wrong_real_wrong": 0.034074074074074076
+  },
+  "45": {
+   "n_skies": 200,
+   "n_cases": 27000,
+   "clean_right_real_right": 0.19766666666666666,
+   "clean_right_real_wrong": 0.7873703703703704,
+   "clean_wrong_real_right": 0.00018518518518518518,
+   "clean_wrong_real_wrong": 0.014777777777777779
+  }
+ },
+ "per_sky": {
+  "15": {
+   "100": [
+    false,
+    false
+   ],
+   "101": [
+    true,
+    false
+   ],
+   "102": [
+    true,
+    true
+   ],
+   "103": [
+    true,
+    false
+   ],
+   "104": [
+    true,
+    false
+   ],
+   "105": [
+    true,
+    false
+   ],
+   "106": [
+    true,
+    false
+   ],
+   "107": [
+    true,
+    false
+   ],
+   "108": [
+    true,
+    false
+   ],
+   "109": [
+    true,
+    false
+   ],
+   "110": [
+    true,
+    false
+   ],
+   "111": [
+    true,
+    false
+   ],
+   "112": [
+    true,
+    false
+   ],
+   "113": [
+    true,
+    false
+   ],
+   "114": [
+    true,
+    false
+   ],
+   "115": [
+    true,
+    false
+   ],
+   "116": [
+    true,
+    false
+   ],
+   "117": [
+    true,
+    false
+   ],
+   "118": [
+    true,
+    false
+   ],
+   "119": [
+    true,
+    false
+   ],
+   "120": [
+    true,
+    false
+   ],
+   "121": [
+    true,
+    false
+   ],
+   "122": [
+    true,
+    false
+   ],
+   "123": [
+    true,
+    false
+   ],
+   "124": [
+    true,
+    false
+   ],
+   "125": [
+    false,
+    false
+   ],
+   "126": [
+    true,
+    false
+   ],
+   "127": [
+    true,
+    false
+   ],
+   "128": [
+    true,
+    false
+   ],
+   "129": [
+    true,
+    false
+   ],
+   "130": [
+    true,
+    false
+   ],
+   "131": [
+    true,
+    false
+   ],
+   "132": [
+    true,
+    false
+   ],
+   "133": [
+    true,
+    false
+   ],
+   "134": [
+    true,
+    false
+   ],
+   "135": [
+    true,
+    false
+   ],
+   "136": [
+    true,
+    false
+   ],
+   "137": [
+    true,
+    false
+   ],
+   "138": [
+    true,
+    false
+   ],
+   "139": [
+    true,
+    false
+   ],
+   "140": [
+    true,
+    false
+   ],
+   "141": [
+    true,
+    false
+   ],
+   "142": [
+    true,
+    true
+   ],
+   "143": [
+    true,
+    false
+   ],
+   "144": [
+    true,
+    false
+   ],
+   "145": [
+    true,
+    false
+   ],
+   "146": [
+    false,
+    false
+   ],
+   "147": [
+    true,
+    false
+   ],
+   "148": [
+    true,
+    false
+   ],
+   "149": [
+    true,
+    false
+   ],
+   "150": [
+    true,
+    false
+   ],
+   "151": [
+    true,
+    false
+   ],
+   "152": [
+    true,
+    false
+   ],
+   "153": [
+    true,
+    false
+   ],
+   "154": [
+    true,
+    false
+   ],
+   "155": [
+    true,
+    false
+   ],
+   "156": [
+    true,
+    false
+   ],
+   "157": [
+    true,
+    false
+   ],
+   "158": [
+    true,
+    false
+   ],
+   "159": [
+    true,
+    false
+   ],
+   "160": [
+    true,
+    false
+   ],
+   "161": [
+    true,
+    false
+   ],
+   "162": [
+    true,
+    false
+   ],
+   "163": [
+    true,
+    false
+   ],
+   "164": [
+    false,
+    false
+   ],
+   "165": [
+    true,
+    false
+   ],
+   "166": [
+    true,
+    false
+   ],
+   "167": [
+    true,
+    false
+   ],
+   "168": [
+    false,
+    false
+   ],
+   "169": [
+    true,
+    false
+   ],
+   "170": [
+    true,
+    false
+   ],
+   "171": [
+    true,
+    false
+   ],
+   "172": [
+    true,
+    false
+   ],
+   "173": [
+    true,
+    false
+   ],
+   "174": [
+    true,
+    false
+   ],
+   "175": [
+    true,
+    false
+   ],
+   "176": [
+    true,
+    false
+   ],
+   "177": [
+    true,
+    false
+   ],
+   "178": [
+    true,
+    false
+   ],
+   "179": [
+    true,
+    false
+   ],
+   "180": [
+    true,
+    false
+   ],
+   "181": [
+    true,
+    false
+   ],
+   "182": [
+    true,
+    false
+   ],
+   "183": [
+    true,
+    false
+   ],
+   "184": [
+    true,
+    false
+   ],
+   "185": [
+    true,
+    false
+   ],
+   "186": [
+    true,
+    false
+   ],
+   "187": [
+    true,
+    false
+   ],
+   "188": [
+    true,
+    false
+   ],
+   "189": [
+    true,
+    false
+   ],
+   "190": [
+    true,
+    false
+   ],
+   "191": [
+    true,
+    false
+   ],
+   "192": [
+    true,
+    false
+   ],
+   "193": [
+    true,
+    false
+   ],
+   "194": [
+    true,
+    false
+   ],
+   "195": [
+    true,
+    false
+   ],
+   "196": [
+    true,
+    false
+   ],
+   "197": [
+    true,
+    false
+   ],
+   "198": [
+    true,
+    false
+   ],
+   "199": [
+    true,
+    false
+   ],
+   "200": [
+    true,
+    false
+   ],
+   "201": [
+    true,
+    false
+   ],
+   "202": [
+    true,
+    false
+   ],
+   "203": [
+    true,
+    true
+   ],
+   "204": [
+    true,
+    false
+   ],
+   "205": [
+    true,
+    false
+   ],
+   "206": [
+    false,
+    false
+   ],
+   "207": [
+    true,
+    false
+   ],
+   "208": [
+    true,
+    false
+   ],
+   "209": [
+    true,
+    false
+   ],
+   "210": [
+    true,
+    false
+   ],
+   "211": [
+    true,
+    false
+   ],
+   "212": [
+    true,
+    false
+   ],
+   "213": [
+    true,
+    false
+   ],
+   "214": [
+    true,
+    false
+   ],
+   "215": [
+    false,
+    false
+   ],
+   "216": [
+    true,
+    false
+   ],
+   "217": [
+    true,
+    false
+   ],
+   "218": [
+    true,
+    false
+   ],
+   "219": [
+    true,
+    false
+   ],
+   "220": [
+    true,
+    true
+   ],
+   "221": [
+    true,
+    false
+   ],
+   "222": [
+    true,
+    false
+   ],
+   "223": [
+    true,
+    false
+   ],
+   "224": [
+    false,
+    false
+   ],
+   "225": [
+    false,
+    false
+   ],
+   "226": [
+    true,
+    false
+   ],
+   "227": [
+    true,
+    false
+   ],
+   "228": [
+    true,
+    false
+   ],
+   "229": [
+    true,
+    false
+   ],
+   "230": [
+    true,
+    false
+   ],
+   "231": [
+    true,
+    false
+   ],
+   "232": [
+    true,
+    false
+   ],
+   "233": [
+    true,
+    false
+   ],
+   "234": [
+    true,
+    false
+   ],
+   "235": [
+    true,
+    false
+   ],
+   "236": [
+    true,
+    false
+   ],
+   "237": [
+    true,
+    false
+   ],
+   "238": [
+    true,
+    false
+   ],
+   "239": [
+    true,
+    false
+   ],
+   "240": [
+    true,
+    false
+   ],
+   "241": [
+    true,
+    false
+   ],
+   "242": [
+    true,
+    false
+   ],
+   "243": [
+    true,
+    true
+   ],
+   "244": [
+    true,
+    false
+   ],
+   "245": [
+    true,
+    false
+   ],
+   "246": [
+    false,
+    false
+   ],
+   "247": [
+    true,
+    false
+   ],
+   "248": [
+    true,
+    false
+   ],
+   "249": [
+    true,
+    false
+   ],
+   "250": [
+    true,
+    false
+   ],
+   "251": [
+    true,
+    false
+   ],
+   "252": [
+    true,
+    false
+   ],
+   "253": [
+    true,
+    false
+   ],
+   "254": [
+    false,
+    false
+   ],
+   "255": [
+    true,
+    false
+   ],
+   "256": [
+    true,
+    false
+   ],
+   "257": [
+    true,
+    false
+   ],
+   "258": [
+    true,
+    false
+   ],
+   "259": [
+    true,
+    false
+   ],
+   "260": [
+    true,
+    false
+   ],
+   "261": [
+    true,
+    false
+   ],
+   "262": [
+    true,
+    false
+   ],
+   "263": [
+    true,
+    false
+   ],
+   "264": [
+    true,
+    false
+   ],
+   "265": [
+    true,
+    false
+   ],
+   "266": [
+    true,
+    false
+   ],
+   "267": [
+    true,
+    false
+   ],
+   "268": [
+    true,
+    false
+   ],
+   "269": [
+    true,
+    true
+   ],
+   "270": [
+    true,
+    false
+   ],
+   "271": [
+    true,
+    false
+   ],
+   "272": [
+    true,
+    false
+   ],
+   "273": [
+    true,
+    false
+   ],
+   "274": [
+    true,
+    false
+   ],
+   "275": [
+    true,
+    false
+   ],
+   "276": [
+    true,
+    false
+   ],
+   "277": [
+    false,
+    false
+   ],
+   "278": [
+    true,
+    false
+   ],
+   "279": [
+    true,
+    false
+   ],
+   "280": [
+    false,
+    false
+   ],
+   "281": [
+    true,
+    false
+   ],
+   "282": [
+    true,
+    false
+   ],
+   "283": [
+    true,
+    false
+   ],
+   "284": [
+    false,
+    false
+   ],
+   "285": [
+    true,
+    false
+   ],
+   "286": [
+    true,
+    false
+   ],
+   "287": [
+    true,
+    false
+   ],
+   "288": [
+    true,
+    false
+   ],
+   "289": [
+    true,
+    false
+   ],
+   "290": [
+    true,
+    false
+   ],
+   "291": [
+    true,
+    false
+   ],
+   "292": [
+    true,
+    false
+   ],
+   "293": [
+    true,
+    false
+   ],
+   "294": [
+    true,
+    false
+   ],
+   "295": [
+    true,
+    false
+   ],
+   "296": [
+    true,
+    false
+   ],
+   "297": [
+    true,
+    false
+   ],
+   "298": [
+    true,
+    false
+   ],
+   "299": [
+    true,
+    false
+   ]
+  },
+  "20": {
+   "100": [
+    true,
+    false
+   ],
+   "101": [
+    true,
+    false
+   ],
+   "102": [
+    true,
+    false
+   ],
+   "103": [
+    true,
+    false
+   ],
+   "104": [
+    true,
+    false
+   ],
+   "105": [
+    true,
+    false
+   ],
+   "106": [
+    true,
+    false
+   ],
+   "107": [
+    true,
+    false
+   ],
+   "108": [
+    true,
+    false
+   ],
+   "109": [
+    true,
+    false
+   ],
+   "110": [
+    true,
+    false
+   ],
+   "111": [
+    true,
+    false
+   ],
+   "112": [
+    true,
+    false
+   ],
+   "113": [
+    false,
+    false
+   ],
+   "114": [
+    true,
+    false
+   ],
+   "115": [
+    true,
+    false
+   ],
+   "116": [
+    true,
+    false
+   ],
+   "117": [
+    true,
+    false
+   ],
+   "118": [
+    false,
+    false
+   ],
+   "119": [
+    true,
+    false
+   ],
+   "120": [
+    true,
+    false
+   ],
+   "121": [
+    true,
+    false
+   ],
+   "122": [
+    true,
+    false
+   ],
+   "123": [
+    true,
+    false
+   ],
+   "124": [
+    true,
+    false
+   ],
+   "125": [
+    true,
+    false
+   ],
+   "126": [
+    true,
+    false
+   ],
+   "127": [
+    true,
+    false
+   ],
+   "128": [
+    true,
+    false
+   ],
+   "129": [
+    true,
+    false
+   ],
+   "130": [
+    true,
+    false
+   ],
+   "131": [
+    true,
+    false
+   ],
+   "132": [
+    true,
+    false
+   ],
+   "133": [
+    true,
+    false
+   ],
+   "134": [
+    true,
+    false
+   ],
+   "135": [
+    true,
+    false
+   ],
+   "136": [
+    true,
+    false
+   ],
+   "137": [
+    true,
+    false
+   ],
+   "138": [
+    true,
+    false
+   ],
+   "139": [
+    true,
+    false
+   ],
+   "140": [
+    true,
+    false
+   ],
+   "141": [
+    true,
+    false
+   ],
+   "142": [
+    true,
+    false
+   ],
+   "143": [
+    true,
+    false
+   ],
+   "144": [
+    true,
+    false
+   ],
+   "145": [
+    true,
+    false
+   ],
+   "146": [
+    true,
+    false
+   ],
+   "147": [
+    true,
+    false
+   ],
+   "148": [
+    true,
+    false
+   ],
+   "149": [
+    true,
+    false
+   ],
+   "150": [
+    true,
+    false
+   ],
+   "151": [
+    true,
+    false
+   ],
+   "152": [
+    true,
+    false
+   ],
+   "153": [
+    true,
+    false
+   ],
+   "154": [
+    true,
+    false
+   ],
+   "155": [
+    true,
+    false
+   ],
+   "156": [
+    true,
+    false
+   ],
+   "157": [
+    true,
+    false
+   ],
+   "158": [
+    true,
+    false
+   ],
+   "159": [
+    true,
+    false
+   ],
+   "160": [
+    true,
+    false
+   ],
+   "161": [
+    true,
+    false
+   ],
+   "162": [
+    true,
+    true
+   ],
+   "163": [
+    true,
+    false
+   ],
+   "164": [
+    true,
+    false
+   ],
+   "165": [
+    true,
+    false
+   ],
+   "166": [
+    false,
+    false
+   ],
+   "167": [
+    true,
+    false
+   ],
+   "168": [
+    true,
+    false
+   ],
+   "169": [
+    true,
+    false
+   ],
+   "170": [
+    true,
+    false
+   ],
+   "171": [
+    true,
+    false
+   ],
+   "172": [
+    true,
+    false
+   ],
+   "173": [
+    true,
+    false
+   ],
+   "174": [
+    true,
+    false
+   ],
+   "175": [
+    true,
+    false
+   ],
+   "176": [
+    true,
+    false
+   ],
+   "177": [
+    true,
+    false
+   ],
+   "178": [
+    true,
+    false
+   ],
+   "179": [
+    true,
+    false
+   ],
+   "180": [
+    true,
+    false
+   ],
+   "181": [
+    true,
+    false
+   ],
+   "182": [
+    true,
+    false
+   ],
+   "183": [
+    true,
+    true
+   ],
+   "184": [
+    true,
+    false
+   ],
+   "185": [
+    true,
+    false
+   ],
+   "186": [
+    true,
+    false
+   ],
+   "187": [
+    true,
+    false
+   ],
+   "188": [
+    true,
+    false
+   ],
+   "189": [
+    false,
+    false
+   ],
+   "190": [
+    true,
+    true
+   ],
+   "191": [
+    true,
+    false
+   ],
+   "192": [
+    true,
+    false
+   ],
+   "193": [
+    true,
+    false
+   ],
+   "194": [
+    true,
+    false
+   ],
+   "195": [
+    true,
+    false
+   ],
+   "196": [
+    true,
+    true
+   ],
+   "197": [
+    true,
+    false
+   ],
+   "198": [
+    true,
+    false
+   ],
+   "199": [
+    true,
+    false
+   ],
+   "200": [
+    true,
+    false
+   ],
+   "201": [
+    true,
+    false
+   ],
+   "202": [
+    true,
+    false
+   ],
+   "203": [
+    true,
+    false
+   ],
+   "204": [
+    true,
+    false
+   ],
+   "205": [
+    true,
+    false
+   ],
+   "206": [
+    true,
+    false
+   ],
+   "207": [
+    true,
+    false
+   ],
+   "208": [
+    true,
+    false
+   ],
+   "209": [
+    false,
+    false
+   ],
+   "210": [
+    true,
+    false
+   ],
+   "211": [
+    true,
+    false
+   ],
+   "212": [
+    true,
+    false
+   ],
+   "213": [
+    true,
+    false
+   ],
+   "214": [
+    true,
+    true
+   ],
+   "215": [
+    true,
+    false
+   ],
+   "216": [
+    true,
+    false
+   ],
+   "217": [
+    true,
+    false
+   ],
+   "218": [
+    true,
+    false
+   ],
+   "219": [
+    true,
+    false
+   ],
+   "220": [
+    true,
+    false
+   ],
+   "221": [
+    true,
+    false
+   ],
+   "222": [
+    true,
+    false
+   ],
+   "223": [
+    true,
+    false
+   ],
+   "224": [
+    true,
+    false
+   ],
+   "225": [
+    false,
+    false
+   ],
+   "226": [
+    true,
+    false
+   ],
+   "227": [
+    true,
+    false
+   ],
+   "228": [
+    true,
+    false
+   ],
+   "229": [
+    true,
+    false
+   ],
+   "230": [
+    true,
+    false
+   ],
+   "231": [
+    true,
+    false
+   ],
+   "232": [
+    false,
+    false
+   ],
+   "233": [
+    true,
+    false
+   ],
+   "234": [
+    true,
+    false
+   ],
+   "235": [
+    false,
+    false
+   ],
+   "236": [
+    true,
+    false
+   ],
+   "237": [
+    true,
+    false
+   ],
+   "238": [
+    true,
+    false
+   ],
+   "239": [
+    true,
+    false
+   ],
+   "240": [
+    true,
+    false
+   ],
+   "241": [
+    true,
+    true
+   ],
+   "242": [
+    true,
+    false
+   ],
+   "243": [
+    true,
+    false
+   ],
+   "244": [
+    true,
+    false
+   ],
+   "245": [
+    true,
+    false
+   ],
+   "246": [
+    true,
+    false
+   ],
+   "247": [
+    true,
+    false
+   ],
+   "248": [
+    true,
+    false
+   ],
+   "249": [
+    true,
+    false
+   ],
+   "250": [
+    true,
+    false
+   ],
+   "251": [
+    true,
+    false
+   ],
+   "252": [
+    true,
+    false
+   ],
+   "253": [
+    true,
+    false
+   ],
+   "254": [
+    true,
+    false
+   ],
+   "255": [
+    true,
+    false
+   ],
+   "256": [
+    true,
+    false
+   ],
+   "257": [
+    true,
+    false
+   ],
+   "258": [
+    true,
+    false
+   ],
+   "259": [
+    false,
+    false
+   ],
+   "260": [
+    true,
+    false
+   ],
+   "261": [
+    true,
+    false
+   ],
+   "262": [
+    true,
+    false
+   ],
+   "263": [
+    true,
+    false
+   ],
+   "264": [
+    true,
+    false
+   ],
+   "265": [
+    true,
+    false
+   ],
+   "266": [
+    true,
+    false
+   ],
+   "267": [
+    true,
+    false
+   ],
+   "268": [
+    true,
+    false
+   ],
+   "269": [
+    true,
+    false
+   ],
+   "270": [
+    true,
+    false
+   ],
+   "271": [
+    true,
+    false
+   ],
+   "272": [
+    true,
+    false
+   ],
+   "273": [
+    true,
+    false
+   ],
+   "274": [
+    true,
+    false
+   ],
+   "275": [
+    true,
+    false
+   ],
+   "276": [
+    true,
+    false
+   ],
+   "277": [
+    true,
+    false
+   ],
+   "278": [
+    true,
+    true
+   ],
+   "279": [
+    false,
+    false
+   ],
+   "280": [
+    true,
+    false
+   ],
+   "281": [
+    true,
+    false
+   ],
+   "282": [
+    true,
+    false
+   ],
+   "283": [
+    true,
+    false
+   ],
+   "284": [
+    true,
+    false
+   ],
+   "285": [
+    true,
+    false
+   ],
+   "286": [
+    true,
+    true
+   ],
+   "287": [
+    true,
+    false
+   ],
+   "288": [
+    true,
+    false
+   ],
+   "289": [
+    true,
+    false
+   ],
+   "290": [
+    true,
+    false
+   ],
+   "291": [
+    true,
+    false
+   ],
+   "292": [
+    true,
+    false
+   ],
+   "293": [
+    true,
+    false
+   ],
+   "294": [
+    true,
+    false
+   ],
+   "295": [
+    true,
+    false
+   ],
+   "296": [
+    true,
+    false
+   ],
+   "297": [
+    true,
+    false
+   ],
+   "298": [
+    false,
+    false
+   ],
+   "299": [
+    true,
+    false
+   ]
+  },
+  "30": {
+   "100": [
+    true,
+    false
+   ],
+   "101": [
+    true,
+    false
+   ],
+   "102": [
+    true,
+    true
+   ],
+   "103": [
+    true,
+    false
+   ],
+   "104": [
+    true,
+    false
+   ],
+   "105": [
+    true,
+    false
+   ],
+   "106": [
+    true,
+    false
+   ],
+   "107": [
+    true,
+    false
+   ],
+   "108": [
+    true,
+    false
+   ],
+   "109": [
+    true,
+    false
+   ],
+   "110": [
+    true,
+    false
+   ],
+   "111": [
+    true,
+    false
+   ],
+   "112": [
+    true,
+    false
+   ],
+   "113": [
+    true,
+    false
+   ],
+   "114": [
+    true,
+    true
+   ],
+   "115": [
+    true,
+    false
+   ],
+   "116": [
+    true,
+    true
+   ],
+   "117": [
+    true,
+    false
+   ],
+   "118": [
+    false,
+    false
+   ],
+   "119": [
+    true,
+    false
+   ],
+   "120": [
+    true,
+    true
+   ],
+   "121": [
+    true,
+    false
+   ],
+   "122": [
+    true,
+    false
+   ],
+   "123": [
+    true,
+    false
+   ],
+   "124": [
+    true,
+    false
+   ],
+   "125": [
+    true,
+    false
+   ],
+   "126": [
+    true,
+    false
+   ],
+   "127": [
+    true,
+    true
+   ],
+   "128": [
+    true,
+    false
+   ],
+   "129": [
+    true,
+    false
+   ],
+   "130": [
+    true,
+    false
+   ],
+   "131": [
+    true,
+    false
+   ],
+   "132": [
+    true,
+    true
+   ],
+   "133": [
+    true,
+    false
+   ],
+   "134": [
+    true,
+    false
+   ],
+   "135": [
+    true,
+    false
+   ],
+   "136": [
+    true,
+    false
+   ],
+   "137": [
+    true,
+    false
+   ],
+   "138": [
+    true,
+    false
+   ],
+   "139": [
+    true,
+    false
+   ],
+   "140": [
+    true,
+    false
+   ],
+   "141": [
+    true,
+    false
+   ],
+   "142": [
+    true,
+    true
+   ],
+   "143": [
+    true,
+    false
+   ],
+   "144": [
+    true,
+    false
+   ],
+   "145": [
+    true,
+    false
+   ],
+   "146": [
+    true,
+    true
+   ],
+   "147": [
+    true,
+    false
+   ],
+   "148": [
+    true,
+    false
+   ],
+   "149": [
+    true,
+    false
+   ],
+   "150": [
+    true,
+    false
+   ],
+   "151": [
+    true,
+    false
+   ],
+   "152": [
+    true,
+    false
+   ],
+   "153": [
+    true,
+    false
+   ],
+   "154": [
+    true,
+    false
+   ],
+   "155": [
+    true,
+    false
+   ],
+   "156": [
+    true,
+    false
+   ],
+   "157": [
+    true,
+    false
+   ],
+   "158": [
+    true,
+    false
+   ],
+   "159": [
+    true,
+    false
+   ],
+   "160": [
+    true,
+    false
+   ],
+   "161": [
+    true,
+    false
+   ],
+   "162": [
+    true,
+    false
+   ],
+   "163": [
+    true,
+    false
+   ],
+   "164": [
+    true,
+    false
+   ],
+   "165": [
+    true,
+    false
+   ],
+   "166": [
+    true,
+    false
+   ],
+   "167": [
+    true,
+    false
+   ],
+   "168": [
+    true,
+    false
+   ],
+   "169": [
+    true,
+    false
+   ],
+   "170": [
+    true,
+    false
+   ],
+   "171": [
+    true,
+    false
+   ],
+   "172": [
+    false,
+    false
+   ],
+   "173": [
+    true,
+    false
+   ],
+   "174": [
+    true,
+    false
+   ],
+   "175": [
+    true,
+    false
+   ],
+   "176": [
+    true,
+    false
+   ],
+   "177": [
+    true,
+    false
+   ],
+   "178": [
+    true,
+    false
+   ],
+   "179": [
+    true,
+    false
+   ],
+   "180": [
+    true,
+    false
+   ],
+   "181": [
+    true,
+    false
+   ],
+   "182": [
+    true,
+    false
+   ],
+   "183": [
+    true,
+    false
+   ],
+   "184": [
+    true,
+    false
+   ],
+   "185": [
+    true,
+    false
+   ],
+   "186": [
+    true,
+    false
+   ],
+   "187": [
+    true,
+    true
+   ],
+   "188": [
+    true,
+    false
+   ],
+   "189": [
+    true,
+    false
+   ],
+   "190": [
+    true,
+    false
+   ],
+   "191": [
+    true,
+    false
+   ],
+   "192": [
+    true,
+    false
+   ],
+   "193": [
+    true,
+    false
+   ],
+   "194": [
+    true,
+    false
+   ],
+   "195": [
+    true,
+    true
+   ],
+   "196": [
+    true,
+    false
+   ],
+   "197": [
+    true,
+    false
+   ],
+   "198": [
+    true,
+    false
+   ],
+   "199": [
+    true,
+    false
+   ],
+   "200": [
+    true,
+    false
+   ],
+   "201": [
+    true,
+    true
+   ],
+   "202": [
+    true,
+    false
+   ],
+   "203": [
+    true,
+    false
+   ],
+   "204": [
+    true,
+    false
+   ],
+   "205": [
+    true,
+    false
+   ],
+   "206": [
+    true,
+    false
+   ],
+   "207": [
+    true,
+    false
+   ],
+   "208": [
+    true,
+    false
+   ],
+   "209": [
+    false,
+    false
+   ],
+   "210": [
+    true,
+    false
+   ],
+   "211": [
+    true,
+    false
+   ],
+   "212": [
+    true,
+    false
+   ],
+   "213": [
+    true,
+    true
+   ],
+   "214": [
+    true,
+    false
+   ],
+   "215": [
+    true,
+    false
+   ],
+   "216": [
+    true,
+    false
+   ],
+   "217": [
+    true,
+    true
+   ],
+   "218": [
+    true,
+    false
+   ],
+   "219": [
+    true,
+    false
+   ],
+   "220": [
+    true,
+    true
+   ],
+   "221": [
+    true,
+    false
+   ],
+   "222": [
+    true,
+    false
+   ],
+   "223": [
+    true,
+    false
+   ],
+   "224": [
+    false,
+    false
+   ],
+   "225": [
+    true,
+    false
+   ],
+   "226": [
+    true,
+    false
+   ],
+   "227": [
+    true,
+    false
+   ],
+   "228": [
+    true,
+    false
+   ],
+   "229": [
+    true,
+    false
+   ],
+   "230": [
+    true,
+    false
+   ],
+   "231": [
+    true,
+    false
+   ],
+   "232": [
+    true,
+    false
+   ],
+   "233": [
+    true,
+    false
+   ],
+   "234": [
+    true,
+    false
+   ],
+   "235": [
+    true,
+    false
+   ],
+   "236": [
+    true,
+    false
+   ],
+   "237": [
+    true,
+    true
+   ],
+   "238": [
+    true,
+    false
+   ],
+   "239": [
+    false,
+    true
+   ],
+   "240": [
+    true,
+    false
+   ],
+   "241": [
+    true,
+    true
+   ],
+   "242": [
+    true,
+    false
+   ],
+   "243": [
+    true,
+    true
+   ],
+   "244": [
+    true,
+    false
+   ],
+   "245": [
+    true,
+    false
+   ],
+   "246": [
+    true,
+    false
+   ],
+   "247": [
+    true,
+    false
+   ],
+   "248": [
+    true,
+    false
+   ],
+   "249": [
+    true,
+    false
+   ],
+   "250": [
+    true,
+    false
+   ],
+   "251": [
+    true,
+    false
+   ],
+   "252": [
+    true,
+    false
+   ],
+   "253": [
+    true,
+    false
+   ],
+   "254": [
+    true,
+    false
+   ],
+   "255": [
+    true,
+    false
+   ],
+   "256": [
+    true,
+    false
+   ],
+   "257": [
+    true,
+    false
+   ],
+   "258": [
+    true,
+    true
+   ],
+   "259": [
+    true,
+    false
+   ],
+   "260": [
+    true,
+    false
+   ],
+   "261": [
+    true,
+    false
+   ],
+   "262": [
+    true,
+    false
+   ],
+   "263": [
+    true,
+    false
+   ],
+   "264": [
+    true,
+    false
+   ],
+   "265": [
+    true,
+    false
+   ],
+   "266": [
+    false,
+    false
+   ],
+   "267": [
+    true,
+    false
+   ],
+   "268": [
+    true,
+    false
+   ],
+   "269": [
+    true,
+    false
+   ],
+   "270": [
+    true,
+    false
+   ],
+   "271": [
+    true,
+    false
+   ],
+   "272": [
+    true,
+    false
+   ],
+   "273": [
+    true,
+    false
+   ],
+   "274": [
+    true,
+    false
+   ],
+   "275": [
+    true,
+    false
+   ],
+   "276": [
+    true,
+    false
+   ],
+   "277": [
+    true,
+    true
+   ],
+   "278": [
+    true,
+    false
+   ],
+   "279": [
+    true,
+    false
+   ],
+   "280": [
+    true,
+    false
+   ],
+   "281": [
+    true,
+    false
+   ],
+   "282": [
+    true,
+    false
+   ],
+   "283": [
+    true,
+    false
+   ],
+   "284": [
+    true,
+    false
+   ],
+   "285": [
+    true,
+    false
+   ],
+   "286": [
+    true,
+    false
+   ],
+   "287": [
+    true,
+    false
+   ],
+   "288": [
+    true,
+    false
+   ],
+   "289": [
+    true,
+    false
+   ],
+   "290": [
+    true,
+    false
+   ],
+   "291": [
+    true,
+    false
+   ],
+   "292": [
+    true,
+    false
+   ],
+   "293": [
+    true,
+    false
+   ],
+   "294": [
+    true,
+    false
+   ],
+   "295": [
+    true,
+    false
+   ],
+   "296": [
+    true,
+    false
+   ],
+   "297": [
+    true,
+    false
+   ],
+   "298": [
+    true,
+    false
+   ],
+   "299": [
+    true,
+    false
+   ]
+  },
+  "45": {
+   "100": [
+    true,
+    false
+   ],
+   "101": [
+    true,
+    false
+   ],
+   "102": [
+    true,
+    true
+   ],
+   "103": [
+    true,
+    true
+   ],
+   "104": [
+    true,
+    false
+   ],
+   "105": [
+    true,
+    false
+   ],
+   "106": [
+    true,
+    true
+   ],
+   "107": [
+    true,
+    false
+   ],
+   "108": [
+    true,
+    false
+   ],
+   "109": [
+    true,
+    false
+   ],
+   "110": [
+    true,
+    false
+   ],
+   "111": [
+    true,
+    false
+   ],
+   "112": [
+    true,
+    false
+   ],
+   "113": [
+    true,
+    false
+   ],
+   "114": [
+    true,
+    true
+   ],
+   "115": [
+    true,
+    false
+   ],
+   "116": [
+    true,
+    true
+   ],
+   "117": [
+    true,
+    false
+   ],
+   "118": [
+    true,
+    false
+   ],
+   "119": [
+    true,
+    false
+   ],
+   "120": [
+    true,
+    false
+   ],
+   "121": [
+    true,
+    false
+   ],
+   "122": [
+    true,
+    false
+   ],
+   "123": [
+    true,
+    true
+   ],
+   "124": [
+    true,
+    false
+   ],
+   "125": [
+    false,
+    false
+   ],
+   "126": [
+    true,
+    false
+   ],
+   "127": [
+    true,
+    true
+   ],
+   "128": [
+    true,
+    true
+   ],
+   "129": [
+    true,
+    false
+   ],
+   "130": [
+    true,
+    false
+   ],
+   "131": [
+    true,
+    false
+   ],
+   "132": [
+    true,
+    false
+   ],
+   "133": [
+    true,
+    false
+   ],
+   "134": [
+    true,
+    false
+   ],
+   "135": [
+    true,
+    false
+   ],
+   "136": [
+    true,
+    false
+   ],
+   "137": [
+    true,
+    false
+   ],
+   "138": [
+    true,
+    false
+   ],
+   "139": [
+    true,
+    false
+   ],
+   "140": [
+    true,
+    false
+   ],
+   "141": [
+    true,
+    false
+   ],
+   "142": [
+    true,
+    false
+   ],
+   "143": [
+    true,
+    true
+   ],
+   "144": [
+    true,
+    false
+   ],
+   "145": [
+    true,
+    false
+   ],
+   "146": [
+    true,
+    false
+   ],
+   "147": [
+    true,
+    false
+   ],
+   "148": [
+    true,
+    false
+   ],
+   "149": [
+    true,
+    false
+   ],
+   "150": [
+    true,
+    false
+   ],
+   "151": [
+    true,
+    false
+   ],
+   "152": [
+    true,
+    false
+   ],
+   "153": [
+    true,
+    false
+   ],
+   "154": [
+    true,
+    false
+   ],
+   "155": [
+    true,
+    false
+   ],
+   "156": [
+    true,
+    false
+   ],
+   "157": [
+    true,
+    false
+   ],
+   "158": [
+    true,
+    false
+   ],
+   "159": [
+    true,
+    false
+   ],
+   "160": [
+    true,
+    false
+   ],
+   "161": [
+    true,
+    false
+   ],
+   "162": [
+    true,
+    false
+   ],
+   "163": [
+    true,
+    false
+   ],
+   "164": [
+    true,
+    false
+   ],
+   "165": [
+    true,
+    false
+   ],
+   "166": [
+    true,
+    false
+   ],
+   "167": [
+    true,
+    false
+   ],
+   "168": [
+    true,
+    false
+   ],
+   "169": [
+    true,
+    false
+   ],
+   "170": [
+    true,
+    true
+   ],
+   "171": [
+    true,
+    false
+   ],
+   "172": [
+    true,
+    false
+   ],
+   "173": [
+    true,
+    false
+   ],
+   "174": [
+    true,
+    false
+   ],
+   "175": [
+    true,
+    false
+   ],
+   "176": [
+    true,
+    false
+   ],
+   "177": [
+    true,
+    false
+   ],
+   "178": [
+    true,
+    false
+   ],
+   "179": [
+    true,
+    false
+   ],
+   "180": [
+    true,
+    false
+   ],
+   "181": [
+    true,
+    true
+   ],
+   "182": [
+    true,
+    false
+   ],
+   "183": [
+    true,
+    false
+   ],
+   "184": [
+    true,
+    false
+   ],
+   "185": [
+    true,
+    false
+   ],
+   "186": [
+    true,
+    true
+   ],
+   "187": [
+    true,
+    false
+   ],
+   "188": [
+    true,
+    false
+   ],
+   "189": [
+    true,
+    false
+   ],
+   "190": [
+    true,
+    true
+   ],
+   "191": [
+    true,
+    false
+   ],
+   "192": [
+    true,
+    false
+   ],
+   "193": [
+    true,
+    false
+   ],
+   "194": [
+    true,
+    false
+   ],
+   "195": [
+    true,
+    true
+   ],
+   "196": [
+    true,
+    false
+   ],
+   "197": [
+    true,
+    false
+   ],
+   "198": [
+    true,
+    false
+   ],
+   "199": [
+    true,
+    false
+   ],
+   "200": [
+    true,
+    false
+   ],
+   "201": [
+    true,
+    false
+   ],
+   "202": [
+    true,
+    false
+   ],
+   "203": [
+    true,
+    true
+   ],
+   "204": [
+    true,
+    false
+   ],
+   "205": [
+    true,
+    true
+   ],
+   "206": [
+    true,
+    false
+   ],
+   "207": [
+    true,
+    false
+   ],
+   "208": [
+    true,
+    false
+   ],
+   "209": [
+    true,
+    false
+   ],
+   "210": [
+    true,
+    false
+   ],
+   "211": [
+    true,
+    false
+   ],
+   "212": [
+    true,
+    false
+   ],
+   "213": [
+    true,
+    true
+   ],
+   "214": [
+    true,
+    false
+   ],
+   "215": [
+    true,
+    false
+   ],
+   "216": [
+    true,
+    false
+   ],
+   "217": [
+    true,
+    true
+   ],
+   "218": [
+    true,
+    true
+   ],
+   "219": [
+    true,
+    false
+   ],
+   "220": [
+    true,
+    false
+   ],
+   "221": [
+    true,
+    false
+   ],
+   "222": [
+    true,
+    true
+   ],
+   "223": [
+    true,
+    false
+   ],
+   "224": [
+    false,
+    false
+   ],
+   "225": [
+    false,
+    false
+   ],
+   "226": [
+    true,
+    true
+   ],
+   "227": [
+    true,
+    false
+   ],
+   "228": [
+    true,
+    false
+   ],
+   "229": [
+    true,
+    false
+   ],
+   "230": [
+    true,
+    false
+   ],
+   "231": [
+    true,
+    false
+   ],
+   "232": [
+    true,
+    false
+   ],
+   "233": [
+    true,
+    false
+   ],
+   "234": [
+    true,
+    false
+   ],
+   "235": [
+    true,
+    false
+   ],
+   "236": [
+    true,
+    false
+   ],
+   "237": [
+    true,
+    false
+   ],
+   "238": [
+    true,
+    true
+   ],
+   "239": [
+    true,
+    false
+   ],
+   "240": [
+    true,
+    false
+   ],
+   "241": [
+    true,
+    false
+   ],
+   "242": [
+    true,
+    false
+   ],
+   "243": [
+    true,
+    true
+   ],
+   "244": [
+    true,
+    true
+   ],
+   "245": [
+    true,
+    false
+   ],
+   "246": [
+    true,
+    false
+   ],
+   "247": [
+    true,
+    true
+   ],
+   "248": [
+    true,
+    false
+   ],
+   "249": [
+    true,
+    false
+   ],
+   "250": [
+    true,
+    false
+   ],
+   "251": [
+    true,
+    false
+   ],
+   "252": [
+    true,
+    false
+   ],
+   "253": [
+    true,
+    false
+   ],
+   "254": [
+    true,
+    false
+   ],
+   "255": [
+    true,
+    false
+   ],
+   "256": [
+    true,
+    false
+   ],
+   "257": [
+    true,
+    false
+   ],
+   "258": [
+    true,
+    false
+   ],
+   "259": [
+    true,
+    false
+   ],
+   "260": [
+    true,
+    false
+   ],
+   "261": [
+    true,
+    false
+   ],
+   "262": [
+    true,
+    false
+   ],
+   "263": [
+    true,
+    false
+   ],
+   "264": [
+    true,
+    true
+   ],
+   "265": [
+    true,
+    true
+   ],
+   "266": [
+    true,
+    false
+   ],
+   "267": [
+    true,
+    true
+   ],
+   "268": [
+    true,
+    false
+   ],
+   "269": [
+    true,
+    false
+   ],
+   "270": [
+    true,
+    false
+   ],
+   "271": [
+    true,
+    false
+   ],
+   "272": [
+    true,
+    false
+   ],
+   "273": [
+    true,
+    false
+   ],
+   "274": [
+    true,
+    false
+   ],
+   "275": [
+    true,
+    false
+   ],
+   "276": [
+    true,
+    false
+   ],
+   "277": [
+    true,
+    false
+   ],
+   "278": [
+    true,
+    false
+   ],
+   "279": [
+    true,
+    true
+   ],
+   "280": [
+    true,
+    false
+   ],
+   "281": [
+    true,
+    false
+   ],
+   "282": [
+    true,
+    false
+   ],
+   "283": [
+    true,
+    false
+   ],
+   "284": [
+    true,
+    false
+   ],
+   "285": [
+    true,
+    false
+   ],
+   "286": [
+    true,
+    false
+   ],
+   "287": [
+    true,
+    false
+   ],
+   "288": [
+    true,
+    true
+   ],
+   "289": [
+    true,
+    false
+   ],
+   "290": [
+    true,
+    true
+   ],
+   "291": [
+    true,
+    false
+   ],
+   "292": [
+    true,
+    false
+   ],
+   "293": [
+    true,
+    false
+   ],
+   "294": [
+    true,
+    false
+   ],
+   "295": [
+    true,
+    false
+   ],
+   "296": [
+    true,
+    false
+   ],
+   "297": [
+    true,
+    false
+   ],
+   "298": [
+    true,
+    false
+   ],
+   "299": [
+    true,
+    false
+   ]
+  }
+ },
+ "sky": 100,
+ "skipped": [],
+ "n_skipped": 0,
+ "skipped_outcomes_20yr": {},
+ "outcome_of_picked_sky": {
+  "15": [
+   false,
+   false
+  ],
+  "20": [
+   true,
+   false
+  ],
+  "30": [
+   true,
+   false
+  ],
+  "45": [
+   true,
+   false
+  ]
+ }
+}

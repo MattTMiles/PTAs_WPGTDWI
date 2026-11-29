@@ -1,0 +1,18 @@
+"# HEAD b9190f0; made by job66_analysis.py:Part 4.1; Job 66: full pulsar-term template (frequency, amplitude and phase follow the trial distance); holodeck skies with gsmf_phi0_log10 = -2.18 (amplitude 2.43e-15 at 1/yr, the NANOGrav 15-yr value; job66_holo_gen.py; upper-limit cut, faint background fixed); 135 pulsars of ipta_array.csv; 100 ns per 14 d; antenna patterns on; known sets ranked by common-background array SNR; share = own power in its bins / (own + unmodelled power of the reference fit in the same bins, weighted by its leakage profile)"
+span_yr,known_set,term,n_pairs,share_p10,share_median,share_p90,frac_above_0.1,frac_above_0.5
+15,detectable set (SNR ≥ 3),pulsar term,29025,0.00324,0.17625,0.60666,0.5998,0.1772
+15,detectable set (SNR ≥ 3),Earth term,29025,0.01878,0.33739,0.67823,0.7708,0.2839
+15,12 loudest,pulsar term,324000,0.00107,0.04161,0.24274,0.2814,0.0227
+15,12 loudest,Earth term,324000,0.00262,0.06137,0.30428,0.3623,0.0357
+20,detectable set (SNR ≥ 3),pulsar term,42525,0.00427,0.19914,0.63140,0.6266,0.1990
+20,detectable set (SNR ≥ 3),Earth term,42525,0.02271,0.35638,0.70567,0.7854,0.3135
+20,12 loudest,pulsar term,324000,0.00159,0.06117,0.31413,0.3765,0.0367
+20,12 loudest,Earth term,324000,0.00399,0.08971,0.38193,0.4686,0.0554
+30,detectable set (SNR ≥ 3),pulsar term,71820,0.00548,0.22722,0.65840,0.6539,0.2221
+30,detectable set (SNR ≥ 3),Earth term,71820,0.02277,0.36179,0.72775,0.7874,0.3278
+30,12 loudest,pulsar term,324000,0.00251,0.09570,0.41750,0.4896,0.0657
+30,12 loudest,Earth term,324000,0.00651,0.13865,0.48687,0.5881,0.0940
+45,detectable set (SNR ≥ 3),pulsar term,116235,0.00692,0.25568,0.68796,0.6784,0.2502
+45,detectable set (SNR ≥ 3),Earth term,116235,0.02476,0.37962,0.75562,0.7961,0.3497
+45,12 loudest,pulsar term,324000,0.00391,0.14258,0.52694,0.5768,0.1137
+45,12 loudest,Earth term,324000,0.01010,0.20304,0.59670,0.6752,0.1564

@@ -301,3 +301,212 @@ Residual rms 20 yr, first pulsar of each sky, median [ns]: white noise 101, fain
 | Ratio | 0.7 | 1.4 | 2.2 | 4.2 | 7.6 | 13.4 | 20.1 | 27.0 | 32.5 | 31.1 | 30.5 | 29.0 | 26.8 | 23.0 | 20.6 | 17.8 |
 
 Residual rms 45 yr, first pulsar of each sky, median [ns]: white noise 101, faint background 2498, binaries outside the candidate list 2558, candidates 597.
+
+---
+
+# Job 67b — Two follow-ups (29 Nov 2026)
+
+Same code, same 20 skies (100–119), 135 pulsars, spans 20 and 45 yr, same residuals, transform and template as Part 1.
+
+## Short answer
+
+- **The result does not depend on knowing the individual unmodelled binaries.** A covariance built from a smooth spectrum alone gives the same fraction right as the exact one, to within 0.004 (this pulsar's own spectrum), 0.008 (mean spectrum of 200 skies) and 0.014 (one power law).
+- **Certification stays reliable** in all three versions: 93–100% of certified pulsars are right at p = 0.1, and every pulsar certified at p = 0.01 is right.
+- **Sharing one Earth-term phase across pulsars changes nothing measurable.** Fraction right moves by 0.000 to +0.010, inside the sky-to-sky noise. The spread across skies is larger in three of four cases, by 4–28%.
+
+## Verdicts
+
+| | Expectation | Result |
+|---|---|---|
+| W1 | Version 1 within 0.02 of "correlations kept"; certification at least 90% right at p = 0.1 | **Holds.** Differences −0.001 to −0.004; certified 93–100% right, the same as the exact covariance. |
+| W2 | Versions 2 and 3 somewhat worse; certification may no longer be reliable | **Mostly wrong.** They are worse by at most 0.008 and 0.014, inside the 95% ranges. Certification holds (93–100% right). The power law is the weakest: 94% right among certified and 92% agreement with the per-bin run at 45 yr, twelve known. |
+| W3 | Part B within 0.01; spread the same or larger | **Holds, at the edge.** Largest change +0.010 (45 yr, twelve known; 95% range ±0.035). Spread larger in three of four cases. |
+
+## Part A — covariance from the spectrum alone
+
+Fraction right (residual fit, correlations between bins kept), by the covariance assumed for the unmodelled binaries:
+
+| Span, known set | Per bin (paper run) | Exact (Job 67) | 1. Own smooth spectrum | 2. Population mean | 3. Power law | Timing model removed, exact | Timing model removed, version 1 |
+|---|---|---|---|---|---|---|---|
+| 20 yr, detectable | 0.025 | 0.026 | 0.025 | 0.024 | 0.026 | 0.025 | 0.024 |
+| 20 yr, twelve | 0.087 | 0.083 | 0.079 | 0.082 | 0.080 | 0.081 | 0.080 |
+| 45 yr, detectable | 0.091 | 0.091 | 0.089 | 0.085 | 0.087 | 0.093 | 0.091 |
+| 45 yr, twelve | 0.205 | 0.213 | 0.210 | 0.205 | 0.199 | 0.213 | 0.208 |
+
+Certified per sky at p = 0.1 (fraction of them right):
+
+| Span, known set | Per bin | Exact | 1. Own | 2. Population | 3. Power law |
+|---|---|---|---|---|---|
+| 20 yr, detectable | 1.00 (1.000) | 1.00 (1.000) | 1.00 (1.000) | 0.95 (1.000) | 0.95 (1.000) |
+| 20 yr, twelve | 1.40 (0.964) | 1.35 (0.926) | 1.35 (0.926) | 1.40 (0.929) | 1.60 (0.938) |
+| 45 yr, detectable | 1.90 (1.000) | 1.90 (0.974) | 1.90 (0.974) | 1.70 (1.000) | 1.85 (1.000) |
+| 45 yr, twelve | 5.00 (0.980) | 5.00 (0.980) | 4.70 (0.979) | 4.45 (0.978) | 5.40 (0.944) |
+
+Full rows (95% ranges, p = 0.01, agreement with the per-bin run) are in the tables at the end.
+
+**How each version was built.** White noise is exact in all three.
+
+1. **Own smooth spectrum.** For each pulsar and known set, the residual variance of every unmodelled binary term (Earth and pulsar terms of binaries outside the candidate list and of the unknown candidates) is summed into bins k = round(f T). The spectrum is taken as flat in residual power within each bin and treated as a stationary Gaussian process (16 random-phase sinusoids per bin, passed through the same sampling and transform as the data). Bin 0 is everything below 0.5/T. Bins run to 12 above the fit's top bin and the last one takes everything higher. The faint background is kept exact, since it is already a smooth Gaussian component.
+2. **Population mean.** The same, with the binned spectrum averaged over 200 skies and all 135 pulsars. The 200 skies are 100–299, the only ones with ranking files.
+3. **Power law.** Residual power proportional to f^(−13/3) for binaries and faint background together, amplitude fitted by least squares in the log to the population-mean total over the fit's bins. The low cut-off is set so the law holds the mean power found below 0.5/T: 0.48/T at 20 yr, 0.50/T at 45 yr.
+
+**Why even a poor spectrum works.** The variance per bin that the fit assumes, divided by the true value (median over pulsars, twelve known):
+
+| Version | 20 yr, bin 1 | 20 yr, upper bins | 45 yr, bin 1 | 45 yr, upper bins |
+|---|---|---|---|---|
+| 1. Own | 1.00 | 0.79 | 0.99 | 0.99 |
+| 2. Population | 0.98 | 0.78 | 0.98 | 0.99 |
+| 3. Power law | 0.80 | 1.44 | 8.0 | 21 |
+
+The power law overstates the variance 8 to 21 times at 45 yr and still loses only 0.014. The excess power is leakage from a few low-frequency terms, which has nearly the same pattern across bins whatever its size. A fit that knows the pattern removes it; the amount assumed matters little. This is my reading of the numbers; I did not test it separately.
+
+## Part B — Earth terms common to all pulsars
+
+Every binary's Earth term gets one phase per sky, shared by all pulsars; each pulsar keeps its own antenna response. Residual fit, exact covariance:
+
+| Span, known set | Fraction right, independent phases | Shared phase | Certified per sky (p = 0.1), independent | Shared | Pulsars right per sky, s.d., independent | Shared |
+|---|---|---|---|---|---|---|
+| 20 yr, detectable | 0.026 | 0.026 | 1.00 | 0.90 | 1.85 | 2.37 |
+| 20 yr, twelve | 0.083 | 0.084 | 1.35 | 1.45 | 3.82 | 4.12 |
+| 45 yr, detectable | 0.091 | 0.088 | 1.90 | 2.05 | 8.81 | 9.53 |
+| 45 yr, twelve | 0.213 | 0.223 | 5.00 | 5.65 | 10.97 | 10.55 |
+
+The per-bin run with shared phases gives 0.026, 0.082, 0.089, 0.225, so the two fits still agree with each other. At 45 yr the fraction right among certified drops from 0.97–0.98 to 0.95 with shared phases, in both fits; that is two to six pulsars out of 40–110 and not distinguishable from a new phase draw with 20 skies.
+
+## What the code shows to be wrong in the brief
+
+- **"Extended below 1/T."** There is almost nothing there. The lowest unmodelled term in 200 skies is at 0.41/T (20 yr) and 0.93/T (45 yr). Power below 0.5/T is 16% of bin 1 at 20 yr and zero at 45 yr.
+- **"A simple power law with the 13/3 index."** The unmodelled spectrum in the fit's band is not close to 13/3. A law fitted over all bins overstates the low bins 8 times at 45 yr. The result survives this, but the power law is not a description of these skies.
+- **Part B can only show up in the spread.** Each pulsar is fitted on its own, so a shared phase cannot change an individual fit's quality, only how outcomes correlate across pulsars. A fit of all pulsars together could use the shared phase; that was not asked and not run.
+- **I shared the phase for every binary**, known ones included, not only the unmodelled ones. The known Earth terms are in the template either way.
+
+## Limits
+
+- Twenty skies. Differences below about 0.01 in fraction right are not resolved.
+- Version 1 uses each pulsar's own unmodelled spectrum, which an observer could only estimate. Version 2 is the closer match to what an observer knows.
+- The spectrum is still taken from the simulation, not estimated from the data.
+- The faint background is exact and built so it does not leak, as in Job 67.
+
+## Time
+
+113 minutes wall (23:14 28 Nov to 01:07 29 Nov, CST), 23 over the 90-minute box. The GPU was held by a Job 66 run from 23:15 to 00:44; my runs waited behind the shared lock and took 22 minutes (Part A 486 s + 233 s, Part B 327 s + 156 s, four workers). Spectrum collection for 200 skies ran on 8 CPU cores meanwhile (48 minutes). The Job 66 chain's next step started 22 minutes later than it would have.
+
+Rerun: `job67_spec.py 4 45:100:300 20:100:300`, `job67_spec.py pop`, then `JOB67_FITS=bin,sm1,sm1tm,sm2,sm3 JOB67_SFX=_A job67_run.py 4 45:100:120 20:100:120`, `JOB67_COMMON=1 JOB67_FITS=bin,timec JOB67_SFX=_B job67_run.py 4 45:100:120 20:100:120`, `job67b_tables.py`.
+
+## Full tables (Job 67b)
+
+Checks 20 yr, Part A: per-bin flags or probabilities that differ between this run and Job 67's (same data): 0 of 5400; covariance built through time series against the closed form, largest relative error 4.4e-14.
+
+**Part A, 20 yr, detectable (20 skies, 2700 pulsar cases)**
+
+| Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Right among them | Same right/wrong as per bin |
+|---|---|---|---|---|---|---|
+| Per bin (paper run) | 0.025 [0.020, 0.031] | 1.00 | 1.000 | 0.40 | 1.000 | 1.000 |
+| Residuals, exact covariance (Job 67 'correlations kept') | 0.026 [0.021, 0.033] | 1.00 | 1.000 | 0.40 | 1.000 | 0.989 |
+| 1. Covariance from this pulsar's own smooth spectrum | 0.025 [0.020, 0.031] | 1.00 | 1.000 | 0.40 | 1.000 | 0.990 |
+| 2. Covariance from the population-mean spectrum | 0.024 [0.019, 0.029] | 0.95 | 1.000 | 0.45 | 1.000 | 0.987 |
+| 3. Covariance from one 13/3 power law + white noise | 0.026 [0.020, 0.032] | 0.95 | 1.000 | 0.50 | 1.000 | 0.988 |
+| Timing model removed, exact covariance (Job 67) | 0.025 [0.020, 0.031] | 1.00 | 1.000 | 0.35 | 1.000 | 0.990 |
+| Timing model removed, version 1 | 0.024 [0.019, 0.030] | 1.00 | 1.000 | 0.35 | 1.000 | 0.990 |
+
+**Part A, 20 yr, twelve loudest (20 skies, 2700 pulsar cases)**
+
+| Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Right among them | Same right/wrong as per bin |
+|---|---|---|---|---|---|---|
+| Per bin (paper run) | 0.087 [0.073, 0.101] | 1.40 | 0.964 | 0.90 | 1.000 | 1.000 |
+| Residuals, exact covariance (Job 67 'correlations kept') | 0.083 [0.071, 0.095] | 1.35 | 0.926 | 0.80 | 1.000 | 0.969 |
+| 1. Covariance from this pulsar's own smooth spectrum | 0.079 [0.068, 0.090] | 1.35 | 0.926 | 0.80 | 1.000 | 0.967 |
+| 2. Covariance from the population-mean spectrum | 0.082 [0.070, 0.093] | 1.40 | 0.929 | 0.75 | 1.000 | 0.965 |
+| 3. Covariance from one 13/3 power law + white noise | 0.080 [0.069, 0.091] | 1.60 | 0.938 | 0.80 | 1.000 | 0.958 |
+| Timing model removed, exact covariance (Job 67) | 0.081 [0.069, 0.095] | 1.35 | 0.926 | 0.80 | 1.000 | 0.966 |
+| Timing model removed, version 1 | 0.080 [0.069, 0.091] | 1.35 | 0.926 | 0.80 | 1.000 | 0.967 |
+
+**20 yr: variance per bin the fit assumes divided by the true value (twelve known), median over pulsar cases**
+
+| Version | bin 1 | bin 3 | bin 5 | bin 7 | bin 9 | bin 11 | bin 13 | bin 15 | bin 17 | bin 19 | bin 21 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sm1 | 1.00 | 1.03 | 0.86 | 0.82 | 0.80 | 0.79 | 0.79 | 0.79 | 0.79 | 0.79 | 0.79 |
+| sm2 | 0.98 | 1.01 | 0.85 | 0.81 | 0.79 | 0.79 | 0.78 | 0.78 | 0.78 | 0.78 | 0.78 |
+| sm3 | 0.80 | 1.17 | 1.36 | 1.41 | 1.43 | 1.44 | 1.44 | 1.44 | 1.44 | 1.44 | 1.43 |
+
+**Part B, 20 yr, detectable (20 skies)**
+
+| Earth-term phases | Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Pulsars right per sky, mean | Standard deviation across skies |
+|---|---|---|---|---|---|---|---|
+| Independent phase per pulsar (Job 67 Part 1) | per bin | 0.025 [0.020, 0.031] | 1.00 | 1.000 | 0.40 | 3.40 | 1.76 |
+| Independent phase per pulsar (Job 67 Part 1) | residuals, correlations kept | 0.026 [0.021, 0.033] | 1.00 | 1.000 | 0.40 | 3.55 | 1.85 |
+| One phase shared by all pulsars | per bin | 0.026 [0.020, 0.033] | 0.85 | 1.000 | 0.50 | 3.45 | 2.09 |
+| One phase shared by all pulsars | residuals, correlations kept | 0.026 [0.019, 0.034] | 0.90 | 1.000 | 0.45 | 3.50 | 2.37 |
+
+**Part B, 20 yr, twelve loudest (20 skies)**
+
+| Earth-term phases | Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Pulsars right per sky, mean | Standard deviation across skies |
+|---|---|---|---|---|---|---|---|
+| Independent phase per pulsar (Job 67 Part 1) | per bin | 0.087 [0.073, 0.101] | 1.40 | 0.964 | 0.90 | 11.70 | 4.47 |
+| Independent phase per pulsar (Job 67 Part 1) | residuals, correlations kept | 0.083 [0.071, 0.095] | 1.35 | 0.926 | 0.80 | 11.20 | 3.82 |
+| One phase shared by all pulsars | per bin | 0.082 [0.068, 0.097] | 1.20 | 0.958 | 0.85 | 11.10 | 4.66 |
+| One phase shared by all pulsars | residuals, correlations kept | 0.084 [0.071, 0.098] | 1.45 | 0.966 | 0.80 | 11.35 | 4.12 |
+
+Check 20 yr, Part B: this job's per-bin data against job54_common.setup with the shared phases, largest relative error 1.8e-14.
+
+Checks 45 yr, Part A: per-bin flags or probabilities that differ between this run and Job 67's (same data): 0 of 5400; covariance built through time series against the closed form, largest relative error 5.5e-14.
+
+**Part A, 45 yr, detectable (20 skies, 2700 pulsar cases)**
+
+| Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Right among them | Same right/wrong as per bin |
+|---|---|---|---|---|---|---|
+| Per bin (paper run) | 0.091 [0.064, 0.122] | 1.90 | 1.000 | 0.95 | 1.000 | 1.000 |
+| Residuals, exact covariance (Job 67 'correlations kept') | 0.091 [0.066, 0.119] | 1.90 | 0.974 | 1.15 | 1.000 | 0.968 |
+| 1. Covariance from this pulsar's own smooth spectrum | 0.089 [0.063, 0.118] | 1.90 | 0.974 | 0.90 | 1.000 | 0.969 |
+| 2. Covariance from the population-mean spectrum | 0.085 [0.063, 0.109] | 1.70 | 1.000 | 0.85 | 1.000 | 0.966 |
+| 3. Covariance from one 13/3 power law + white noise | 0.087 [0.062, 0.113] | 1.85 | 1.000 | 0.95 | 1.000 | 0.970 |
+| Timing model removed, exact covariance (Job 67) | 0.093 [0.067, 0.121] | 1.80 | 1.000 | 1.10 | 1.000 | 0.968 |
+| Timing model removed, version 1 | 0.091 [0.066, 0.117] | 1.95 | 0.974 | 0.90 | 1.000 | 0.970 |
+
+**Part A, 45 yr, twelve loudest (20 skies, 2700 pulsar cases)**
+
+| Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Right among them | Same right/wrong as per bin |
+|---|---|---|---|---|---|---|
+| Per bin (paper run) | 0.205 [0.173, 0.240] | 5.00 | 0.980 | 1.90 | 1.000 | 1.000 |
+| Residuals, exact covariance (Job 67 'correlations kept') | 0.213 [0.179, 0.248] | 5.00 | 0.980 | 2.05 | 1.000 | 0.948 |
+| 1. Covariance from this pulsar's own smooth spectrum | 0.210 [0.177, 0.244] | 4.70 | 0.979 | 1.80 | 1.000 | 0.951 |
+| 2. Covariance from the population-mean spectrum | 0.205 [0.171, 0.241] | 4.45 | 0.978 | 1.65 | 1.000 | 0.935 |
+| 3. Covariance from one 13/3 power law + white noise | 0.199 [0.164, 0.234] | 5.40 | 0.944 | 2.05 | 1.000 | 0.916 |
+| Timing model removed, exact covariance (Job 67) | 0.213 [0.182, 0.246] | 5.15 | 0.971 | 1.90 | 1.000 | 0.949 |
+| Timing model removed, version 1 | 0.208 [0.174, 0.244] | 4.80 | 0.979 | 1.85 | 1.000 | 0.956 |
+
+**45 yr: variance per bin the fit assumes divided by the true value (twelve known), median over pulsar cases**
+
+| Version | bin 1 | bin 5 | bin 9 | bin 13 | bin 17 | bin 21 | bin 25 | bin 29 | bin 33 | bin 37 | bin 41 | bin 45 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| sm1 | 0.99 | 1.05 | 1.01 | 1.00 | 1.00 | 0.99 | 0.99 | 0.99 | 0.99 | 0.99 | 0.99 | 0.99 |
+| sm2 | 0.98 | 1.07 | 0.99 | 0.99 | 1.00 | 0.99 | 0.99 | 0.99 | 0.99 | 0.99 | 0.99 | 0.98 |
+| sm3 | 8.00 | 6.52 | 13.54 | 18.23 | 20.37 | 21.04 | 21.52 | 21.59 | 21.61 | 21.59 | 21.47 | 21.02 |
+
+**Part B, 45 yr, detectable (20 skies)**
+
+| Earth-term phases | Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Pulsars right per sky, mean | Standard deviation across skies |
+|---|---|---|---|---|---|---|---|
+| Independent phase per pulsar (Job 67 Part 1) | per bin | 0.091 [0.064, 0.122] | 1.90 | 1.000 | 0.95 | 12.35 | 9.73 |
+| Independent phase per pulsar (Job 67 Part 1) | residuals, correlations kept | 0.091 [0.066, 0.119] | 1.90 | 0.974 | 1.15 | 12.25 | 8.81 |
+| One phase shared by all pulsars | per bin | 0.089 [0.064, 0.118] | 1.85 | 0.946 | 0.95 | 12.00 | 8.94 |
+| One phase shared by all pulsars | residuals, correlations kept | 0.088 [0.061, 0.118] | 2.05 | 0.951 | 1.05 | 11.85 | 9.53 |
+
+**Part B, 45 yr, twelve loudest (20 skies)**
+
+| Earth-term phases | Fit | Fraction right [95%] | Certified per sky, p = 0.1 | Right among them | Certified per sky, p = 0.01 | Pulsars right per sky, mean | Standard deviation across skies |
+|---|---|---|---|---|---|---|---|
+| Independent phase per pulsar (Job 67 Part 1) | per bin | 0.205 [0.173, 0.240] | 5.00 | 0.980 | 1.90 | 27.70 | 10.72 |
+| Independent phase per pulsar (Job 67 Part 1) | residuals, correlations kept | 0.213 [0.179, 0.248] | 5.00 | 0.980 | 2.05 | 28.70 | 10.97 |
+| One phase shared by all pulsars | per bin | 0.225 [0.193, 0.261] | 5.15 | 0.942 | 1.85 | 30.35 | 11.03 |
+| One phase shared by all pulsars | residuals, correlations kept | 0.223 [0.191, 0.257] | 5.65 | 0.947 | 1.85 | 30.05 | 10.55 |
+
+Check 45 yr, Part B: this job's per-bin data against job54_common.setup with the shared phases, largest relative error 4.3e-14.
+
+Population spectrum 20 yr, known set 12: 200 skies; power law amplitude 2.506e+06 ns^2 at f = 1/T per unit f T, low cut-off 0.484/T; mean power below 0.5/T is 0.16 of bin 1.
+
+Population spectrum 20 yr, known set det: 200 skies; power law amplitude 3.02e+06 ns^2 at f = 1/T per unit f T, low cut-off 0.486/T; mean power below 0.5/T is 0.16 of bin 1.
+
+Population spectrum 45 yr, known set 12: 200 skies; power law amplitude 3.541e+07 ns^2 at f = 1/T per unit f T, low cut-off 0.500/T; mean power below 0.5/T is 0.00 of bin 1.
+
+Population spectrum 45 yr, known set det: 200 skies; power law amplitude 3.946e+07 ns^2 at f = 1/T per unit f T, low cut-off 0.500/T; mean power below 0.5/T is 0.00 of bin 1.

@@ -1,0 +1,30 @@
+# Job 67b Part A: fit on residuals with the covariance of the unmodelled binaries built from a smooth spectrum; skies 100-119, 135 pulsars
+span_yr,known_set,fit,fit_label,n_skies,n_cases,frac_right,lo95,hi95,certified_per_sky_p0.1,frac_right_among_certified_p0.1,certified_per_sky_p0.01,frac_right_among_certified_p0.01,frac_same_right_wrong_as_per_bin
+20,Detectable,d66,Per bin (paper run),20,2700,0.0252,0.0196,0.0311,1.000,1.0000,0.400,1.0000,1.0000
+20,Detectable,timec,"Residuals, exact covariance (Job 67 'correlations kept')",20,2700,0.0263,0.0207,0.0326,1.000,1.0000,0.400,1.0000,0.9885
+20,Detectable,sm1,1. Covariance from this pulsar's own smooth spectrum,20,2700,0.0252,0.0200,0.0307,1.000,1.0000,0.400,1.0000,0.9896
+20,Detectable,sm2,2. Covariance from the population-mean spectrum,20,2700,0.0237,0.0185,0.0289,0.950,1.0000,0.450,1.0000,0.9867
+20,Detectable,sm3,3. Covariance from one 13/3 power law + white noise,20,2700,0.0259,0.0200,0.0319,0.950,1.0000,0.500,1.0000,0.9881
+20,Detectable,tmc,"Timing model removed, exact covariance (Job 67)",20,2700,0.0252,0.0196,0.0315,1.000,1.0000,0.350,1.0000,0.9896
+20,Detectable,sm1tm,"Timing model removed, version 1",20,2700,0.0244,0.0193,0.0300,1.000,1.0000,0.350,1.0000,0.9904
+20,Twelve loudest,d66,Per bin (paper run),20,2700,0.0867,0.0730,0.1015,1.400,0.9643,0.900,1.0000,1.0000
+20,Twelve loudest,timec,"Residuals, exact covariance (Job 67 'correlations kept')",20,2700,0.0830,0.0707,0.0952,1.350,0.9259,0.800,1.0000,0.9689
+20,Twelve loudest,sm1,1. Covariance from this pulsar's own smooth spectrum,20,2700,0.0785,0.0678,0.0896,1.350,0.9259,0.800,1.0000,0.9674
+20,Twelve loudest,sm2,2. Covariance from the population-mean spectrum,20,2700,0.0819,0.0700,0.0933,1.400,0.9286,0.750,1.0000,0.9648
+20,Twelve loudest,sm3,3. Covariance from one 13/3 power law + white noise,20,2700,0.0800,0.0693,0.0907,1.600,0.9375,0.800,1.0000,0.9578
+20,Twelve loudest,tmc,"Timing model removed, exact covariance (Job 67)",20,2700,0.0815,0.0689,0.0948,1.350,0.9259,0.800,1.0000,0.9659
+20,Twelve loudest,sm1tm,"Timing model removed, version 1",20,2700,0.0800,0.0685,0.0911,1.350,0.9259,0.800,1.0000,0.9667
+45,Detectable,d66,Per bin (paper run),20,2700,0.0915,0.0641,0.1222,1.900,1.0000,0.950,1.0000,1.0000
+45,Detectable,timec,"Residuals, exact covariance (Job 67 'correlations kept')",20,2700,0.0907,0.0659,0.1189,1.900,0.9737,1.150,1.0000,0.9681
+45,Detectable,sm1,1. Covariance from this pulsar's own smooth spectrum,20,2700,0.0893,0.0633,0.1178,1.900,0.9737,0.900,1.0000,0.9689
+45,Detectable,sm2,2. Covariance from the population-mean spectrum,20,2700,0.0852,0.0626,0.1089,1.700,1.0000,0.850,1.0000,0.9663
+45,Detectable,sm3,3. Covariance from one 13/3 power law + white noise,20,2700,0.0870,0.0622,0.1133,1.850,1.0000,0.950,1.0000,0.9696
+45,Detectable,tmc,"Timing model removed, exact covariance (Job 67)",20,2700,0.0930,0.0674,0.1207,1.800,1.0000,1.100,1.0000,0.9681
+45,Detectable,sm1tm,"Timing model removed, version 1",20,2700,0.0907,0.0659,0.1174,1.950,0.9744,0.900,1.0000,0.9696
+45,Twelve loudest,d66,Per bin (paper run),20,2700,0.2052,0.1733,0.2396,5.000,0.9800,1.900,1.0000,1.0000
+45,Twelve loudest,timec,"Residuals, exact covariance (Job 67 'correlations kept')",20,2700,0.2126,0.1792,0.2478,5.000,0.9800,2.050,1.0000,0.9481
+45,Twelve loudest,sm1,1. Covariance from this pulsar's own smooth spectrum,20,2700,0.2100,0.1767,0.2445,4.700,0.9787,1.800,1.0000,0.9507
+45,Twelve loudest,sm2,2. Covariance from the population-mean spectrum,20,2700,0.2048,0.1711,0.2411,4.450,0.9775,1.650,1.0000,0.9352
+45,Twelve loudest,sm3,3. Covariance from one 13/3 power law + white noise,20,2700,0.1985,0.1644,0.2341,5.400,0.9444,2.050,1.0000,0.9156
+45,Twelve loudest,tmc,"Timing model removed, exact covariance (Job 67)",20,2700,0.2130,0.1822,0.2463,5.150,0.9709,1.900,1.0000,0.9485
+45,Twelve loudest,sm1tm,"Timing model removed, version 1",20,2700,0.2081,0.1744,0.2441,4.800,0.9792,1.850,1.0000,0.9556

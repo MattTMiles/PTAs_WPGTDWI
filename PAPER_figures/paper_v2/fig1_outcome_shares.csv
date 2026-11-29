@@ -1,8 +1,8 @@
-# Job 66 Part 6.1: share of (pulsar, sky) cases with each outcome of the fit with the twelve loudest binaries known, full pulsar-term template, timing x1 (100 ns per 14 d), antenna patterns on, 135 real pulsars, standard holodeck sky
-# clean = known binaries + timing noise only (time delay on); realistic = the full sky; right = tallest posterior peak within 0.25 pc of the truth.  Made by job66_figsel.py from job66_run.py (JOB61_KIND=clean).  HEAD 2fcd956
-# figure pulsar J1629-6902; figure sky 101 (first sky from 100 upward with clean right and realistic wrong at 20 yr); skies skipped: 1 [100]
+# Job 66 Part 6.1: share of (pulsar, sky) cases with each outcome of the fit with the twelve loudest binaries known, full pulsar-term template, timing x1 (100 ns per 14 d), antenna patterns on, 135 real pulsars, holodeck skies with gsmf_phi0_log10 = -2.18 (amplitude 2.43e-15 at 1/yr; job66_holo_gen.py)
+# clean = known binaries + timing noise only (time delay on); realistic = the full sky; right = tallest posterior peak within 0.25 pc of the truth.  Made by job66_figsel.py from job66_run.py (JOB61_VAR=ng JOB61_KIND=clean).  HEAD b9190f0
+# figure pulsar J1629-6902; figure sky 100 (first sky from 100 upward with clean right and realistic wrong at 20 yr); skies skipped: 0 []
 span_yr,n_skies,n_cases,share_clean_right_realistic_right,share_clean_right_realistic_wrong,share_clean_wrong_realistic_right,share_clean_wrong_realistic_wrong,figure_pulsar_share_rr,figure_pulsar_share_rw,figure_pulsar_share_wr,figure_pulsar_share_ww
-15,200,27000,0.0483,0.8596,0.0006,0.0915,0.0300,0.9100,0.0000,0.0600
-20,200,27000,0.0680,0.8735,0.0006,0.0578,0.0150,0.9450,0.0050,0.0350
-30,200,27000,0.1108,0.8632,0.0001,0.0259,0.0700,0.9050,0.0000,0.0250
-45,200,27000,0.1907,0.7992,0.0003,0.0098,0.1700,0.8300,0.0000,0.0000
+15,200,27000,0.0505,0.8445,0.0006,0.1044,0.0300,0.9000,0.0000,0.0700
+20,200,27000,0.0695,0.8618,0.0005,0.0681,0.0400,0.9050,0.0000,0.0550
+30,200,27000,0.1139,0.8516,0.0004,0.0341,0.0950,0.8750,0.0050,0.0250
+45,200,27000,0.1977,0.7874,0.0002,0.0148,0.1550,0.8300,0.0000,0.0150

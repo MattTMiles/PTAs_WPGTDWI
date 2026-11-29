@@ -25,7 +25,17 @@ import gpuport_common as GP, job54_common as H, job66_common as M66
 #   timec  "time" with the full covariance between bins of everything not in the template (real and imaginary parts, 2 n_bin x 2 n_bin), Gaussian
 #   tmc    "tm" with the full covariance between bins
 FITS = ("bin", "neg", "wt", "time", "timeb", "tm", "timec", "tmc"); MODE_OF = dict(bin="bin", neg="neg", wt="wt", time="time", timeb="time", tm="tm", timec="time", tmc="tm")
-COVF = ("timec", "tmc")
+COVF = ("timec", "tmc", "sm1", "sm1tm", "sm2", "sm3")
+# ---- Job 67b.  Part A: the same residuals, transform and template; only the covariance assumed for the unmodelled binaries changes ----
+#   sm1    a stationary Gaussian process whose spectrum is THIS pulsar's own unmodelled residual power per bin (bins k = round(f T), k = 0 .. n_bin + XB;
+#          k = 0 is everything below 0.5/T, the top bin takes everything above), flat within each bin; no knowledge of individual binaries
+#   sm1tm  sm1 with the timing model removed
+#   sm2    the same with the spectrum averaged over 200 skies and all pulsars (job67_spec.py pop)
+#   sm3    one power law, residual power ~ f^(-13/3), for binaries and faint background together (amplitude and low cut-off from job67_spec.py pop)
+# White noise is exact in all of them; the faint background is exact (it is already a smooth Gaussian component) in sm1, sm1tm, sm2.
+# Part B (Joint67(common=True)): every binary's Earth term has one phase shared by all pulsars of the sky (common_earth below).
+FITS_A = ("sm1", "sm1tm", "sm2", "sm3"); MODE_OF.update(sm1="time", sm1tm="tm", sm2="time", sm3="time")
+COVK = dict(timec="exact", tmc="exact", sm1="own", sm1tm="own", sm2="pop", sm3="pl"); NSUB = 16; XB = 12
 NCHK = 24; YR_S = None
 
 
@@ -85,6 +95,31 @@ class Kern:
             u, v = self.uv(f[lo:lo+chunk], mode); w = (amp[lo:lo+chunk]**2/2)[:, None]; C += (u*w).T @ u+(v*w).T @ v
         return C
 
+    def binpow(self, f, amp, KB):
+        """residual variance [s^2] per bin k = round(f T) (top bin: everything above) of terms with paper-run amplitude amp"""
+        cp = self.cp
+        if len(f) == 0: return cp.zeros(KB+1)
+        return cp.bincount(cp.minimum(cp.floor(f*self.Ts+0.5).astype(cp.int64), KB), weights=(amp/self.cf(f))**2/2.0, minlength=KB+1)
+
+    def flat_terms(self, R):
+        """NSUB sinusoids per bin (frequency, residual amplitude) standing for a spectrum that is flat within each bin, variance R[k] in bin k"""
+        cp = self.cp; KB = len(R)-1; f = (cp.arange(KB+1)[:, None]-0.5+((cp.arange(NSUB)+0.5)/NSUB)[None, :])/self.Ts
+        var = cp.repeat((R/NSUB)[:, None], NSUB, 1); var[0] = R[0]/(NSUB//2); ok = f > 0
+        return f[ok], cp.sqrt(2.0*var[ok])
+
+    def pl_terms(self, A, flo, KB):
+        """the same for variance A x^(-13/3) dx, x = f T, between flo and KB + 0.5"""
+        cp = self.cp; g = 13.0/3.0; n = int(np.ceil((KB+0.5-flo)*NSUB)); x = flo+(cp.arange(n)+0.5)/NSUB; lo = x-0.5/NSUB; hi = x+0.5/NSUB
+        return x/self.Ts, cp.sqrt(2.0*A*(lo**(1-g)-hi**(1-g))/(g-1))
+
+    def gram_ts(self, f, A, Wm, chunk=512):
+        """covariance of [Re X, Im X] of sinusoids of residual amplitude A and random phase, through the transform Wm of their time series"""
+        cp = self.cp; C = cp.zeros((2*self.nb, 2*self.nb))
+        for lo in range(0, len(f), chunk):
+            ph = 2*np.pi*f[lo:lo+chunk, None]*self.t[None, :]; a = A[lo:lo+chunk, None]
+            for X in ((a*cp.cos(ph)) @ Wm, (a*cp.sin(ph)) @ Wm): u = cp.concatenate([X.real, X.imag], 1); C += 0.5*(u.T @ u)
+        return C
+
     def series(self, f, amp, th):
         """residuals [s], rows x n_t: amp is the paper-run amplitude sqrt(P), th the phase at mid-span"""
         cp = self.cp; return (amp/self.cf(f))[:, None]*cp.cos(2*np.pi*f[:, None]*self.t[None, :]+th[:, None])
@@ -102,9 +137,17 @@ class Kern:
         return np.fft.irfft(R, n=nt)
 
 
+def common_earth(B, loc, cache):
+    """Job 67b Part B: one Earth-term phase per binary, shared by every pulsar of the sky (the paper run draws one per pulsar).
+    Each pulsar keeps its own antenna response (already in the amplitudes).  Everything build_gpu derived from the phases is rebuilt."""
+    cp = GP.cupy(); th = np.random.default_rng([67, 3, loc["seed0"], loc["j"]]).uniform(0, 2*np.pi, len(loc["f2"]))
+    thE = th[B["non"]]; thC = th[loc["cand"]][B["order"]]; zE = cp.asarray(B["aE"])*cp.exp(1j*cp.asarray(thE)); sE = cache["sE"]; eE = np.exp(1j*thC)[:, None]*B["cE"]
+    B.update(thE=thE, thC=thC, dEn=cp.asnumpy((zE.real @ sE)+1j*(zE.imag @ sE)), eE=eE, cumE=np.vstack([np.zeros(B["nb"]), np.cumsum(eE, 0)]))
+
+
 class Joint67:
-    def __init__(self, rank, ns, yr, fits=FITS):
-        self.rank = rank; self.ns = tuple(ns); self.yr = yr; self.fits = tuple(fits); self._cache = {}; self._K = {}
+    def __init__(self, rank, ns, yr, fits=FITS, common=False, pop=None):
+        self.rank = rank; self.ns = tuple(ns); self.yr = yr; self.fits = tuple(fits); self._cache = {}; self._K = {}; self.common = common; self.pop = pop; self._G = {}
 
     def sky(self, loc):
         self._cache.clear(); GP.cupy().get_default_memory_pool().free_all_blocks(); return {}
@@ -113,6 +156,7 @@ class Joint67:
         cp = GP.cupy(); i = loc["i"]; j = loc["j"]; Lt = loc["Lt"]; sd = float(loc["pri"][i]); f32 = np.float32
         B = GP.build_gpu(loc, self.rank[j], {"on"}, self._cache); nC = B["nC"]; D = B["ST"]["on"]; nb = B["nb"]; Ts = float(B["Ts"]); out = {"nC": int(nC)}
         B["phi"] = np.random.default_rng([54, 7, loc["seed0"], j, i]).uniform(0, 2*np.pi, nC)
+        if self.common: common_earth(B, loc, self._cache)
         nn = sorted({min(n, nC) for n in self.ns if min(n, nC) > 0}); nmax = nn[-1]
         dr = M66.Direct66(B, loc, D, sd, Lt)
         for n, (i0, s0, _, po, _) in zip(nn, dr.run([("ref", n, "t1") for n in nn], lambda n_: n_)):
@@ -131,13 +175,33 @@ class Joint67:
             vs, vn = (K.sea_tr @ seab, Nb*K.noise_tr) if md == "tm" else (seab, Nb)
             base = eP.sum(0)+xE.sum(0)+xP.sum(0); pb = qE.sum(0)+qP.sum(0)+vs+vn
             dm[md] = {n: (base+eE[n:].sum(0), eE, eP) for n in nn}; Pm[md] = {n: pb+pE[n:].sum(0)+pP[n:].sum(0) for n in nn}
-            if any(MODE_OF[f] == md for f in self.fits if f in COVF):
+            cfh = [f for f in self.fits if f in COVF and MODE_OF[f] == md]
+            if cfh:
                 Wm = K.W if md == "time" else K.W2; Wr = cp.concatenate([Wm.real, Wm.imag], 1); s2 = float(B["Nb"][0]/cp.asnumpy(K.cb)[0]**2*K.nt/4.0)
-                C0 = s2*(Wr.T @ Wr)+K.gram(cp.sqrt(seab), K.fb, md)+K.gram(aEn, fEn, md)+K.gram(aPn, fPn, md)
+                Cw = s2*(Wr.T @ Wr); Cs = K.gram(cp.sqrt(seab), K.fb, md); kinds = {COVK[f] for f in cfh}; KB = nb+XB
+                kp = K.keep if md == "tm" else cp.ones(nb, bool); k2 = cp.where(cp.concatenate([kp, kp]))[0]
+                if "exact" in kinds: C0 = Cw+Cs+K.gram(aEn, fEn, md)+K.gram(aPn, fPn, md)
+                if "own" in kinds: Rn = K.binpow(fEn, aEn, KB)+K.binpow(fPn, aPn, KB)
+
+                def shared(kd, lab):      # the population covariances are the same for every pulsar
+                    key = (Ts, md, kd, lab)
+                    if key not in self._G:
+                        p = self.pop[lab]; self._G[key] = K.gram_ts(*(K.flat_terms(G(p["R"])) if kd == "pop" else K.pl_terms(p["A"], p["flo"], KB)), Wm)
+                    return self._G[key]
                 for n in nn:
-                    Cn = C0+K.gram(aEc[n:], fEc[n:], md)+K.gram(aPc[n:], fPc[n:], md); dg = cp.diagonal(Cn); kp = K.keep if md == "tm" else cp.ones(nb, bool); k2 = cp.where(cp.concatenate([kp, kp]))[0]
-                    cchk = max(cchk, float(cp.abs((dg[:nb]+dg[nb:])/Pm[md][n]-1)[kp].max())); sc_ = 1.0/cp.sqrt(dg[k2]); Ci = cp.zeros_like(Cn)
-                    Ci[k2[:, None], k2[None, :]] = cp.linalg.inv(Cn[k2[:, None], k2[None, :]]*sc_[:, None]*sc_[None, :])*sc_[:, None]*sc_[None, :]; Cm[(md, n)] = Ci
+                    lab = "12" if n == min(12, nC) else "det"
+                    for ft in cfh:
+                        kd = COVK[ft]
+                        if kd == "exact": Cn = C0+K.gram(aEc[n:], fEc[n:], md)+K.gram(aPc[n:], fPc[n:], md)
+                        elif kd == "own": Cn = Cw+Cs+K.gram_ts(*K.flat_terms(Rn+K.binpow(fEc[n:], aEc[n:], KB)+K.binpow(fPc[n:], aPc[n:], KB)), Wm)
+                        elif kd == "pop": Cn = Cw+Cs+shared(kd, lab)
+                        else: Cn = Cw+shared(kd, lab)
+                        dg = cp.diagonal(Cn); sc_ = 1.0/cp.sqrt(dg[k2]); Ci = cp.zeros_like(Cn)
+                        if kd == "exact": cchk = max(cchk, float(cp.abs((dg[:nb]+dg[nb:])/Pm[md][n]-1)[kp].max()))
+                        elif n == nmax and md == "time": out[f"dg_{ft}"] = cp.asnumpy((dg[:nb]+dg[nb:])/Pm[md][n]).astype(np.float32)      # assumed variance per bin / true
+                        Ci[k2[:, None], k2[None, :]] = cp.linalg.inv(Cn[k2[:, None], k2[None, :]]*sc_[:, None]*sc_[None, :])*sc_[:, None]*sc_[None, :]; Cm[(ft, n)] = Ci
+                if i == 0 and md == "time":      # gram_ts against the closed-form gram, on real terms
+                    q = slice(0, 1500); Ca = K.gram(aEn[q], fEn[q], md); out["chk_gts"] = float(cp.abs(K.gram_ts(fEn[q], aEn[q]/K.cf(fEn[q]), Wm)-Ca).max()/cp.abs(Ca).max())
             del xE, qE, xP, qP
         dfit = {}; chk = {}
         if "bin" in modes:        # this file's assembly against job54_common.setup
@@ -169,8 +233,8 @@ class Joint67:
         use = [(ft, n) for ft in self.fits for n in nn]; S = {k: cp.empty(M) for k in use}
         dsrc = lambda ft: dfit[MODE_OF[ft]]; psrc = lambda ft: Pm["bin" if ft == "timeb" else MODE_OF[ft]]; ri = lambda x: cp.concatenate([x.real, x.imag], -1)
         kq = lambda ft: K.keep if MODE_OF[ft] == "tm" else 1.0
-        wts = {(ft, n): ((Cm[(MODE_OF[ft], n)] @ ri(dsrc(ft)[n]), Cm[(MODE_OF[ft], n)]) if ft in COVF else (kq(ft)*dsrc(ft)[n]/psrc(ft)[n], kq(ft)/psrc(ft)[n])) for ft, n in use}
-        if Cm: out["chk_cov"] = cchk
+        wts = {(ft, n): ((Cm[(ft, n)] @ ri(dsrc(ft)[n]), Cm[(ft, n)]) if ft in COVF else (kq(ft)*dsrc(ft)[n]/psrc(ft)[n], kq(ft)/psrc(ft)[n])) for ft, n in use}
+        if any(COVK[f] == "exact" for f in self.fits if f in COVF): out["chk_cov"] = cchk
         Mc = max(256, int(3.0e6/(nmax*nb))); rg = np.random.default_rng([67, 2, loc["seed0"], j, i]); pick = np.unique(np.concatenate([[dr.it], rg.integers(0, M, NCHK)]))
 
         def tpl(idx, md):

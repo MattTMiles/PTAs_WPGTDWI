@@ -1,0 +1,26 @@
+"# HEAD b9190f0; made by job66_hist.py; Job 66, new skies (holodeck, gsmf_phi0_log10 = -2.18, amplitude 2.43e-15 at 1/yr; skies 100-299), 135 pulsars of ipta_array.csv, 100 ns, antenna patterns on; share = nearest-bin share of the bin's total (all Earth terms + all pulsar terms + both halves of the faint background), bins of width 1/span; number of binaries holding more than the threshold share of their bin, for the figure pulsar J1629-6902 on the figure sky 100 and the mean over all (pulsar, sky) cases"
+span_yr,version,share_threshold,as_earth_terms_figure_pulsar,as_earth_terms_array_mean,as_pulsar_terms_figure_pulsar,as_pulsar_terms_array_mean,array_mean_earth_over_pulsar
+15,all binaries (Earth-term frequency <= 100 nHz),1%,318,278.1,247,215.4,1.291
+15,all binaries (Earth-term frequency <= 100 nHz),10%,58,51.11,25,28.64,1.785
+15,all binaries (Earth-term frequency <= 100 nHz),50%,7,9.73,1,3.015,3.227
+15,Earth-term frequency <= 33 nHz,1%,104,92.05,94,77.09,1.194
+15,Earth-term frequency <= 33 nHz,10%,15,11.18,6,7.362,1.519
+15,Earth-term frequency <= 33 nHz,50%,0,1.044,0,0.3542,2.949
+20,all binaries (Earth-term frequency <= 100 nHz),1%,386,364.3,312,290.6,1.254
+20,all binaries (Earth-term frequency <= 100 nHz),10%,81,67.94,37,40.27,1.687
+20,all binaries (Earth-term frequency <= 100 nHz),50%,14,13.26,1,4.606,2.880
+20,Earth-term frequency <= 33 nHz,1%,140,122.3,118,104.7,1.168
+20,Earth-term frequency <= 33 nHz,10%,20,15.41,10,10.53,1.463
+20,Earth-term frequency <= 33 nHz,50%,0,1.573,0,0.6002,2.621
+30,all binaries (Earth-term frequency <= 100 nHz),1%,562,531.3,471,439.5,1.209
+30,all binaries (Earth-term frequency <= 100 nHz),10%,109,100.9,57,64.64,1.561
+30,all binaries (Earth-term frequency <= 100 nHz),50%,17,20.25,5,8.179,2.476
+30,Earth-term frequency <= 33 nHz,1%,192,181.2,168,159.1,1.139
+30,Earth-term frequency <= 33 nHz,10%,26,23.78,16,17.14,1.387
+30,Earth-term frequency <= 33 nHz,50%,1,2.653,0,1.19,2.228
+45,all binaries (Earth-term frequency <= 100 nHz),1%,795,769.2,698,661,1.164
+45,all binaries (Earth-term frequency <= 100 nHz),10%,144,148.9,98,102.9,1.446
+45,all binaries (Earth-term frequency <= 100 nHz),50%,26,30.63,11,14.24,2.151
+45,Earth-term frequency <= 33 nHz,1%,281,269.2,260,242,1.113
+45,Earth-term frequency <= 33 nHz,10%,33,36.8,25,27.9,1.319
+45,Earth-term frequency <= 33 nHz,50%,2,4.448,1,2.256,1.972

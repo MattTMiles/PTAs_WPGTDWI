@@ -1,0 +1,18 @@
+# Job 67b Part B: Earth-term phase of every binary shared by all pulsars, against an independent phase per pulsar; skies 100-119, 135 pulsars
+span_yr,known_set,earth_term_phases,fit,n_skies,n_cases,frac_right,lo95,hi95,certified_per_sky_p0.1,frac_right_among_certified_p0.1,certified_per_sky_p0.01,n_right_per_sky_mean,n_right_per_sky_sd
+20,Detectable,Independent phase per pulsar (Job 67 Part 1),d66,20,2700,0.0252,0.0196,0.0311,1.000,1.0000,0.400,3.400,1.759
+20,Detectable,Independent phase per pulsar (Job 67 Part 1),timec,20,2700,0.0263,0.0207,0.0326,1.000,1.0000,0.400,3.550,1.849
+20,Detectable,One phase shared by all pulsars,d66,20,2700,0.0256,0.0196,0.0330,0.850,1.0000,0.500,3.450,2.089
+20,Detectable,One phase shared by all pulsars,timec,20,2700,0.0259,0.0193,0.0341,0.900,1.0000,0.450,3.500,2.373
+20,Twelve loudest,Independent phase per pulsar (Job 67 Part 1),d66,20,2700,0.0867,0.0730,0.1015,1.400,0.9643,0.900,11.700,4.473
+20,Twelve loudest,Independent phase per pulsar (Job 67 Part 1),timec,20,2700,0.0830,0.0707,0.0952,1.350,0.9259,0.800,11.200,3.820
+20,Twelve loudest,One phase shared by all pulsars,d66,20,2700,0.0822,0.0678,0.0967,1.200,0.9583,0.850,11.100,4.656
+20,Twelve loudest,One phase shared by all pulsars,timec,20,2700,0.0841,0.0707,0.0978,1.450,0.9655,0.800,11.350,4.120
+45,Detectable,Independent phase per pulsar (Job 67 Part 1),d66,20,2700,0.0915,0.0641,0.1222,1.900,1.0000,0.950,12.350,9.735
+45,Detectable,Independent phase per pulsar (Job 67 Part 1),timec,20,2700,0.0907,0.0659,0.1189,1.900,0.9737,1.150,12.250,8.807
+45,Detectable,One phase shared by all pulsars,d66,20,2700,0.0889,0.0637,0.1178,1.850,0.9459,0.950,12.000,8.938
+45,Detectable,One phase shared by all pulsars,timec,20,2700,0.0878,0.0607,0.1178,2.050,0.9512,1.050,11.850,9.527
+45,Twelve loudest,Independent phase per pulsar (Job 67 Part 1),d66,20,2700,0.2052,0.1733,0.2396,5.000,0.9800,1.900,27.700,10.717
+45,Twelve loudest,Independent phase per pulsar (Job 67 Part 1),timec,20,2700,0.2126,0.1792,0.2478,5.000,0.9800,2.050,28.700,10.974
+45,Twelve loudest,One phase shared by all pulsars,d66,20,2700,0.2248,0.1926,0.2615,5.150,0.9417,1.850,30.350,11.028
+45,Twelve loudest,One phase shared by all pulsars,timec,20,2700,0.2226,0.1907,0.2574,5.650,0.9469,1.850,30.050,10.546

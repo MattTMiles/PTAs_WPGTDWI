@@ -1,0 +1,22 @@
+"# HEAD b9190f0; made by job66_analysis.py:Part 3; Job 66: full pulsar-term template (frequency, amplitude and phase follow the trial distance); holodeck skies with gsmf_phi0_log10 = -2.18 (amplitude 2.43e-15 at 1/yr, the NANOGrav 15-yr value; job66_holo_gen.py; upper-limit cut, faint background fixed); 135 pulsars of ipta_array.csv; 100 ns per 14 d; antenna patterns on; known sets ranked by common-background array SNR"
+known_set,step,what_is_added,span_yr,frac_right,lo95,hi95,right_of_135
+detectable set (SNR ≥ 3),1,known binaries and timing noise only,45,0.4000,0.3570,0.4423,54.00
+detectable set (SNR ≥ 3),2,add the faint background,45,0.2104,0.1855,0.2366,28.40
+detectable set (SNR ≥ 3),3,add every other binary,45,0.0760,0.0673,0.0860,10.26
+detectable set (SNR ≥ 3),4,add the pulsar term's time delay (the reference),45,0.0783,0.0701,0.0873,10.58
+detectable set (SNR ≥ 3),5,timing ×10,45,0.1165,0.1030,0.1299,15.73
+detectable set (SNR ≥ 3),6,perfect timing,45,0.1184,0.1046,0.1319,15.98
+detectable set (SNR ≥ 3),7,30-year span (timing ×1),30,0.0359,0.0320,0.0401,4.84
+detectable set (SNR ≥ 3),7,20-year span (timing ×1),20,0.0220,0.0200,0.0241,2.97
+detectable set (SNR ≥ 3),7,15-year span (timing ×1),15,0.0174,0.0160,0.0187,2.34
+detectable set (SNR ≥ 3),2 swapped,binaries first: add every other binary (no faint background),45,0.0771,0.0676,0.0872,10.41
+12 loudest,1,known binaries and timing noise only,45,0.9634,0.9536,0.9722,130.06
+12 loudest,2,add the faint background,45,0.7231,0.7023,0.7427,97.62
+12 loudest,3,add every other binary,45,0.2096,0.1969,0.2227,28.29
+12 loudest,4,add the pulsar term's time delay (the reference),45,0.1979,0.1864,0.2096,26.71
+12 loudest,5,timing ×10,45,0.3002,0.2832,0.3161,40.53
+12 loudest,6,perfect timing,45,0.3019,0.2851,0.3179,40.75
+12 loudest,7,30-year span (timing ×1),30,0.1143,0.1066,0.1221,15.43
+12 loudest,7,20-year span (timing ×1),20,0.0700,0.0657,0.0746,9.46
+12 loudest,7,15-year span (timing ×1),15,0.0511,0.0478,0.0545,6.90
+12 loudest,2 swapped,binaries first: add every other binary (no faint background),45,0.2199,0.2067,0.2334,29.68

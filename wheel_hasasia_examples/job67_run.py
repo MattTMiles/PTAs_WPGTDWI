@@ -14,13 +14,31 @@ sys.path.insert(0, WD)
 import gpuport_common as GP, job58b_common as B, job61_common as M, job67_common as M67
 C = GP.C; os.chdir(C.J.BASE); TW = 0.25
 FITS = tuple(os.environ.get("JOB67_FITS", ",".join(M67.FITS)).split(",")); SFX = os.environ.get("JOB67_SFX", "")
+#   Job 67b: JOB67_FITS may name sm1,sm1tm,sm2,sm3 (sm2, sm3 need job67_data/pop_spec.pkl from job67_spec.py);  JOB67_COMMON=1: Earth-term phases shared by all pulsars
+#   JOB67_NPSR=n: stop after the first n pulsars of the sky and print their records, nothing saved (tests);  JOB67_CPU=1: NumPy in place of CuPy (tests; far too slow for a run)
+COMMON = bool(os.environ.get("JOB67_COMMON")); NPSR = int(os.environ.get("JOB67_NPSR", "0")); CPU = bool(os.environ.get("JOB67_CPU"))
+if CPU:
+    class _NP:
+        def __getattr__(self, k): return getattr(np, k)
+        asnumpy = staticmethod(np.asarray)
+        def get_default_memory_pool(self):
+            class P: free_all_blocks = staticmethod(lambda: None)
+            return P()
+    GP._CP = _NP(); GP._POOL_SET = True; GP.preload = lambda: GP._CP
 _WORK = None
+class _First:
+    def __init__(self, inner, n): self.inner = inner; self.n = n
+    def sky(self, loc): return self.inner.sky(loc)
+    def psr(self, loc):
+        if loc["i"] >= self.n: print("stopped after", self.n, "pulsars", flush=True); os._exit(0)
+        o = self.inner.psr(loc); print({k: (np.round(v, 4) if isinstance(v, (float, np.ndarray)) else v) for k, v in o.items() if k[:2] in ("w|", "po", "ch", "dg")}, flush=True); return o
 def _call(j): return _WORK(j)
 
 
 def run(nw, TT, SK):
     global _WORK
     PD = f"job67_data/parts_{TT}{SFX}"; os.makedirs(PD, exist_ok=True); os.makedirs("job67_logs", exist_ok=True); ARR = B.load_array("flat")
+    POP = pickle.load(open("job67_data/pop_spec.pkl", "rb")) if {"sm2", "sm3"} & set(FITS) else None; pop = {l: POP[(TT, l)] for l in ("det", "12")} if POP else None
 
     def work(j):
         fn = f"{PD}/joint_{j:03d}.pkl"
@@ -29,8 +47,9 @@ def run(nw, TT, SK):
         s58 = f"job58b_data/parts_flat_B{TT}/stat_{j:03d}.pkl"; s61 = f"job61_data/parts_main_{TT}/stat_{j:03d}.pkl"; sfn = s58 if os.path.exists(s58) else s61
         st = pickle.load(open(sfn, "rb"))[1][0]
         snr = np.sqrt(np.maximum(M.com_snr2(st, ARR, j, pat=True), 0)); n3 = int((snr >= 3).sum())
-        hk = M.Pat61(M67.Joint67({st["sky"]: (st["cand"], snr)}, [n for n in (n3, 12) if n], C.NS["YR_S"], fits=FITS), pat=True)
-        res = GP.collect_gpu([j], hook=hk, arms=GP.ORA, **kw)
+        hk = M.Pat61(M67.Joint67({st["sky"]: (st["cand"], snr)}, [n for n in (n3, 12) if n], C.NS["YR_S"], fits=FITS, common=COMMON, pop=pop), pat=True)
+        if NPSR: hk = _First(hk, NPSR)
+        res = (C.collect50 if CPU else GP.collect_gpu)([j], hook=hk, arms=GP.ORA, **kw)
         pa = lambda s: float(1.0-erf(TW/(np.sqrt(2)*s))/erf(3/np.sqrt(2)))
         for r in res[0]:
             r["name"] = ARR["psr"][r["psr"]]; r["n3"] = n3
