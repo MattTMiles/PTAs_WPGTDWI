@@ -17,6 +17,14 @@ F += [("table7_supersedes.csv", "job61_supersede.py", "earlier values from job57
       ("fig2_dotplot_15yr.json, fig2_dotplot_20yr.json, fig2_dotplot_30yr.json, fig2_dotplot_45yr.json", "job63_fig.py (hook job61_common.Dot)", "Job 63: the figure pulsar on sky 100, format of fig2_dotplot.json, bins of width 1/span"),
       ("fig2_stacked_histograms.csv", "job63_tables.py (hook job63_common.Stack63, run job63_run.py)", "Job 63: mean number of binaries per pulsar in 60 logarithmic bins of share (1e-5 to 1), as Earth terms and as pulsar terms, all binaries and Earth-term frequency <= 33 nHz, at 15, 20, 30, 45 yr; 16-84% over pulsars"),
       ("fig2_stacked_histograms.png", "job63_tables.py", "quick look"),
+      ("job64_chirp_information.csv", "job64_tables.py (hook job64_run.Chirp64)", "Job 64 Part 1: per pulsar, sky, known set (detectable, twelve loudest) and span (45, 20 yr): prior width sigma_d [pc], largest pulsar-term frequency change across the prior [bins], distance width from the frequency drift sigma_L_chirp [pc], sigma_eff [pc] (every pair, and only pairs with rho >= 3)"),
+      ("job64_top_pairs.csv", "job64_tables.py", "Job 64 Part 1: the ten (known binary, pulsar) pairs with the smallest distance width from the frequency drift, per span and known set"),
+      ("job65_windows.csv", "job65_tables.py (hook job65_run.Joint65)", "Job 65 Part 1: Job 61 headline rows (detectable set, twelve loudest; 45, 20 yr) under fixed windows 0.1, 0.25, 0.5, 1, 2 pc and phase-based windows (a quarter and an eighth of the shortest known peak spacing): fraction right, certified per sky at p = 0.1 and 0.01, right among certified; the same for the prior alone"),
+      ("job65_phase_window_sizes.csv", "job65_tables.py", "Job 65 Part 1: size of the phase-based windows [pc] over pulsar cases, and how often the grid was refined"),
+      ("job65_wrong_offsets.csv", "job65_tables.py", "Job 65 Part 2: distance of the wrong estimates from the truth [pc and shortest peak spacings], realistic sky and clean sky, 45 yr"),
+      ("job65_peak_widths.csv", "job65_tables.py", "Job 65 Part 2: peak spacing and peak width [pc] per (known binary, pulsar) pair"),
+      ("job65_tally.csv", "job65_tables.py", "Job 65 Part 3: first four steps of the running tally at 45 yr under the 0.25 pc and the phase-based windows"),
+      ("job64_part2_sigma_eff.csv", "job64_tables.py (run job64_part2.py)", "Job 64 Part 2: Job 61 headline rows rerun with each pulsar's prior width replaced by sigma_eff, beside the Job 61 values; fraction right, certified per sky (p = 0.1)"),
       ("fisher_array_size.png", "job61_fisher_fig.py (data: job61_fisher.py:one_sky)", FIS + ". Left: information against number of binaries; right: against binaries per pulsar. Dashed: others unknown, distances fixed; dotted: full estimator; blue: others held at truth; vertical lines: knees"),
       ("fisher_array_size_fraction.png", "job61_fisher_fig.py", "surviving fraction against binaries per pulsar (the collapse), same data"),
       ("fisher_array_size.csv", "job61_fisher_fig.py", FIS), ("fisher_array_size_knees.csv", "job61_fisher_fig.py", "knees, bootstrap intervals, turnover"),
@@ -25,7 +33,7 @@ F += [("table7_supersedes.csv", "job61_supersede.py", "earlier values from job57
       ("fisher_surviving_fraction.png / .csv", "job57_hk_fisher.py (copied)", "same file")]
 txt = f"""# PAPER_figures/paper — the paper run (Job 61)
 
-Made 2026-11-26. Job 61 files were made at HEAD `31d823b`, Job 62 and Job 63 files (`fig2_stacked_*`, `fig1_likelihood_surfaces.*`, `fig2_dotplot_<span>yr.json`) at `d3c8588`; each file's first line gives the HEAD it was made at, the function and the configuration. Reports: `wheel_hasasia_examples/JOB61.md`, `JOB62.md`, `JOB63.md`.
+Made 2026-11-26. Job 61 files were made at HEAD `31d823b`, Job 62 and Job 63 files (`fig2_stacked_*`, `fig1_likelihood_surfaces.*`, `fig2_dotplot_<span>yr.json`) at `d3c8588`; each file's first line gives the HEAD it was made at, the function and the configuration. Job 64 and Job 65 files (`job64_*`, `job65_*`) at `2fcd956`. Reports: `wheel_hasasia_examples/JOB61.md`, `JOB62.md`, `JOB63.md`, `JOB64.md`, `JOB65.md`.
 
 ## Sky configuration (all files except the Fisher ones)
 

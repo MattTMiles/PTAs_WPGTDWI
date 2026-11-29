@@ -1,0 +1,33 @@
+# Job 66: headline rows with the full pulsar-term template on 200 skies whose galaxy mass function normalisation is set by the NANOGrav 15-yr amplitude, beside the old 200 skies
+# standard holodeck model (PS_Classic_Phenom_Uniform, holodeck 1.5.2), 135 real pulsars, 100 ns per 14 d, antenna patterns on, known sets ranked by common-background SNR.  Made by job66_ngtable.py from job66_run.py (JOB61_VAR=ng; skies job66_holo_gen.py).  HEAD 2fcd956
+# amplitude at 1/yr (median over skies of the gamma = 13/3 fit, job66_amp.py): old skies (gsmf_phi0_log10 = -2.0): 3.068e-15 (16-84% 2.85e-15-3.28e-15, 200 skies); new skies (NANOGrav 15-yr amplitude): 2.433e-15 (16-84% 2.30e-15-2.64e-15, 200 skies)
+# right = share of pulsars with the tallest posterior peak within 0.25 pc of the truth, 95% interval by bootstrap over skies; certified per sky = pulsars (of 135) with posterior probability outside the window <= p; share = median share of a known binary's bins held by its own pulsar term (old skies: stored for twelve and detectable only)
+span_yr,known_set,skies,n_skies,binaries_known_per_sky,right,right_lo95,right_hi95,certified_per_sky_p0.1,certified_per_sky_p0.01,right_among_certified_p0.1,right_among_certified_p0.01,median_share_known_pulsar_term
+45,det,old skies (gsmf_phi0_log10 = -2.0),200,4.59,0.0805,0.0715,0.0897,1.840,1.005,0.9647,0.9950,0.2319
+45,det,new skies (NANOGrav 15-yr amplitude),200,4.30,0.0783,0.0696,0.0873,1.955,1.115,0.9744,0.9955,0.2557
+45,1,old skies (gsmf_phi0_log10 = -2.0),200,1.00,0.0174,0.0163,0.0186,0.945,0.490,0.9735,0.9898,
+45,1,new skies (NANOGrav 15-yr amplitude),200,1.00,0.0192,0.0179,0.0206,0.990,0.540,0.9798,0.9815,0.3444
+45,3,old skies (gsmf_phi0_log10 = -2.0),200,3.00,0.0429,0.0397,0.0466,1.180,0.750,0.9915,1.0000,
+45,3,new skies (NANOGrav 15-yr amplitude),200,3.00,0.0449,0.0413,0.0487,1.275,0.855,0.9882,1.0000,0.2691
+45,7,old skies (gsmf_phi0_log10 = -2.0),200,7.00,0.1091,0.1016,0.1172,2.110,1.135,0.9739,1.0000,
+45,7,new skies (NANOGrav 15-yr amplitude),200,7.00,0.1150,0.1068,0.1234,2.295,1.255,0.9760,0.9960,0.1913
+45,12,old skies (gsmf_phi0_log10 = -2.0),200,12.00,0.1910,0.1800,0.2021,4.195,1.840,0.9750,1.0000,0.1383
+45,12,new skies (NANOGrav 15-yr amplitude),200,12.00,0.1979,0.1859,0.2096,4.710,2.095,0.9692,1.0000,0.1426
+45,30,old skies (gsmf_phi0_log10 = -2.0),200,30.00,0.3876,0.3716,0.4034,16.885,6.940,0.9695,0.9986,
+45,30,new skies (NANOGrav 15-yr amplitude),200,30.00,0.3996,0.3831,0.4157,17.740,7.335,0.9713,0.9973,0.0776
+45,100,old skies (gsmf_phi0_log10 = -2.0),200,100.00,0.6585,0.6427,0.6746,52.600,29.850,0.9789,0.9978,
+45,100,new skies (NANOGrav 15-yr amplitude),200,100.00,0.6648,0.6491,0.6807,52.725,29.710,0.9818,0.9990,0.0262
+20,det,old skies (gsmf_phi0_log10 = -2.0),200,1.62,0.0210,0.0191,0.0229,0.970,0.455,0.9845,0.9890,0.1821
+20,det,new skies (NANOGrav 15-yr amplitude),200,1.57,0.0220,0.0200,0.0241,1.005,0.520,0.9701,0.9808,0.1991
+20,1,old skies (gsmf_phi0_log10 = -2.0),200,1.00,0.0157,0.0146,0.0169,0.960,0.450,0.9740,0.9889,
+20,1,new skies (NANOGrav 15-yr amplitude),200,1.00,0.0160,0.0149,0.0172,0.970,0.460,0.9794,1.0000,0.1873
+20,3,old skies (gsmf_phi0_log10 = -2.0),200,3.00,0.0247,0.0230,0.0265,0.950,0.590,0.9895,1.0000,
+20,3,new skies (NANOGrav 15-yr amplitude),200,3.00,0.0273,0.0253,0.0294,1.035,0.675,0.9758,0.9926,0.1309
+20,7,old skies (gsmf_phi0_log10 = -2.0),200,7.00,0.0437,0.0410,0.0465,1.125,0.695,0.9911,1.0000,
+20,7,new skies (NANOGrav 15-yr amplitude),200,7.00,0.0487,0.0455,0.0521,1.110,0.765,0.9910,1.0000,0.0867
+20,12,old skies (gsmf_phi0_log10 = -2.0),200,12.00,0.0687,0.0643,0.0731,1.315,0.810,0.9924,1.0000,0.0595
+20,12,new skies (NANOGrav 15-yr amplitude),200,12.00,0.0700,0.0656,0.0743,1.340,0.875,0.9739,1.0000,0.0612
+20,30,old skies (gsmf_phi0_log10 = -2.0),200,30.00,0.1230,0.1169,0.1295,2.025,1.015,0.9802,1.0000,
+20,30,new skies (NANOGrav 15-yr amplitude),200,30.00,0.1236,0.1171,0.1303,2.095,1.100,0.9690,0.9955,0.0285
+20,100,old skies (gsmf_phi0_log10 = -2.0),200,100.00,0.2106,0.2019,0.2200,4.240,1.715,0.9623,1.0000,
+20,100,new skies (NANOGrav 15-yr amplitude),200,100.00,0.2063,0.1968,0.2167,4.455,1.725,0.9562,0.9942,0.0083

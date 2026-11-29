@@ -1,0 +1,6 @@
+# Job 65 (Part 2.3: peak spacing 2 pi / kappa (retarded) and peak width = spacing / (2 pi rho) per (known binary, pulsar) pair; rho^2 = 2 sum_bins |template|^2 / Pun; job65_run.py, job65_tables.py), HEAD 2fcd956. Job 61 configuration, skies 100-299, timing x1. Fractions are of pulsar cases; brackets = 95% over skies.
+span,known_set,pairs,"spacing,_10th_pct_[pc]",median_[pc],90th_pct_[pc],fraction_with_spacing_<_0.5_pc,<_0.25_pc,median_ρ,median_peak_width_[pc],fraction_with_peak_width_>_0.25_pc,fraction_with_peak_width_>_a_quarter_of_its_own_spacing_(ρ_<_2/π)
+45 yr,detectable set,123930,0.437,1.01,5.16,0.153,0.005,0.797,0.287,0.556,0.422
+45 yr,twelve loudest,324000,0.446,1.07,5.76,0.144,0.003,0.582,0.415,0.708,0.538
+20 yr,detectable set,43875,0.44,1.01,4.97,0.152,0.004,0.695,0.335,0.618,0.471
+20 yr,twelve loudest,324000,0.487,1.16,6.25,0.110,0.002,0.375,0.715,0.874,0.745

@@ -1,0 +1,10 @@
+# Job 67 Part 2: fraction of a known pulsar term's power (time domain, twelve loudest, true distance) removed by fitting a quadratic + annual + semi-annual sinusoids
+span_yr,where_the_pulsar_term_lies,n_terms,share_of_terms,median,p10,p90
+20,below 2/T,760,0.023,0.1153,0.0413,0.4484
+20,within one bin of 1/yr or 2/yr,0,0.000,,,
+20,elsewhere,31640,0.977,0.0096,0.0030,0.0444
+20,all,32400,1.000,0.0099,0.0031,0.0493
+45,below 2/T,0,0.000,,,
+45,within one bin of 1/yr or 2/yr,0,0.000,,,
+45,elsewhere,32400,1.000,0.0016,0.0006,0.0078
+45,all,32400,1.000,0.0016,0.0006,0.0078

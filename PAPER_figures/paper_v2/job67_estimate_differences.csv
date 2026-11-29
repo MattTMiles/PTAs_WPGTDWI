@@ -1,0 +1,30 @@
+# Job 67: |estimate from this fit - estimate per bin| in pc, cases where both are right and where both are wrong
+span_yr,known_set,fit,fit_label,n_both_right,abs_diff_pc_median,p90,max,n_both_wrong,abs_diff_pc_median,p10,p90,frac_both_wrong_within_0.25pc
+20,Detectable,time,"From residuals, bins independent",29,0.0500,0.1600,0.4000,2486,36.084,1.725,293.325,0.031
+20,Detectable,timeb,"From residuals, bins independent, paper run's variance",24,0.0879,0.2000,0.2944,2491,186.050,9.087,1078.050,0.012
+20,Detectable,timec,"From residuals, correlations between bins kept",52,0.0000,0.0500,0.4000,2482,10.700,0.000,110.870,0.239
+20,Detectable,tm,"Timing model removed, bins independent",31,0.0500,0.2000,0.4000,2489,37.050,1.550,283.560,0.033
+20,Detectable,tmc,"Timing model removed, correlations kept",52,0.0000,0.0500,0.1000,2485,10.351,0.000,106.240,0.238
+20,Detectable,neg,Per bin + negative-frequency term,56,0.0000,0.0449,0.0500,2492,3.800,0.000,64.784,0.372
+20,Detectable,wt,Per bin + leakage weighted at the bin's frequency,27,0.0500,0.1422,0.2500,2486,37.566,1.800,285.269,0.026
+20,Twelve loudest,time,"From residuals, bins independent",38,0.0500,0.2650,0.3373,2449,90.600,6.743,487.750,0.022
+20,Twelve loudest,timeb,"From residuals, bins independent, paper run's variance",29,0.1000,0.2515,0.3000,2455,253.750,20.101,1219.673,0.015
+20,Twelve loudest,timec,"From residuals, correlations between bins kept",187,0.0000,0.0500,0.4248,2429,0.050,0.000,280.340,0.559
+20,Twelve loudest,tm,"Timing model removed, bins independent",36,0.0683,0.2500,0.3373,2451,93.500,6.841,460.037,0.023
+20,Twelve loudest,tmc,"Timing model removed, correlations kept",181,0.0000,0.0500,0.4248,2427,0.050,0.000,279.460,0.560
+20,Twelve loudest,neg,Per bin + negative-frequency term,198,0.0000,0.0451,0.3500,2443,0.000,0.000,184.387,0.702
+20,Twelve loudest,wt,Per bin + leakage weighted at the bin's frequency,39,0.0500,0.2000,0.3500,2448,95.125,6.800,474.928,0.025
+45,Detectable,time,"From residuals, bins independent",40,0.0500,0.1961,0.3000,2433,102.301,5.921,615.740,0.032
+45,Detectable,timeb,"From residuals, bins independent, paper run's variance",37,0.0482,0.1690,0.2583,2441,210.650,16.300,1104.700,0.024
+45,Detectable,timec,"From residuals, correlations between bins kept",203,0.0000,0.0453,0.1000,2411,0.050,0.000,180.050,0.529
+45,Detectable,tm,"Timing model removed, bins independent",24,0.0500,0.1799,0.2500,2435,103.225,7.050,562.249,0.017
+45,Detectable,tmc,"Timing model removed, correlations kept",206,0.0000,0.0485,0.1000,2408,0.041,0.000,172.576,0.554
+45,Detectable,neg,Per bin + negative-frequency term,230,0.0000,0.0000,0.2000,2434,0.000,0.000,90.325,0.738
+45,Detectable,wt,Per bin + leakage weighted at the bin's frequency,41,0.0500,0.1862,0.3000,2432,111.725,6.300,629.273,0.031
+45,Twelve loudest,time,"From residuals, bins independent",59,0.0500,0.1500,0.3000,2132,150.625,9.301,729.740,0.036
+45,Twelve loudest,timeb,"From residuals, bins independent, paper run's variance",46,0.0500,0.1500,0.2500,2133,248.919,16.835,1281.759,0.030
+45,Twelve loudest,timec,"From residuals, correlations between bins kept",494,0.0000,0.0488,0.1229,2066,0.000,0.000,266.000,0.646
+45,Twelve loudest,tm,"Timing model removed, bins independent",38,0.0586,0.2050,0.3000,2135,140.656,9.396,689.120,0.023
+45,Twelve loudest,tmc,"Timing model removed, correlations kept",495,0.0000,0.0480,0.1229,2066,0.000,0.000,253.742,0.660
+45,Twelve loudest,neg,Per bin + negative-frequency term,508,0.0000,0.0000,0.0500,2111,0.000,0.000,125.200,0.802
+45,Twelve loudest,wt,Per bin + leakage weighted at the bin's frequency,56,0.0500,0.1500,0.1840,2123,144.550,10.660,764.310,0.031

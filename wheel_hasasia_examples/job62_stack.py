@@ -13,7 +13,10 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD); os.chdir(WD)
-PD = "job62_data/parts"; PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"
+# Job 66 (new skies): JOB62_POP=ng  ->  skies job66_data/holo_ng15, ranking from job66_data/parts_ng_45, parts job66_data/stack62_ng, CSVs in PAPER_figures/paper_v2/ (nothing of Job 62 is touched)
+NG = os.environ.get("JOB62_POP") == "ng"
+if NG: os.environ["JOB57_HOLO_DIR"] = WD+"/job66_data/holo_ng15"
+PD = "job66_data/stack62_ng" if NG else "job62_data/parts"; PF = "/home/mattm/projects/HSYMT/PAPER_figures/"+("paper_v2/" if NG else "paper/"); TOPD = "job66_data/parts_ng_45" if NG else "job61_data/parts_main_45"; OD62 = "job66_data/an_ng/" if NG else "job62_data/"
 NB2 = 40; NBC = 20; THR = np.geomspace(1e-3, 1.0, 60)
 # fine histograms for the conditional quantiles: (name, transform, lo, hi, bins)
 QS = (("sP", np.log10, -10.0, 0.0, 1000), ("fr", lambda x: x, 0.0, 1.05, 1050), ("pr", np.log10, -4.0, 0.2, 840), ("fE", np.log10, -0.3, 2.0, 920), ("mz", np.log10, 6.0, 11.5, 1100))
@@ -26,7 +29,7 @@ def above(s): ss = np.sort(s); return (len(ss)-np.searchsorted(ss, THR, side="ri
 class Stack:
     def __init__(self): self.key = None
     def _new(self, j, C):
-        self.key = j; d = pickle.load(open(f"job61_data/parts_main_45/joint_{j:03d}.pkl", "rb"))[1][0]; self.top12 = np.asarray(d["top12"]); self.n3 = int(d["n3"])
+        self.key = j; d = pickle.load(open(f"{TOPD}/joint_{j:03d}.pkl", "rb"))[1][0]; self.top12 = np.asarray(d["top12"]); self.n3 = int(d["n3"])
         hd = C.holodeck_load(j-C.HOLO_J0); self.mz = hd["mc"]*(1+hd["z"])
         self.H2 = {v: np.zeros((NB2+1, NB2+1), np.int64) for v in ("all", "le33")}; self.HC = {(v, q[0]): np.zeros((NBC, q[4]), np.int64) for v in ("all", "le33") for q in QS}
         self.cnt = []; self.tw = []; self.raw = []; self.npsr = 0
@@ -68,12 +71,12 @@ if __name__ == "__main__" and sys.argv[1] == "run":
     if nw <= 1: [work(j) for j in SK]
     else:
         with mp.get_context("fork").Pool(nw) as pool: list(pool.imap_unordered(_call, list(SK)))
-    print(f"DONE {len(SK)} skies in {time.time()-t1:.0f} s", flush=True); open("job62_logs/DONE", "w").write(time.ctime())
+    print(f"DONE {len(SK)} skies in {time.time()-t1:.0f} s", flush=True); open("job66_logs/DONE_stack62_ng" if NG else "job62_logs/DONE", "w").write(time.ctime())
 
 if __name__ == "__main__" and sys.argv[1] == "tables":
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
-    CFG = "Job 61 configuration, 45 yr: standard holodeck skies 100-299, 135 pulsars of ipta_array.csv, 100 ns, antenna patterns on; share = nearest-bin share of the bin's total (all Earth terms + all pulsar terms + both halves of the faint background), as fig2_dotplot.json"
+    CFG = ("Job 66, new skies (gsmf_phi0_log10 = -2.18, amplitude 2.43e-15 at 1/yr), 45 yr: " if NG else "")+"Job 61 configuration, 45 yr: standard holodeck skies 100-299, 135 pulsars of ipta_array.csv, 100 ns, antenna patterns on; share = nearest-bin share of the bin's total (all Earth terms + all pulsar terms + both halves of the faint background), as fig2_dotplot.json"
     fs = sorted(glob.glob(f"{PD}/stack_*.pkl")); D = [pickle.load(open(f, "rb")) for f in fs]; nsky = len(D); NP = sum(d["npsr"] for d in D); print(f"skies {nsky}, (pulsar, sky) cases {NP}")
     VL = {"all": "all binaries (Earth-term frequency <= 100 nHz)", "le33": "Earth-term frequency <= 33 nHz", "twelve": "twelve loudest", "detectable": "detectable set (subset of the twelve)"}
     def W(name, header, rows, note):
@@ -131,16 +134,16 @@ if __name__ == "__main__" and sys.argv[1] == "tables":
             md.append([VL[v], lab, f"{n/NP:.3f}", f"{mp_:.3f}", f"{mr:.2f}", f"{nE[0.1]:.2f}", f"{nP[0.1]:.2f}", f"{nE[0.5]:.3f}", f"{nP[0.5]:.3f}"])
             print(f"   {v:<11s} Earth share {lab:<9s}: {n/NP:7.3f} per pulsar; median pulsar-term share {mp_:.3f}; median ratio {mr:.2f} | per pulsar above 0.1: E {nE[0.1]:.2f} P {nP[0.1]:.2f}; above 0.5: E {nE[0.5]:.3f} P {nP[0.5]:.3f}")
     hdr = ["Version", "Share as an Earth term", "Pairs per pulsar", "Median share as a pulsar term", "Median ratio (pulsar ÷ Earth share)", "Per pulsar above 0.1: Earth terms", "pulsar terms", "Per pulsar above 0.5: Earth terms", "pulsar terms"]
-    open("job62_data/T_table.md", "w").write("| "+" | ".join(hdr)+" |\n|"+"---|"*len(hdr)+"\n"+"\n".join("| "+" | ".join(r)+" |" for r in md)+"\n")
+    open(OD62+("T_job62.md" if NG else "T_table.md"), "w").write("| "+" | ".join(hdr)+" |\n|"+"---|"*len(hdr)+"\n"+"\n".join("| "+" | ".join(r)+" |" for r in md)+"\n")
     # ---- definition against Job 61 Part 4.1 (twelve loudest; same pairs, same order) ----
     rec = []
-    for f in sorted(glob.glob("job61_data/parts_main_45/joint_*.pkl")): rec += pickle.load(open(f, "rb"))[0]
+    for f in sorted(glob.glob(TOPD+"/joint_*.pkl")): rec += pickle.load(open(f, "rb"))[0]
     a41P = np.concatenate([r["d_bun@12"] for r in rec]).astype(float); a41E = np.concatenate([r["d_bunE@12"] for r in rec]).astype(float); hereE = tw[:, 0, :].ravel().astype(float); hereP = tw[:, 1, :].ravel().astype(float)
     cmp_ = {}
     for nm, a, h in (("pulsar", a41P, hereP), ("earth", a41E, hereE)):
         ok = (a > 1e-6) & (h > 1e-6); rr = np.log10(h[ok]/a[ok]); cmp_[nm] = dict(med41=float(np.median(a)), med_here=float(np.median(h)), med_ratio=float(10**np.median(rr)), p16=float(10**np.percentile(rr, 16)), p84=float(10**np.percentile(rr, 84)), corr_log=float(np.corrcoef(np.log10(a[ok]), np.log10(h[ok]))[0, 1]), within2=float(np.mean(np.abs(rr) < np.log10(2))))
         print(f"   definition check, twelve loudest, {nm} term: median share Part 4.1 {cmp_[nm]['med41']:.3f}, here {cmp_[nm]['med_here']:.3f}; pair by pair here / Part 4.1: median {cmp_[nm]['med_ratio']:.2f} (16-84%: {cmp_[nm]['p16']:.2f}-{cmp_[nm]['p84']:.2f}); within a factor 2: {cmp_[nm]['within2']:.2f}; correlation of logs {cmp_[nm]['corr_log']:.3f}")
-    OUT["definition"] = cmp_; OUT["n_cases"] = NP; json.dump(OUT, open("job62_data/job62.json", "w"), indent=1)
+    OUT["definition"] = cmp_; OUT["n_cases"] = NP; json.dump(OUT, open(OD62+"job62.json", "w"), indent=1)
     # ---- quick look ----
     fig, ax = plt.subplots(1, 3, figsize=(15, 4.4)); ed = np.geomspace(1e-4, 1, NB2+1)
     pc = ax[0].pcolormesh(ed, ed, np.log10(np.maximum(H2["all"][1:, 1:].T/NP, 1e-6)), cmap="Greys"); plt.colorbar(pc, ax=ax[0], label="log10 pairs per pulsar per sky"); ax[0].plot([1e-4, 1], [1e-4, 1], "r:", lw=1)

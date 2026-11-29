@@ -1,0 +1,6 @@
+# Job 65 (Part 2: how far the wrong estimates are from the truth, 45 yr, window 0.25 pc; job65_run.py, job65_tables.py), HEAD 2fcd956. Job 61 configuration, skies 100-299, timing x1. Fractions are of pulsar cases; brackets = 95% over skies.
+known_set,sky,right_per_sky_(of_135),wrong_per_sky,of_the_wrong:_within_0.5_pc,within_1_pc,within_2_pc,within_a_quarter_of_the_shortest_spacing,within_one_shortest_spacing,median_miss_[pc],median_miss_[shortest_spacings],wrong_per_sky_within_a_quarter_spacing,between_a_quarter_and_one,beyond_one_spacing
+detectable set,realistic sky (tally step 4),8.6,125.8,0.003,0.009,0.019,0.000,0.004,144,263,0.04,0.47,125.2
+detectable set,known binaries + timing noise only (tally step 1),56.5,77.8,0.001,0.005,0.013,0.000,0.001,177,502,0.02,0.07,77.8
+twelve loudest,realistic sky (tally step 4),21.5,113.5,0.003,0.009,0.015,0.000,0.002,179,442,0.00,0.24,113.2
+twelve loudest,known binaries + timing noise only (tally step 1),131.2,3.8,0.000,0.000,0.005,0.000,0.000,315,1.3e+03,0.00,0.00,3.8

@@ -1,0 +1,66 @@
+# Job 67: per-bin fit (Job 66 paper run) against fits made from timing residuals; skies 100-119, 135 pulsars, arm ref, timing x1
+span_yr,known_set,fit,fit_label,n_skies,n_cases,frac_right,lo95,hi95,certified_per_sky_p0.1,certified_per_sky_p0.01,frac_right_among_certified_p0.1,frac_same_right_wrong_as_per_bin,frac_same_certified_p0.1,frac_same_certified_p0.01
+20,Detectable,d66,Per bin (paper run),20,2700,0.0252,0.0196,0.0311,1.000,0.400,1.0000,1.0000,1.0000,1.0000
+20,"Detectable, cases with a known pulsar term below 3/T",d66,Per bin (paper run),20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Detectable,time,"From residuals, bins independent",20,2700,0.0163,0.0130,0.0204,1.000,0.050,0.9500,0.9815,1.0000,0.9974
+20,"Detectable, cases with a known pulsar term below 3/T",time,"From residuals, bins independent",20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Detectable,timeb,"From residuals, bins independent, paper run's variance",20,2700,0.0126,0.0100,0.0152,3.850,1.700,0.2468,0.9815,0.9781,0.9889
+20,"Detectable, cases with a known pulsar term below 3/T",timeb,"From residuals, bins independent, paper run's variance",20,134,0.0000,0.0000,0.0000,0.050,0.000,,1.0000,,
+20,Detectable,timec,"From residuals, correlations between bins kept",20,2700,0.0263,0.0207,0.0326,1.000,0.400,1.0000,0.9885,1.0000,0.9993
+20,"Detectable, cases with a known pulsar term below 3/T",timec,"From residuals, correlations between bins kept",20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Detectable,tm,"Timing model removed, bins independent",20,2700,0.0159,0.0130,0.0189,1.000,0.050,0.9500,0.9833,1.0000,0.9974
+20,"Detectable, cases with a known pulsar term below 3/T",tm,"Timing model removed, bins independent",20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Detectable,tmc,"Timing model removed, correlations kept",20,2700,0.0252,0.0196,0.0315,1.000,0.350,1.0000,0.9896,1.0000,0.9989
+20,"Detectable, cases with a known pulsar term below 3/T",tmc,"Timing model removed, correlations kept",20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Detectable,neg,Per bin + negative-frequency term,20,2700,0.0241,0.0178,0.0311,1.000,0.400,1.0000,0.9937,1.0000,0.9993
+20,"Detectable, cases with a known pulsar term below 3/T",neg,Per bin + negative-frequency term,20,134,0.0075,0.0000,0.0111,0.000,0.000,,0.9925,,
+20,Detectable,wt,Per bin + leakage weighted at the bin's frequency,20,2700,0.0156,0.0119,0.0196,1.000,0.100,0.9000,0.9807,1.0000,0.9978
+20,"Detectable, cases with a known pulsar term below 3/T",wt,Per bin + leakage weighted at the bin's frequency,20,134,0.0000,0.0000,0.0000,0.000,0.000,,1.0000,,
+20,Twelve loudest,d66,Per bin (paper run),20,2700,0.0867,0.0730,0.1015,1.400,0.900,0.9643,1.0000,1.0000,1.0000
+20,"Twelve loudest, cases with a known pulsar term below 3/T",d66,Per bin (paper run),20,1845,0.0737,0.0547,0.0898,0.700,0.550,,1.0000,,
+20,Twelve loudest,time,"From residuals, bins independent",20,2700,0.0204,0.0152,0.0263,1.000,0.250,0.9500,0.9211,0.9970,0.9952
+20,"Twelve loudest, cases with a known pulsar term below 3/T",time,"From residuals, bins independent",20,1845,0.0184,0.0121,0.0247,0.500,0.100,,0.9306,,
+20,Twelve loudest,timeb,"From residuals, bins independent, paper run's variance",20,2700,0.0148,0.0115,0.0185,63.850,44.200,0.0141,0.9200,0.5344,0.6763
+20,"Twelve loudest, cases with a known pulsar term below 3/T",timeb,"From residuals, bins independent, paper run's variance",20,1845,0.0103,0.0065,0.0138,43.600,30.500,,0.9290,,
+20,Twelve loudest,timec,"From residuals, correlations between bins kept",20,2700,0.0830,0.0707,0.0952,1.350,0.800,0.9259,0.9689,0.9996,0.9993
+20,"Twelve loudest, cases with a known pulsar term below 3/T",timec,"From residuals, correlations between bins kept",20,1845,0.0737,0.0561,0.0886,0.700,0.500,,0.9696,,
+20,Twelve loudest,tm,"Timing model removed, bins independent",20,2700,0.0189,0.0159,0.0219,1.000,0.100,1.0000,0.9211,0.9970,0.9941
+20,"Twelve loudest, cases with a known pulsar term below 3/T",tm,"Timing model removed, bins independent",20,1845,0.0168,0.0131,0.0200,0.500,0.000,,0.9312,,
+20,Twelve loudest,tmc,"Timing model removed, correlations kept",20,2700,0.0815,0.0689,0.0948,1.350,0.800,0.9259,0.9659,0.9996,0.9993
+20,"Twelve loudest, cases with a known pulsar term below 3/T",tmc,"Timing model removed, correlations kept",20,1845,0.0705,0.0518,0.0861,0.700,0.500,,0.9664,,
+20,Twelve loudest,neg,Per bin + negative-frequency term,20,2700,0.0819,0.0696,0.0948,1.400,0.850,0.9643,0.9781,1.0000,0.9996
+20,"Twelve loudest, cases with a known pulsar term below 3/T",neg,Per bin + negative-frequency term,20,1845,0.0667,0.0518,0.0800,0.700,0.500,,0.9810,,
+20,Twelve loudest,wt,Per bin + leakage weighted at the bin's frequency,20,2700,0.0211,0.0163,0.0259,1.000,0.250,0.9500,0.9211,0.9970,0.9952
+20,"Twelve loudest, cases with a known pulsar term below 3/T",wt,Per bin + leakage weighted at the bin's frequency,20,1845,0.0152,0.0094,0.0211,0.500,0.100,,0.9306,,
+45,Detectable,d66,Per bin (paper run),20,2700,0.0915,0.0641,0.1222,1.900,0.950,1.0000,1.0000,1.0000,1.0000
+45,"Detectable, cases with a known pulsar term below 3/T",d66,Per bin (paper run),20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,time,"From residuals, bins independent",20,2700,0.0222,0.0181,0.0267,0.950,0.300,0.8947,0.9159,0.9930,0.9944
+45,"Detectable, cases with a known pulsar term below 3/T",time,"From residuals, bins independent",20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,timeb,"From residuals, bins independent, paper run's variance",20,2700,0.0181,0.0133,0.0230,22.000,10.650,0.0432,0.9178,0.8467,0.9252
+45,"Detectable, cases with a known pulsar term below 3/T",timeb,"From residuals, bins independent, paper run's variance",20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,timec,"From residuals, correlations between bins kept",20,2700,0.0907,0.0659,0.1189,1.900,1.150,0.9737,0.9681,0.9985,0.9978
+45,"Detectable, cases with a known pulsar term below 3/T",timec,"From residuals, correlations between bins kept",20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,tm,"Timing model removed, bins independent",20,2700,0.0156,0.0126,0.0185,1.000,0.150,0.9000,0.9107,0.9926,0.9941
+45,"Detectable, cases with a known pulsar term below 3/T",tm,"Timing model removed, bins independent",20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,tmc,"Timing model removed, correlations kept",20,2700,0.0930,0.0674,0.1207,1.800,1.100,1.0000,0.9681,0.9993,0.9981
+45,"Detectable, cases with a known pulsar term below 3/T",tmc,"Timing model removed, correlations kept",20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,neg,Per bin + negative-frequency term,20,2700,0.0922,0.0659,0.1215,1.850,0.850,1.0000,0.9867,0.9996,0.9985
+45,"Detectable, cases with a known pulsar term below 3/T",neg,Per bin + negative-frequency term,20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Detectable,wt,Per bin + leakage weighted at the bin's frequency,20,2700,0.0230,0.0181,0.0285,0.950,0.600,0.9474,0.9159,0.9930,0.9967
+45,"Detectable, cases with a known pulsar term below 3/T",wt,Per bin + leakage weighted at the bin's frequency,20,0,nan,nan,nan,0.000,0.000,,nan,,
+45,Twelve loudest,d66,Per bin (paper run),20,2700,0.2052,0.1733,0.2396,5.000,1.900,0.9800,1.0000,1.0000,1.0000
+45,"Twelve loudest, cases with a known pulsar term below 3/T",d66,Per bin (paper run),20,135,0.3704,0.0000,0.3704,0.650,0.200,,1.0000,,
+45,Twelve loudest,time,"From residuals, bins independent",20,2700,0.0270,0.0200,0.0341,1.000,0.550,0.8500,0.8115,0.9696,0.9893
+45,"Twelve loudest, cases with a known pulsar term below 3/T",time,"From residuals, bins independent",20,135,0.0370,0.0000,0.0370,0.100,0.050,,0.6370,,
+45,Twelve loudest,timeb,"From residuals, bins independent, paper run's variance",20,2700,0.0219,0.0159,0.0281,62.600,39.850,0.0256,0.8070,0.5578,0.7137
+45,"Twelve loudest, cases with a known pulsar term below 3/T",timeb,"From residuals, bins independent, paper run's variance",20,135,0.0444,0.0000,0.0444,3.050,2.050,,0.6296,,
+45,Twelve loudest,timec,"From residuals, correlations between bins kept",20,2700,0.2126,0.1792,0.2478,5.000,2.050,0.9800,0.9481,0.9919,0.9974
+45,"Twelve loudest, cases with a known pulsar term below 3/T",timec,"From residuals, correlations between bins kept",20,135,0.3926,0.0000,0.3926,0.550,0.250,,0.9333,,
+45,Twelve loudest,tm,"Timing model removed, bins independent",20,2700,0.0181,0.0148,0.0215,1.000,0.350,0.9000,0.8048,0.9696,0.9885
+45,"Twelve loudest, cases with a known pulsar term below 3/T",tm,"Timing model removed, bins independent",20,135,0.0074,0.0000,0.0074,0.050,0.050,,0.6370,,
+45,Twelve loudest,tmc,"Timing model removed, correlations kept",20,2700,0.2130,0.1822,0.2463,5.150,1.900,0.9709,0.9485,0.9915,0.9985
+45,"Twelve loudest, cases with a known pulsar term below 3/T",tmc,"Timing model removed, correlations kept",20,135,0.3704,0.0000,0.3704,0.650,0.200,,0.9556,,
+45,Twelve loudest,neg,Per bin + negative-frequency term,20,2700,0.2011,0.1693,0.2352,4.600,1.800,1.0000,0.9700,0.9948,0.9993
+45,"Twelve loudest, cases with a known pulsar term below 3/T",neg,Per bin + negative-frequency term,20,135,0.3481,0.0000,0.3481,0.550,0.150,,0.9630,,
+45,Twelve loudest,wt,Per bin + leakage weighted at the bin's frequency,20,2700,0.0293,0.0241,0.0345,1.150,0.700,0.8696,0.8070,0.9693,0.9889
+45,"Twelve loudest, cases with a known pulsar term below 3/T",wt,Per bin + leakage weighted at the bin's frequency,20,135,0.0296,0.0000,0.0296,0.100,0.050,,0.6296,,
