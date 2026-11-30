@@ -23,7 +23,7 @@ os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 YR = 365.25*86400; PC_S = 1.0/9.715611890180196e-09; TSUN = 4.925490947e-6; SIG = 1e-7
 NPH = [0, 1, 2, 3, 4, 6, 10, 20, 40, 80, 116]
 # ---- array (same draws as job54_loc_core.build_all) ----------------------------------------------------

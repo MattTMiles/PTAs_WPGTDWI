@@ -31,7 +31,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (
     load_pulsars, build_enterprise_pta, compute_mode_spacing, _enterprise_to_disco_params,
 )
@@ -212,7 +212,7 @@ def run(ndraws):
                 dlnL_med=float(np.median(rp["dlnL"][np.isfinite(rp["dlnL"])])),
             )
 
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_d4_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d4_results.npz"),
              ncw_list=np.array(NCW_LIST),
              **{f"row_{n}": np.array(list(rows[n].values()), dtype=object) for n in NCW_LIST})
 

@@ -2,9 +2,9 @@
 # Nothing here is imported by the production scripts.  JointGPU has Joint54's constructor and output keys.
 import os, sys, time, pickle
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C, job52_common as H52, job54_common as H
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 ORA = [("on", "all", "oracle"), ("off", "all", "oracle")]; FUL = [("on", "all", "full"), ("off", "all", "full")]
 NL = (1, 3, 7, 12, 30, 100, 300, "all", "det", "detopt"); KEY = (12, "det", "detopt", "all"); SIGS = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0); TW = 0.25
 

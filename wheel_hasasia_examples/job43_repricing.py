@@ -456,7 +456,7 @@ H=np.concatenate(Hs);AL=np.concatenate(ALs);SK=np.concatenate(SKs);KK=np.concate
 pm,ym,nm=corner_oos(H,AL,SK)
 print(f"    MARGINALISED: purity {pm:.4f}, {ym:.2f} psr/sky (n_test={nm}),"
       f" law R^2 {r2_fixed(H,KK):.4f}")
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/fig43_corner_vs_A.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/fig43_corner_vs_A.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["A_1e-15","count_scale","purity","psr_per_sky","law_R2","contract"])
     for r in rows: cw.writerow([r[0],r[1],f"{r[2]:.4f}",f"{r[3]:.3f}",f"{r[4]:.4f}",r[5]])
     cw.writerow(["MARGINAL","",f"{pm:.4f}",f"{ym:.3f}","",""])

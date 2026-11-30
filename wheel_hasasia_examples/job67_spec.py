@@ -8,7 +8,7 @@ import os, sys, time, glob, pickle
 os.environ["XLA_PYTHON_CLIENT_PREALLOCATE"] = "false"
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 import multiprocessing as mp
 import numpy as np
 sys.path.insert(0, WD)

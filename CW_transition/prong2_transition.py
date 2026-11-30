@@ -709,8 +709,8 @@ def run_coherence_experiment(n_psr=116, T=15 * YR, cadence_days=7.0, sigma=1e-7,
     """Stage A.2: Farr's COHERENCE transition at N=1 (no confusion)."""
     import time
     t0 = time.time()
-    OUT = "/home/mattm/projects/HSYMT/CW_transition/prong2_coherence.npz"
-    FIG = "/home/mattm/projects/HSYMT/CW_transition/prong2_coherence_transition.png"
+    OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_coherence.npz")
+    FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_coherence_transition.png")
     p_hats = build_array(n_psr)
     L_arr = jnp.ones(n_psr)
     n_src = 1
@@ -966,8 +966,8 @@ def run_ntc_map(n_psr=116, T=15 * YR, cadence_days=7.0, sigma=1e-7,
     """Stage A.3: the N x t_c map and the factorisation test."""
     import time
     t0 = time.time()
-    OUT = "/home/mattm/projects/HSYMT/CW_transition/prong2_Ntc_map.npz"
-    FIG = "/home/mattm/projects/HSYMT/CW_transition/prong2_Ntc_map.png"
+    OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_Ntc_map.npz")
+    FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_Ntc_map.png")
     p_hats = build_array(n_psr); L_arr = jnp.ones(n_psr)
     toas = build_toas(T, cadence_days)
     N_star = confusion_onset(T, f_band)
@@ -1163,7 +1163,7 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "ntcmap":
         run_ntc_map()
         sys.exit(0)
-    OUT = "/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz"
+    OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz")
 
     RCONDS = (1e-10, 1e-8, 1e-12)       # production first; sweep values for item 1
 

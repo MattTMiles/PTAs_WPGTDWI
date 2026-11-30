@@ -392,7 +392,7 @@ print(f"\n  PRE-REG: no pair moves gated purity >0.03 or R^2 <0.88")
 print(f"  violations: {len(viol)} of 15")
 for a,b,d,r2 in viol:
     print(f"    {a} + {b}: d purity {d:+.4f}, R^2 {r2:.4f}")
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/t4_pairwise.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/t4_pairwise.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["knob_a","knob_b","gated_purity","delta_purity","law_R2","n"])
     cw.writerow(["BASELINE","",f"{base_p:.4f}","0.0000",f"{base_r2:.4f}",base_n])
     for r in rows: cw.writerow([r[0],r[1],f"{r[2]:.4f}",f"{r[3]:+.4f}",f"{r[4]:.4f}",r[5]])

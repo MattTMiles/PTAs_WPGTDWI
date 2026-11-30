@@ -5,7 +5,7 @@ import os, csv, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "job58a_data")
-FIG = "/home/mattm/projects/HSYMT/PAPER_figures"
+FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 INK, INK2 = "#191919", "#666666"
 COL = {"ring20_50deg": "#257de0", "ring20_10deg": "#f47230", "ring10_50deg": "#00b894"}
 LAB = {"ring20_50deg": "20 pulsars, 50 deg ring", "ring20_10deg": "20 pulsars, 10 deg ring", "ring10_50deg": "10 pulsars, 50 deg ring"}

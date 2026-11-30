@@ -24,7 +24,7 @@ import warnings
 
 import numpy as np
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 
 captured_warnings = []
 with warnings.catch_warnings(record=True) as wlist:
@@ -255,7 +255,7 @@ def main():
     ok = (gate_a < 1e-5) and (gate_b < 1e-4) and gate_c
     print(f"D0 OVERALL: {'PASS' if ok else 'FAIL'}")
     np.savez(
-        "/home/mattm/projects/HSYMT/CW_transition/stagec_d0_results.npz",
+        (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d0_results.npz"),
         g_ad=g_ad, g_fd=g_fd, H_ad=H_ad, H_fd=H_fd,
         sel_keys=np.array(sel_keys), gate_a=gate_a, gate_b=gate_b,
         max_dgrad=np.max(dg), ll_truth=ll0,

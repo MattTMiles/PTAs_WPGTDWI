@@ -548,7 +548,7 @@ print(f"    signal 0.653 / null 0.059 = 11.13x; null sits at the prior-mass floo
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 35 T3(a) -- CONFORMAL TOOTH SETS (the open P_F question)\n{'='*74}")
 def collect36(nsky=60, T=45, cap=1300, keep_curves=0):
     globals()['_CAP32']=cap

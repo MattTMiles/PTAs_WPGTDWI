@@ -6,7 +6,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "job58b_data"); DA = os.path.join(HERE, "job58a_data")
-FIG = "/home/mattm/projects/HSYMT/PAPER_figures"
+FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 LAM_PC = 299792458.0 / 1e-8 / 3.0856775814913673e16
 SNRS = (10, 20)
 BUD = sys.argv[1] if len(sys.argv) > 1 else "1e+07"

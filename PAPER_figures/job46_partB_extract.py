@@ -3,7 +3,7 @@ active_wheel_demo_v4.ipynb cells 1+3) and the audit's retarded pulsar-term frequ
 (cell 14 lines 1585-1590: rng 404, L ~ U(0.5,3) kpc, cos mu ~ U(-0.9,0.9), pulsar 41)."""
 import os, json, sys, time, numpy as np
 os.environ["MPLBACKEND"] = "Agg"
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 os.chdir(BASE)
 t0 = time.time()
 nb = json.load(open("active_wheel_demo_v4.ipynb"))

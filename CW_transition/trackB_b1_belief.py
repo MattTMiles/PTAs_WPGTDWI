@@ -81,7 +81,7 @@ os.environ.setdefault("XLA_FLAGS", "--xla_gpu_autotune_level=0")
 import argparse, sys, time
 import numpy as np
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 
 from trackB_b1_softsource import (NP_SRC, AXIS_NAME, PRIOR_SIGMA, SPARK3_GATE_RATIO,
                                   I_COSGT, I_GWPHI, I_COSINC, I_MC, I_FGW, I_H, I_PH0, I_PSI)
@@ -795,7 +795,7 @@ def _g1_limits(p):
         # --- the LIVE reference: the incumbent function itself where importable ---
         ref_src, ref_w, ref_n = _incumbent_mstep_quadratic(marg, src0, fed_idx, scale)
         try:
-            sys.path.insert(0, "/home/mattm/projects/HSYMT/hpc_harbor/glacier")
+            sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/hpc_harbor/glacier"))
             from glacier_loop import mstep_quadratic as real_mstep
             r2 = real_mstep(marg, src0, fed_idx, scale)
             d_tr = max(float(np.max(np.abs(r2[0] - ref_src))),
@@ -1014,7 +1014,7 @@ def _g4_inert(p):
     p("\n-- g4 DEFAULT-INERT: no belief state -> bit-identical to the incumbent --")
     ok = True
     try:
-        sys.path.insert(0, "/home/mattm/projects/HSYMT/hpc_harbor/glacier")
+        sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/hpc_harbor/glacier"))
         from glacier_loop import mstep_quadratic as ref_fn
         lab = "glacier_loop.mstep_quadratic"
     except Exception as e:                          # noqa: BLE001

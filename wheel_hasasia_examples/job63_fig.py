@@ -8,9 +8,9 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD)
 import gpuport_common as GP, job58b_common as B, job61_common as M, job63_common as J, job63_run as R63
-C = GP.C; os.chdir(C.J.BASE); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"; SPANS = (15, 20, 30, 45); TOOTH = 9.7156e-9/1e-8
+C = GP.C; os.chdir(C.J.BASE); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/"); SPANS = (15, 20, 30, 45); TOOTH = 9.7156e-9/1e-8
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 arr = B.load_array("flat"); D = arr["dist_pc"]; S = np.maximum(arr["sig_pc"], 0.05)
 cost = (np.log(D)-np.median(np.log(D)))**2+(np.log(S)-np.median(np.log(S)))**2; IP = int(np.argmin(cost)); NAME = arr["psr"][IP]

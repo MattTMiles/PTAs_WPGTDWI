@@ -35,10 +35,10 @@ jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 from scipy.special import sph_harm_y
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 from prong2_transition import antenna, KPC_OVER_C
 
-REPO = "/home/mattm/projects/HSYMT"
+REPO = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT"))
 CWT = REPO + "/CW_transition"
 
 # ---- fiducial constants ----

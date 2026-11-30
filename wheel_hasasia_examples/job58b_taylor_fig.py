@@ -6,7 +6,7 @@ Writes PAPER_figures/job58b_E_fisher_area.{png,pdf,csv}; the CSV holds exactly t
 import os, csv, glob, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "job58b_data"); FIG = "/home/mattm/projects/HSYMT/PAPER_figures"
+HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "job58b_data"); FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 INK, INK2 = "#191919", "#666666"
 KEY = "T45_mc3e+09"
 d = np.load(os.path.join(OUT, "taylor_fisher_f10.npz")); fact = d["fact"]; A = d[KEY + "_A"]; sig_med = float(np.median(d["sig_pc"]))

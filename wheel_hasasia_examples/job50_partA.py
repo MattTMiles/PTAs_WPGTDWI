@@ -2,7 +2,7 @@
 # A1: tau = 0 toggle per path, 10 skies.  A3: the 0.303.  A5: delta-kappa lever arms.
 import os, sys, json, pickle, time
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job49_common as J
 os.chdir(J.BASE); os.makedirs("job50_data", exist_ok=True)
 NS = J.load(verbose=False)

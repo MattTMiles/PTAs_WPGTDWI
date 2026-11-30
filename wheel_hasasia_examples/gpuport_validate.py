@@ -4,7 +4,7 @@ import os, sys, time, pickle
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None); os.environ.setdefault("GPUPORT_MEMLOG", "1")
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import gpuport_common as GP
 C = GP.C; H = GP.H
 if __name__ == "__main__":

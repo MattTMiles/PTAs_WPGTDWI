@@ -28,13 +28,13 @@ PRE-REGISTERED (written before any Job 48 arm ran):
 """
 import os, sys, time, json
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 import prong2_transition as P
 
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/job48_data"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job48_data")
 T = 15 * P.YR; CAD = 7.0; SIG = 1e-7; L10H = -14.3; HTOT = 5e-14
 RC = (1e-10, 1e-13)
 FB = 1.0 / T
@@ -48,7 +48,7 @@ def hr(msg=""):
 # 0. CONFIG + REPRODUCE THE BOOKED RATIOS (nothing changes before this passes)
 # ----------------------------------------------------------------------------
 hr("JOB 48 -- STEP 0: booked config and reproduction")
-d = np.load("/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz", allow_pickle=True)
+d = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz"), allow_pickle=True)
 print(f"  N_psr={int(d['ps_n_psr'])}  T={float(d['ps_T'])/P.YR:.1f} yr  cadence={float(d['ps_cadence_days'])} d"
       f"  sigma={float(d['ps_sigma'])*1e9:.0f} ns  band={d['ps_f_band']*1e9} nHz  skies={int(d['ps_n_seeds'])}"
       f"  rcond={float(d['prod_rcond']):.0e}  log10 h={L10H}")

@@ -12,7 +12,7 @@ os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import multiprocessing as mp
 import numpy as np
 from scipy.special import erf
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import gpuport_common as GP, job58b_common as B, job59_common as J9
 C = GP.C; os.chdir(C.J.BASE)
 TALLY = ("q1", "q2", "q2s", "off")

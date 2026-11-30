@@ -6,7 +6,7 @@ import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from scipy.ndimage import uniform_filter
 from scipy.special import erf
 from scipy.optimize import brentq
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); PF = "/home/mattm/projects/HSYMT/PAPER_figures/"
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 Z = np.load("job58a_data/heat_grid.npz"); XS, BS = Z["XS"], Z["BS"]; NSL = [n for n in (2, 4, 8, 12, 20, 30) if f"right|{n}" in Z.files]
 Q = (("right", "right"), ("cert0.1", "certified_exact_p0.1"), ("cert0.01", "certified_exact_p0.01"), ("gate", "certified_gate_90pct"))
 rows = []

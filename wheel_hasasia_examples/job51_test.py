@@ -1,7 +1,7 @@
 # JOB 51 -- tests: (1) hooks leave Job 50 records bit-identical; (2) noiseless joint fit decodes
 import os, sys, time, pickle
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C, job51_common as H
 os.chdir(C.J.BASE); C.J.load(verbose=False)
 A2 = [("on", "all", "oracle"), ("off", "all", "oracle")]

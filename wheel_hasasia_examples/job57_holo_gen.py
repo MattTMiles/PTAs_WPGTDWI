@@ -14,7 +14,7 @@ from holodeck import cosmo
 from holodeck.constants import MSOL, GYR, PC
 import holodeck.librarian.param_spaces_classic as psc
 
-OUT = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/job56_data/holodeck"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/job56_data/holodeck")
 YR_S = 365.25*86400.0; T45 = 45.0*YR_S
 KMAX = 142                                   # edges k/T45, k = 1..142  ->  0.704 nHz .. 100.0 nHz (141 bins)
 EDGES = np.arange(1, KMAX+1)/T45

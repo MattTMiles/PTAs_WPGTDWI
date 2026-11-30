@@ -3,7 +3,7 @@ import os, sys, time, pickle
 os.environ.setdefault("MPLBACKEND", "Agg"); os.environ.pop("DISPLAY", None)
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C, job52_common as H
 os.chdir(C.J.BASE); os.makedirs("job52_data/parts", exist_ok=True)
 ORA = [("on", "all", "oracle"), ("off", "all", "oracle")]

@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 from math import gamma, pi
 
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "job58a_data")
-FIG = "/home/mattm/projects/HSYMT/PAPER_figures"
+FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 DEG2 = (180 / np.pi) ** 2; SKY = 4 * np.pi * DEG2
 SNRS = (10, 20)
 

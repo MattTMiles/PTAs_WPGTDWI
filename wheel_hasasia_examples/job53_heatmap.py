@@ -14,7 +14,7 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import multiprocessing as mp
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 sys.path.insert(0, BASE); os.chdir(BASE); os.makedirs("job53_data", exist_ok=True)
 TW = 0.25
 XS = np.geomspace(0.1, 300.0, 20)

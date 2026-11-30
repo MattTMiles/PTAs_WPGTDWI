@@ -9,7 +9,7 @@ Also reports whether TRUTH's integer (n_true, =0) is inside each carrier's candi
 Run: python trackB_L1_spec.py
 """
 import numpy as np
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 CENSUS = ["J0711-6830", "J1713+0747", "J1909-3744"]
 MASS = 0.01   # candidate = integer with > this posterior mass
 

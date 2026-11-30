@@ -25,7 +25,7 @@ import numpy as np
 import jax
 jax.config.update("jax_enable_x64", True)
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import load_pulsars, build_enterprise_pta, compute_mode_spacing
 from stagec_fisher import (
     build_fisher_amortised, make_geometry_injection,
@@ -97,7 +97,7 @@ def run(ndraws):
     print(f"                   med dlnL_a x{dd_m:.2f} (-0.5dex) .. x{dd_p:.2f} (+0.5dex)")
     print(f"cross-ref D3: timing+GP absorption already costs ~1.6x in pulsar-term SNR "
           f"(-> ~2.6x in info/dlnL, ~1.6x in sigma_L).")
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_d5_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d5_results.npz"),
              shifts=np.array(SHIFTS),
              med_marg=np.array([out[s]['med_marg'] for s in SHIFTS]),
              med_dlnL=np.array([out[s]['med_dlnL'] for s in SHIFTS]),

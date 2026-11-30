@@ -19,7 +19,7 @@ p2 = C.p2
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "job58a_data")
-FIG = "/home/mattm/projects/HSYMT/PAPER_figures"
+FIG = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 DEG2 = C.DEG2
 F_GW = 1e-8
 MC = 10 ** 9.5

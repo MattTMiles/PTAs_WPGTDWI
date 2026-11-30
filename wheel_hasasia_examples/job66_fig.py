@@ -11,16 +11,16 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD)
 POP = os.environ.get("JOB66_POP", "ng")                 # ng: the new skies (job66_data/holo_ng15); main: the old skies (and the Part 0 check 3 files)
-if POP == "ng": os.environ["JOB57_HOLO_DIR"] = WD+"/job66_data/holo_ng15"
+if POP == "ng": os.environ["JOB57_HOLO_DIR"] = WD+"/"+__import__("os").environ.get("JOB66_NG_DIR", "job66_data/holo_ng15")
 import gpuport_common as GP, job54_common as H, job58b_common as B58, job61_common as M, job63_common as J, job66_common as M66
 from job64_run import stat_of as stat_old
 def stat_of(T, j): return stat_old(T, j) if POP == "main" else pickle.load(open(f"job66_data/parts_ng_{T}/stat_{j:03d}.pkl", "rb"))[1][0]
-C = GP.C; os.chdir(C.J.BASE); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; os.makedirs(PF, exist_ok=True); SPANS = (15, 20, 30, 45)
+C = GP.C; os.chdir(C.J.BASE); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/"); os.makedirs(PF, exist_ok=True); SPANS = (15, 20, 30, 45)
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 F63 = json.load(open("job63_data/fig.json")); IP = int(F63["index"]); NAME = F63["pulsar"]; JS = int(F63["sky"]); JS0 = JS
-FSEL = "job66_data/figsel.json" if POP == "main" else "job66_data/figsel_ng.json"; SEL = json.load(open(FSEL)) if os.path.exists(FSEL) else None        # job66_figsel.py: the sky rule of 28 Nov
+FSEL = "job66_data/figsel.json" if POP == "main" else "job66_data/figsel_ng"+__import__("os").environ.get("JOB66_SFX", "")+".json"; SEL = json.load(open(FSEL)) if os.path.exists(FSEL) else None        # job66_figsel.py: the sky rule of 28 Nov
 if SEL: JS = int(SEL["sky"])
 if POP == "ng": assert SEL is not None; JS0 = -1                # new skies: never rewrite the check 3 files
 arr = B58.load_array("flat"); assert arr["psr"][IP] == NAME
@@ -94,7 +94,7 @@ for T in SPANS:
     print(f"{T} yr: " + "; ".join(f"{nm}: {'right' if SUM[T][nm]['right'] else 'WRONG'} (peak at {SUM[T][nm]['peak']:+.2f} pc)" for nm in NAMES.values()) + f"; realistic with Job 61's template: {'right' if SUM[T]['old']['right'] else 'WRONG'} (peak at {SUM[T]['old']['peak']:+.2f} pc); detectable {n3}; checked against the 200-sky run: {'yes' if rec is not None else 'not yet'}; largest frequency change across the range {max(abs(x) for x in SUM[T]['df_bins']):.2f} bins", flush=True)
 json.dump(FIG1, open(PF+"fig1_likelihood_surfaces.json", "w"))
 if JS == JS0: json.dump(dict(meta=dict(made_by=f"job66_fig.py, HEAD {HEAD}", pulsar=NAME, sky=JS, what="Part 0 check 3: the realistic sky, twelve loudest known, under Job 61's template (phase only) and the full template; format of fig1_likelihood_surfaces.json cases"), spans=CH3), open(PF+"check3_old_vs_new_template.json", "w"))
-json.dump(dict(pulsar=NAME, index=IP, sky=JS, summary=SUM), open("job66_data/fig.json" if JS == JS0 else "job66_data/fig_sel.json" if POP == "main" else "job66_data/fig_sel_ng.json", "w"), indent=1)
+json.dump(dict(pulsar=NAME, index=IP, sky=JS, summary=SUM), open("job66_data/fig.json" if JS == JS0 else "job66_data/fig_sel.json" if POP == "main" else "job66_data/fig_sel_ng"+__import__("os").environ.get("JOB66_SFX", "")+".json", "w"), indent=1)
 fig, ax = plt.subplots(2, 4, figsize=(18, 7))
 for k, T in enumerate(SPANS):
     sp = FIG1["spans"][f"{T}yr"]

@@ -17,7 +17,7 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import multiprocessing as mp
 import numpy as np
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD)
 import gpuport_common as GP, job54_common as H, job58b_common as B58, job61_common as M
 from job64_run import stat_of
 C = GP.C; os.chdir(C.J.BASE)

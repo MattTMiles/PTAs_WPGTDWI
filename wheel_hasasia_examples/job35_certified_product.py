@@ -666,7 +666,7 @@ for _k,_q in ((3,20),(2,10)):
           f"{np.mean([r['follow'] for r in sel]):.3f}, {len(sel)/_nsky35:.1f} psr/sky")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, csv
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 35 -- T1(b): THE 2-D CENSUS SWEEP (science case)\n{'='*74}")
 print("  T1(a) QUEUED: real_pulsar_census.csv absent. No catalogue invented.")
 print("  T1(b) needs only prior CLASSES, so it runs now.")

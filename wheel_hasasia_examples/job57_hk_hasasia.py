@@ -8,8 +8,8 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import hasasia.sensitivity as hsen, hasasia.sim as hsim
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 for f in ("job57_sensitivity_hasasia.csv", "job57_sensitivity_hasasia.png", "job57_sensitivity_hasasia_variants.csv"):
     assert not os.path.exists(OUT+f), f"refusing to overwrite {f}"
 YR = 365.25*86400; t0 = time.time()

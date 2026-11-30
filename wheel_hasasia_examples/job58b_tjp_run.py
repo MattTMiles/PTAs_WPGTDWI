@@ -27,7 +27,7 @@ import job58a_tjp_like as L
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "job58b_data")
-CSV = "/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv"
+CSV = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv")
 LAM_PC = 299792458.0 / L.F_GW / 3.0856775814913673e16
 ND3_RAND = list(L.ND_LIST)
 ND3_NEAR = [1, 2, 4, 8, 12, 16, 20, 30, 40, 50]

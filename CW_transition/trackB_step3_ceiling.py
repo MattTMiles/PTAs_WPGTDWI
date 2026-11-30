@@ -14,9 +14,9 @@ import numpy as np
 import jax
 jax.config.update("jax_enable_x64", True)
 jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_cache")
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 
 
 def U(s, k):

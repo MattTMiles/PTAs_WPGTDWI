@@ -59,8 +59,8 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 
 import discovery as ds
 from discovery import matrix as dsm
@@ -73,7 +73,7 @@ from stagec_fisher import (make_geometry_injection, N_COMPONENTS, LOG10_EQUAD,
 import stagec_anchor_a2 as A2
 import trackB_estimator as TE
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 CENSUS = ["J0711-6830", "J1713+0747", "J1909-3744"]
 ANCHOR = "J0437-4715"                # the sole prior-pinned (K<=3) pulsar (R POSTMORTEM)
 NEXT_TIER = ["J2222-0137", "J1744-1134", "J0030+0451", "J1600-3053", "J1017-7156"]

@@ -39,14 +39,14 @@ os.environ.setdefault("XLA_FLAGS", "--xla_gpu_autotune_level=0")
 import sys, time
 import numpy as np
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_b1_core as C
 import trackB_b1 as B1
 import trackB_estimator as TE
 import jax
 import jax.numpy as jnp
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 REF = f"{CWT}/b1_smask_baked_ref.npz"
 NCW = 16
 N_LOUD = C.N_LOUD

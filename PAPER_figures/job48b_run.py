@@ -4,12 +4,12 @@ Estimator: booked prong2 'marg' (source phase/amplitude marginalised, other puls
 distances held fixed) throughout."""
 import sys, time, json, csv
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import jax, jax.numpy as jnp
 import prong2_transition as P
 import fisher_nested_fast as FN
 
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 T = 15*P.YR; SIG = 1e-7; NMAX = 1000; NSKY = int(sys.argv[1]) if len(sys.argv) > 1 else 200
 FB = 1.0/T
 FIG1 = [1, 2, 3, 4, 6, 10, 16, 25, 40, 63, 100, 158, 251, 398, 631, 1000]

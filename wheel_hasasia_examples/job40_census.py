@@ -299,7 +299,7 @@ print(f"\n{'='*74}\nJOB 40 v2 -- T6: THE PROVISIONAL CENSUS\n{'='*74}")
 print("  PROVISIONAL CENSUS (best_distances.txt); pending psrqpy join for spans")
 print("  and binary flags. Positions from J-names (population-level geometry only).")
 rows=[]
-for ln in open("/home/mattm/projects/HSYMT/CW_transition/best_distances.txt"):
+for ln in open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/best_distances.txt")):
     if ln.startswith("#") or not ln.strip(): continue
     p=ln.split()
     if len(p)<5 or not p[0].startswith("J"): continue
@@ -380,7 +380,7 @@ for nm,f in tgt.items():
 agree=sum(1 for nm in tgt if pos.get(nm,999)<=len(rank)*0.25)
 print(f"    {agree}/3 of the real arc's top certifiers fall in our top quartile"
       f" -> {'AGREEMENT' if agree>=2 else 'DISAGREEMENT -- a finding'}")
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/table_vlbi_targets.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/table_vlbi_targets.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["rank","pulsar","prior_class","sigma_d_pc",
                                     "gate_score_median","q10","q90","provenance"])
     for i,r in enumerate(rank):

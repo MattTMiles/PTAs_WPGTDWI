@@ -3,7 +3,7 @@ import os, sys, json, pickle
 import numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 OUT = {}
 ld = lambda n: pickle.load(open(f"job52_data/run_{n}.pkl", "rb"))
 NL = (1, 2, 3, 5, 7, 12, 20, 30, 60, 100, 300, "all"); N4 = (7, 12, 30, "all")

@@ -61,7 +61,7 @@ W("K < 3 columns: by the known set's coarsest tooth / by the pulsar's own K at 1
 W("| Noise | Pulsars | 12 known: fraction right | number right | of those, K < 3 | Detectable set (strict): size (median) | fraction right | number right | of those, K < 3 |\n|---|---|---|---|---|---|---|---|---|")
 rc = {}
 import csv
-for r in csv.DictReader(open("/home/mattm/projects/HSYMT/PAPER_figures/job58b_C_array_size.csv")): rc[(r["noise"], int(r["n_pulsars"]), r["known_set"])] = r
+for r in csv.DictReader(open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job58b_C_array_size.csv"))): rc[(r["noise"], int(r["n_pulsars"]), r["known_set"])] = r
 for nz, nl in (("own", "own"), ("flat", "100 ns")):
     for n in (60, 120, 240, 480):
         a = C[f"{nz}|{n}|12"]; d = C[f"{nz}|{n}|det"]

@@ -29,11 +29,11 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 import discovery.matrix as dsm
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 B_CERT = 512          # certification fringe count -- NEVER less (asserted at the cert entry)
 B_SEARCH = 512        # search phases MAY lower this
 

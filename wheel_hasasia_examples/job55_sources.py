@@ -2,7 +2,7 @@
 # Earth-term frequency 2-35 nHz that has signal-to-noise >= 1 against the background (version B) at any n_ph, or is among
 # the 1,500 loudest by strain in that band.  Signal-to-noise exactly as job54_sens.py (its functions are exec'd from the file).
 import os, csv, numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 src = open("job54_sens.py").read(); NSX = {"__name__": "job54_sens_defs"}
 exec(compile(src[:src.index("FG = np.geomspace")], "<job54_sens defs>", "exec"), NSX)
 CAP, NPH, NP, parts, ORD, SMOOTH = (NSX[k] for k in ("CAP", "NPH", "NP", "parts", "ORD", "SMOOTH"))

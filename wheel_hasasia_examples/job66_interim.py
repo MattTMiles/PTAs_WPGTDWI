@@ -5,7 +5,7 @@
 # A known set missing from a sky's file (JOB66_ALL: "every candidate" on 50 skies at 30 and 15 yr) is averaged over the skies that have it.
 import os, sys, glob, pickle, subprocess
 import numpy as np
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/")
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 SETS = ("det", "det5", 1, 3, 7, 12, 30, 100, "all"); LAB = {"det": "Detectable (SNR >= 3)", "det5": "Detectable at 5", "all": "Every candidate"}; lab = lambda s: LAB.get(s, f"{s} loudest")
 VARL = {"ref": "full sky", "A": "unknown Earth terms removed"}

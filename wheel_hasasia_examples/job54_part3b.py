@@ -3,7 +3,7 @@
 import os, sys, pickle, json
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 import numpy as np, multiprocessing as mp
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_common import SIGS
 import job54_parts34 as P
 rec = pickle.load(open("job54_data/run_inf.pkl", "rb"))["rec"]

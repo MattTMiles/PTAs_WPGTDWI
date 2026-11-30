@@ -34,7 +34,7 @@ from enterprise_extensions.blocks import common_red_noise_block
 from enterprise_extensions import deterministic as ent_det
 from enterprise_extensions import load_feathers
 
-FEATHER_DIR = "/home/mattm/projects/HSYMT/data_products/"
+FEATHER_DIR = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/data_products/")
 KPC_OVER_C = 1.0267e11  # kpc in light-seconds
 
 

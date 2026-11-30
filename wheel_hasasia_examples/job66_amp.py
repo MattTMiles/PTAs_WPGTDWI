@@ -13,5 +13,5 @@ for r in range(nr):
     d = C.holodeck_load(r); b30 = np.digitize(d["f"], be)-1; ok = (b30 >= 0) & (b30 < len(bc)); t30 = np.zeros(len(bc)); np.add.at(t30, b30[ok], (d["h"]**2*d["f"]*T_OBS)[ok])
     A.append(float(NS["fit_A"](s*s*(t30+d["sea"])))); NB.append(int(len(d["f"])))
 out = dict(name=name, dir=C.HOLO_DIR, ul=C.HOLO_UL, n_real=nr, strain_scale=s, A_median=float(np.median(A)), A_p16=float(np.percentile(A, 16)), A_p84=float(np.percentile(A, 84)), A_mean=float(np.mean(A)), ratio_to_2p4e15=float(np.median(A)/2.4e-15), n_binaries_median=float(np.median(NB)), A=A)
-json.dump(out, open(f"/home/mattm/projects/HSYMT/wheel_hasasia_examples/job66_data/amp_{name}.json", "w"), indent=1)
+json.dump(out, open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + f"/wheel_hasasia_examples/job66_data/amp_{name}.json"), "w"), indent=1)
 print(f"{name}: {nr} skies, A median {out['A_median']:.3e} (16-84% {out['A_p16']:.2e}-{out['A_p84']:.2e}), {out['ratio_to_2p4e15']:.3f} x 2.4e-15; binaries per sky (median, loudest 1000 per bin kept by holodeck, after the cut) {out['n_binaries_median']:.0f}")

@@ -58,7 +58,7 @@ from scipy.stats import gaussian_kde
 import numpyro
 from numpyro.infer import MCMC, NUTS
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import sampler_core as S
 import sampler_run as R
 import trackB_b1_core as C

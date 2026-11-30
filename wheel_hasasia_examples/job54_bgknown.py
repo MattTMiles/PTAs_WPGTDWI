@@ -2,7 +2,7 @@
 # those with single-pulsar SNR >= 3 (collect50(cand_bg=300)).  Natural skies 100-139, census priors.
 import os, sys, pickle, json
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, classes
 new = pickle.load(open("job54_data/run_mainbg.pkl", "rb")); st = pickle.load(open("job54_data/run_statbg.pkl", "rb"))
 old = [r for r in pickle.load(open("job53_data/run_main_nat.pkl", "rb"))["rec"] if 100 <= r["sky"] < 140]

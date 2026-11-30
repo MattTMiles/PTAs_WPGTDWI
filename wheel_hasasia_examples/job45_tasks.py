@@ -28,7 +28,7 @@
 import os, sys, json, time, re, csv, traceback
 import numpy as np
 os.environ.setdefault("MPLBACKEND", "Agg")
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 SCRATCH = "/tmp/claude-1005/-home-mattm-soft/986e71f8-eff1-4a6d-b07f-676b52e4ab76/scratchpad"
 os.chdir(BASE)
 t_wall = time.time()
@@ -79,7 +79,7 @@ run_span(712, 756)      # collect36m def only
 
 # ---- census ---------------------------------------------------------------------
 rows = []
-for ln in open("/home/mattm/projects/HSYMT/CW_transition/best_distances.txt"):
+for ln in open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/best_distances.txt")):
     if ln.startswith("#") or not ln.strip():
         continue
     p = ln.split()

@@ -4,9 +4,9 @@ import os, sys, csv, json, pickle, subprocess
 os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 from scipy.special import erf
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); sys.path.insert(0, WD)
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"; SK = range(100, 300); NSKY = len(SK); NPSR = 135
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/"); SK = range(100, 300); NSKY = len(SK); NPSR = 135
 HEAD = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip(); OUT = {}; MD = {}
 FIX = (0.1, 0.25, 0.5, 1.0, 2.0); WIN = [f"fixed {w:g} pc" for w in FIX]+["phase π/2 (quarter of shortest spacing)", "phase π/4 (eighth of shortest spacing)"]
 SETS = (("det", "detectable set"), ("12", "twelve loudest"))

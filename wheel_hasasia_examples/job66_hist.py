@@ -6,9 +6,9 @@ import os, sys, csv, json, glob, pickle, subprocess
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
-SEL = json.load(open("job66_data/figsel_ng.json")); IP = int(SEL["index"]); JS = int(SEL["sky"]); NAME = SEL["pulsar"]; SPANS = (15, 20, 30, 45); NBH = 60; ed = np.geomspace(1e-5, 1, NBH+1); rows = []; crow = []; MD = []
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/"); HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
+SEL = json.load(open("job66_data/figsel_ng"+__import__("os").environ.get("JOB66_SFX", "")+".json")); IP = int(SEL["index"]); JS = int(SEL["sky"]); NAME = SEL["pulsar"]; SPANS = (15, 20, 30, 45); NBH = 60; ed = np.geomspace(1e-5, 1, NBH+1); rows = []; crow = []; MD = []
 VL = ("all binaries (Earth-term frequency <= 100 nHz)", "Earth-term frequency <= 33 nHz"); TL = ("earth", "pulsar")
 fig, ax = plt.subplots(1, 4, figsize=(18, 4.2)); ncase = {}
 for kT, T in enumerate(SPANS):
@@ -35,5 +35,5 @@ with open(PF+"fig2_share_counts.csv", "w", newline="") as fh:
     w = csv.writer(fh); w.writerow([f"# HEAD {HEAD}; made by job66_hist.py; {CFG}; number of binaries holding more than the threshold share of their bin, for the figure pulsar {NAME} on the figure sky {JS} and the mean over all (pulsar, sky) cases"])
     w.writerow(["span_yr", "version", "share_threshold", "as_earth_terms_figure_pulsar", "as_earth_terms_array_mean", "as_pulsar_terms_figure_pulsar", "as_pulsar_terms_array_mean", "array_mean_earth_over_pulsar"]); w.writerows(crow)
 hdr = ["Span", "Binaries", "Holding", f"As Earth terms: {NAME}, sky {JS}", "array mean", f"As pulsar terms: {NAME}, sky {JS}", "array mean", "Array mean, Earth ÷ pulsar"]
-os.makedirs("job66_data/an_ng", exist_ok=True); open("job66_data/an_ng/T_hist.md", "w").write("| "+" | ".join(hdr)+" |\n|"+"---|"*len(hdr)+"\n"+"\n".join("| "+" | ".join(r)+" |" for r in MD)+"\n")
-print(open("job66_data/an_ng/T_hist.md").read()); print(f"wrote paper_v2/fig2_stacked_histograms.csv ({len(rows)} rows), .png, fig2_share_counts.csv")
+os.makedirs("job66_data/an_ng"+__import__("os").environ.get("JOB66_SFX", ""), exist_ok=True); open("job66_data/an_ng"+__import__("os").environ.get("JOB66_SFX", "")+"/T_hist.md", "w").write("| "+" | ".join(hdr)+" |\n|"+"---|"*len(hdr)+"\n"+"\n".join("| "+" | ".join(r)+" |" for r in MD)+"\n")
+print(open("job66_data/an_ng"+__import__("os").environ.get("JOB66_SFX", "")+"/T_hist.md").read()); print(f"wrote paper_v2/fig2_stacked_histograms.csv ({len(rows)} rows), .png, fig2_share_counts.csv")

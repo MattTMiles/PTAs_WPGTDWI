@@ -10,12 +10,12 @@ VARS = {"main": dict(sky="holodeck"), "legacy": dict(sky="holodeck", sea_scale="
         "s07": dict(sky="holodeck", dir="job57_data/holo_s07"), "s14": dict(sky="holodeck", dir="job57_data/holo_s14"),
         "raw": dict(sky="holodeck", ul="raw"), "heavy": dict(sky="holodeck", dir="job57_data/holo_heavy"), "nat": dict(sky="natural"), "natr": dict(sky="natural", nat_scale=True)}
 V = dict(VARS[VAR])
-if "dir" in V: os.environ["JOB57_HOLO_DIR"] = os.path.abspath(os.path.join("/home/mattm/projects/HSYMT/wheel_hasasia_examples", V.pop("dir")))
+if "dir" in V: os.environ["JOB57_HOLO_DIR"] = os.path.abspath(os.path.join((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"), V.pop("dir")))
 if "ul" in V: os.environ["JOB56_HOLO_UL"] = V.pop("ul")
 NATR = V.pop("nat_scale", False)
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C, job52_common as H52, job54_common as H
 os.chdir(C.J.BASE)
 ORA = [("on", "all", "oracle"), ("off", "all", "oracle")]; FUL = [("on", "all", "full"), ("off", "all", "full")]

@@ -2,10 +2,10 @@
 import os, sys, csv, json, pickle
 os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac
 import job58b_common as B
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = {}
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = {}
 def W(name, header, rows):
     with open(PF+name.replace(".csv", SFX+".csv"), "w", newline="") as fh: w = csv.writer(fh); w.writerow(header); w.writerows(rows)
     print(f"   wrote PAPER_figures/{name} ({len(rows)} rows)")

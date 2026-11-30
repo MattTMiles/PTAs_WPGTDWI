@@ -548,7 +548,7 @@ print(f"    signal 0.653 / null 0.059 = 11.13x; null sits at the prior-mass floo
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 35 T3(a) -- CONFORMAL TOOTH SETS (the open P_F question)\n{'='*74}")
 def collect36(nsky=60, T=45, cap=1300, keep_curves=0):
     globals()['_CAP32']=cap
@@ -798,7 +798,7 @@ print(f"  bootstrap (200 sky-resamples): median {np.median(boot):.2f},"
 print(f"  ladder-based corner was unstable at |d|=4.83 psr/sky (60->120 skies).")
 print(f"  continuous-definition bootstrap sd {boot.std():.2f}"
       f" -> {'INSTABILITY VANISHES' if boot.std()<2.0 else 'still unstable'}")
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/fig10_frontier.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/fig10_frontier.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["gate_pct","threshold","purity","right_psr_per_sky"])
     for i,q in enumerate(qs):
         if np.isfinite(pur[i]): cw.writerow([f"{q:.2f}",f"{thr[i]:.6f}",f"{pur[i]:.4f}",f"{yld[i]:.3f}"])

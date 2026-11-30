@@ -31,7 +31,7 @@ os.environ.setdefault("JAX_PLATFORMS", "cpu")
 import sys
 import numpy as np
 
-HSYMT = "/home/mattm/projects/HSYMT"
+HSYMT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT"))
 sys.path.insert(0, f"{HSYMT}/CW_transition")
 sys.path.insert(0, f"{HSYMT}/CW_lnL_check")
 sys.path.insert(0, f"{HSYMT}/hpc_harbor/forge")

@@ -35,7 +35,7 @@
 import os, json, time
 import numpy as np
 
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 NS = {"__name__": "__main__"}
 _LOADED = False
 M_EXPLICIT = 64          # explicit phasors per comb; remainder is an exact-power CN

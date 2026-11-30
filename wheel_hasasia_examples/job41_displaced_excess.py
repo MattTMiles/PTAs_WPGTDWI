@@ -189,7 +189,7 @@ for _rc in (3.0, 2.5, 2.0, 1.5):
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 41 -- T2: THE DISPLACED AUTO-EXCESS\n{'='*74}")
 print("  autos = Earth-term + pulsar-term power; crosses carry Earth terms ONLY")
 print("  (pulsar terms are private). auto - cross_implied = the pulsar-term")

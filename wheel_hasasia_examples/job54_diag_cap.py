@@ -1,6 +1,6 @@
 # JOB 54: sources detectable against the background (version B, Earth terms only) that the candidate cap leaves out
 import pickle, numpy as np, os
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import importlib.util, io, contextlib
 spec = importlib.util.spec_from_file_location("sens", "job54_sens.py")
 CAP = pickle.load(open("job54_data/sens_capture_sky100.pkl", "rb")); f2, h2 = CAP["f2"], CAP["h2"]

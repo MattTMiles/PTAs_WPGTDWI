@@ -1,6 +1,6 @@
 # JOB 61: PAPER_figures/paper/README.md -- every table and figure file, the function that made it, its configuration.
 import json, os, subprocess
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/")
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 F = [tuple(x) for x in json.load(open("job61_data/files_analysis.json"))]
 SKY = "Job 61 sky configuration (below)"

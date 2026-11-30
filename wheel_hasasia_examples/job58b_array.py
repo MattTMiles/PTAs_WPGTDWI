@@ -24,7 +24,7 @@ import numpy as np
 
 warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT_CSV = "/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv"
+OUT_CSV = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv")
 LOG = os.path.join(HERE, "job58b_logs", "array.log")
 DATA = os.path.join(HERE, "job58b_data")
 GEDM_PY = os.path.join(DATA, "gedm_env", "bin", "python")
@@ -94,7 +94,7 @@ J1017-7156,3500,1200.0,orbital period derivative,PPTA DR2 Table A3,CHECK
 """
 TABLE = {r["psr"]: r for r in csv.DictReader(io.StringIO(TABLE_CSV))}
 
-MPTA_DIR = "/home/mattm/projects/HSYMT_dump/partim_real/tdb"
+MPTA_DIR = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "_dump/partim_real/tdb")
 NG15_DIR = "/home/mattm/projects/NG15/NANOGrav15yr_PulsarTiming_v2.1.0/narrowband/par"
 EPTA_DIR = "/home/mattm/soft/JUG/data/pulsars/epta-dr2/EPTA-DR2/DR2full"
 EPTA_NOISE = "/home/mattm/soft/JUG/data/pulsars/epta-dr2/EPTA-DR2/noisefiles/DR2full"

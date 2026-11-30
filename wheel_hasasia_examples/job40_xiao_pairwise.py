@@ -189,7 +189,7 @@ for _rc in (3.0, 2.5, 2.0, 1.5):
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 40 ADDENDUM T2(x) -- XIAO ET AL. PAIRWISE, AT OUR PHYSICS\n{'='*74}")
 print("  Construction: for a shared source the common source phase CANCELS in the")
 print("  pulsar-pair phase DIFFERENCE, so P_Phi,n(Lp,Lq) ∝")

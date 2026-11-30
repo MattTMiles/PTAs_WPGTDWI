@@ -6,7 +6,7 @@ import os, sys, json, pickle
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 import numpy as np
 import multiprocessing as mp
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, classes, TW
 from job53_common import SIGS
 OUT = {}

@@ -2,7 +2,7 @@
 # corrected machine (random pulsar-term phases), natural skies 100-299 (200 populations), census priors, 45 yr
 import os, sys, csv, json, pickle
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, classes, TW
 OUT = {}; NL = (1, 2, 3, 5, 7, 12, 13, 20, 30, 60, 100, 300, "all")
 new = pickle.load(open("job55_data/run_mainbg.pkl", "rb"))["rec"]; st = pickle.load(open("job55_data/run_statbg.pkl", "rb"))["info"]

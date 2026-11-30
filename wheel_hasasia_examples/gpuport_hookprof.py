@@ -2,7 +2,7 @@
 import os, sys, time, pickle, cProfile, pstats, io
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import gpuport_common as GP
 if __name__ == "__main__":
     GP.preload(); GP.C.J.load(verbose=False); hooks = []

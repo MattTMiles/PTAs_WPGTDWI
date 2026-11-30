@@ -784,7 +784,7 @@ print(f"    -> this is the number the aperture's NOISE null cannot see.")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.stats import beta as _beta
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n  DECOY strict-contract statistics (binomial):")
 for _q,_n,_k in ((20,60,4),(10,30,0),(7,21,0)):
     hi=_beta.ppf(0.95,_k+1,_n-_k) if _n>_k else 1.0

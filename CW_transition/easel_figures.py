@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 INK = "#1a1a2e"; MUT = "#6b7280"
 C_REAL = "#2563eb"; C_FEATH = "#e07b39"; C_GAP = "#c0392b"
 CERT = {"J1713+0747": "#2563eb", "J1909-3744": "#16a34a",

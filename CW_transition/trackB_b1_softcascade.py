@@ -52,14 +52,14 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_b1_core as C
 import trackB_b1 as B1
 import trackB_b1_referendum as REF
 import trackB_b1_ladder as LAD
 import trackB_estimator as TE
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 I_MC, I_FGW = 3, 4
 DEFICIT_TARGET = 9.5          # Tier-C break-even deficit (STEP 2): sigma_mc must improve this much
 

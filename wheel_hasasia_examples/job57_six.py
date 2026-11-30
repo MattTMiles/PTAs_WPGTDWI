@@ -6,10 +6,10 @@ import os, sys, time, pickle
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 VAR = os.environ.get("JOB57_VAR", "main")
-if VAR == "heavy": os.environ["JOB57_HOLO_DIR"] = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/job57_data/holo_heavy"
+if VAR == "heavy": os.environ["JOB57_HOLO_DIR"] = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/job57_data/holo_heavy")
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C
 os.chdir(C.J.BASE); PD = f"job57_data/six_{VAR}"; os.makedirs(PD, exist_ok=True)
 BASE = dict(marg=False, rate=1.0, sens_n=1.0, fine=False, priors="census", cand_bg=300, noskip=True, sea_scale="fixed", sky="holodeck", T=45, arms=[("on", "all", "oracle"), ("off", "all", "oracle")])

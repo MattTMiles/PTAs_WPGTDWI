@@ -1,10 +1,10 @@
 """JOB 46 Part A v2 -- three separate bare plots from prong2_results.npz (no annotations)."""
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-d = np.load("/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz", allow_pickle=True)
+d = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz"), allow_pickle=True)
 n = d["ps_n"]; Nstar = float(d["N_star"]); knee = float(d["knee_N"]); npsr = int(d["ps_n_psr"]); nsky = int(d["ps_n_seeds"])
 BLUE, RED = "#1f5fa8", "#c8102e"
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "legend.frameon": False})
 XL = f"number of CW sources on the sky, N  (array fixed at N_psr = {npsr})"
 def verticals(a):

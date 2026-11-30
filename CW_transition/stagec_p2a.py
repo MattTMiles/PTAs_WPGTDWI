@@ -34,7 +34,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import load_pulsars, build_enterprise_pta
 from discovery.deterministic import make_phase_connected_binary
 from stagec_fisher import (
@@ -44,7 +44,7 @@ from stagec_fisher import (
 
 EQUAL_H = -13.75
 NCW_LIST = [1, 2, 4, 8, 16]
-D4_NPZ = "/home/mattm/projects/HSYMT/CW_transition/stagec_d4_results.npz"
+D4_NPZ = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d4_results.npz")
 
 # Earth-term-only CW delay (pulsarterm=False): 10 positional args, no p_dist
 _EARTH = jax.vmap(make_phase_connected_binary(pulsarterm=False),
@@ -149,7 +149,7 @@ def main():
           f"(>3 {pop_det[3]}, >8 {pop_det[8]}); rangeable(class-i) = {pop_range}")
     print(f"    per-source SNRs: {np.array2string(np.sort(snrs_p)[::-1], precision=1, max_line_width=200)}")
 
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_p2a_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2a_results.npz"),
              ncw=np.array(NCW_LIST),
              det5=np.array([[np.median(det[n][5]), min(det[n][5]), max(det[n][5])] for n in NCW_LIST]),
              det3=np.array([[np.median(det[n][3]), min(det[n][3]), max(det[n][3])] for n in NCW_LIST]),
@@ -177,7 +177,7 @@ def main():
     ax.set_title("Detectability vs Rangeability (116 psr, equal strain, Asimov)")
     ax.legend(fontsize=8); ax.set_xscale("log", base=2); ax.set_xticks(x); ax.set_xticklabels(x)
     fig.tight_layout()
-    fig.savefig("/home/mattm/projects/HSYMT/CW_transition/p2a_detect_vs_range.png", dpi=130)
+    fig.savefig((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/p2a_detect_vs_range.png"), dpi=130)
     print("saved p2a_detect_vs_range.png, stagec_p2a_results.npz")
     return 0
 

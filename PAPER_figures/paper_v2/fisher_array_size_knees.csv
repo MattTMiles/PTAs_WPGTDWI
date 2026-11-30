@@ -1,0 +1,8 @@
+# HEAD 6551949; made by job61b_fisher.py tables; information in kpc^-2; per realisation the median over pulsars, then median and 16th/84th percentile over realisations; R = information / conditional information taken for each pulsar, then the median over pulsars; fixed = other pulsars' distances fixed, full = other pulsars' distances unknown too; zero past the Cholesky breakdown; knee = number of binaries at which the across-realisation median of R crosses 0.5, linear in log N; 16-84% from 1000 bootstrap resamplings of the realisations
+arm,array,n_pulsars,n_realisations,n_binaries_max,n_realisations_fully_factorised,knee_fixed,knee_fixed_p16,knee_fixed_p84,knee_fixed_per_pulsar,knee_full,knee_full_p16,knee_full_p84,knee_full_per_pulsar
+n34,"idealised, 34 pulsars",34,200,293,200,124.6,124.0,125.8,3.6645,116.8,116.0,117.7,3.4345
+n68,"idealised, 68 pulsars",68,200,586,200,252.3,251.2,253.6,3.7101,236.4,235.5,237.0,3.4764
+n135,"idealised, 135 pulsars",135,200,1164,200,507.3,505.6,508.7,3.7576,477.2,475.3,479.2,3.5352
+n270,"idealised, 270 pulsars",270,200,2328,200,1014.3,1011.9,1016.4,3.7568,953.5,950.5,956.2,3.5313
+n540,"idealised, 540 pulsars",540,200,4655,200,2032.0,2029.2,2034.6,3.7629,1911.6,1909.0,1915.6,3.5400
+ipta,"paper array (135 real pulsars, 45 yr)",135,100,6000,0,1880.2,1874.5,1888.2,13.9273,1848.2,1843.3,1857.0,13.6907

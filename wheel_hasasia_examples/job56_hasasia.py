@@ -3,7 +3,7 @@ import os, csv, json, time
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import hasasia.sensitivity as hsen, hasasia.sim as hsim
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 YR = 365.25*86400; t0 = time.time()
 # ---- array: same draws as job54_loc_core.build_all (positions prong2 build_array(116, seed 777); census distances seed 54) ----
 rg = np.random.default_rng(777); ct = []; ph = []

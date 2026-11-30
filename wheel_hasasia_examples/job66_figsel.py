@@ -5,7 +5,7 @@
 # Outcome shares: over every (pulsar, sky) case, 135 pulsars x 200 skies, at each span.
 import os, sys, json, pickle, glob, subprocess
 import numpy as np
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/")
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 F63 = json.load(open("job63_data/fig.json")); IP = int(F63["index"]); NAME = F63["pulsar"]; SPANS = (15, 20, 30, 45); out = dict(pulsar=NAME, index=IP, shares={}, per_sky={})
 rows = []
@@ -22,7 +22,7 @@ for T in SPANS:
     rows.append((T, len(fs), int(n), c[1, 1]/n, c[1, 0]/n, c[0, 1]/n, c[0, 0]/n, *(cm[a, b]/max(cm.sum(), 1) for a, b in ((1, 1), (1, 0), (0, 1), (0, 0)))))
 m20 = out["per_sky"][20]; sk = sorted(int(k) for k in m20); pick = next(j for j in sk if m20[str(j)][0] and not m20[str(j)][1]); skipped = [j for j in sk if j < pick]
 out.update(sky=pick, skipped=skipped, n_skipped=len(skipped), skipped_outcomes_20yr={str(j): m20[str(j)] for j in skipped}, outcome_of_picked_sky={T: out["per_sky"][T].get(str(pick)) for T in SPANS})
-json.dump(out, open("job66_data/figsel_ng.json", "w"), indent=1)
+json.dump(out, open("job66_data/figsel_ng"+__import__("os").environ.get("JOB66_SFX", "")+".json", "w"), indent=1)
 with open(PF+"fig1_outcome_shares.csv", "w") as f:
     f.write(f"# Job 66 Part 6.1: share of (pulsar, sky) cases with each outcome of the fit with the twelve loudest binaries known, full pulsar-term template, timing x1 (100 ns per 14 d), antenna patterns on, 135 real pulsars, holodeck skies with gsmf_phi0_log10 = -2.18 (amplitude 2.43e-15 at 1/yr; job66_holo_gen.py)\n")
     f.write(f"# clean = known binaries + timing noise only (time delay on); realistic = the full sky; right = tallest posterior peak within 0.25 pc of the truth.  Made by job66_figsel.py from job66_run.py (JOB61_VAR=ng JOB61_KIND=clean).  HEAD {HEAD}\n")

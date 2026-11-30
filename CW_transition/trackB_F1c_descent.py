@@ -16,12 +16,12 @@ import jax
 jax.config.update("jax_enable_x64", True)
 jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_cache")
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 import trackB_p2_pipeline as PP
 from trackB_L0_float import compact_configs
 from trackB_p1_map import ang_deg
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 
 
 def loud_registration_offsets(src, src_t, scale, n_loud):

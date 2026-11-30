@@ -9,7 +9,7 @@
 import os, sys, json, time, hashlib, traceback
 os.environ.setdefault("MPLBACKEND", "Agg")
 
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 SCRATCH = os.environ.get(
     "JOB45_SCRATCH",
     "/tmp/claude-1005/-home-mattm-soft/986e71f8-eff1-4a6d-b07f-676b52e4ab76/scratchpad")

@@ -1,7 +1,7 @@
 # Compare joint parts record by record:   python gpuport_compare.py A B      (A, B: two .pkl files, or two directories of joint_XXX.pkl)
 import os, sys, glob, pickle
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import gpuport_common as GP
 if __name__ == "__main__":

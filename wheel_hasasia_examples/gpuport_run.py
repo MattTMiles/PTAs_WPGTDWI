@@ -17,12 +17,12 @@ VARS = {"main": dict(sky="holodeck"), "legacy": dict(sky="holodeck", sea_scale="
         "s07": dict(sky="holodeck", dir="job57_data/holo_s07"), "s14": dict(sky="holodeck", dir="job57_data/holo_s14"),
         "raw": dict(sky="holodeck", ul="raw"), "heavy": dict(sky="holodeck", dir="job57_data/holo_heavy"), "nat": dict(sky="natural"), "natr": dict(sky="natural", nat_scale=True)}
 V = dict(VARS[VAR])
-if "dir" in V: os.environ["JOB57_HOLO_DIR"] = os.path.abspath(os.path.join("/home/mattm/projects/HSYMT/wheel_hasasia_examples", V.pop("dir")))
+if "dir" in V: os.environ["JOB57_HOLO_DIR"] = os.path.abspath(os.path.join((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"), V.pop("dir")))
 if "ul" in V: os.environ["JOB56_HOLO_UL"] = V.pop("ul")
 NATR = V.pop("nat_scale", False)
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import gpuport_common as GP
 C = GP.C; H = GP.H
 os.chdir(C.J.BASE)

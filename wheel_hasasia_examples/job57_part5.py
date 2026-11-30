@@ -1,9 +1,9 @@
 # JOB 57 Part 5: does the answer depend on the population?  (40 skies each; N = 12 and the detectable set; 45 and 15 yr)
 import os, sys, pickle, json, csv
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = {}; rows = []
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = {}; rows = []
 def ld(tag):
     f = f"job57_data/run_joint_{tag}.pkl"; return pickle.load(open(f, "rb"))["rec"] if os.path.exists(f) else None
 V = (("main", "standard holodeck (same 40 skies)", "T"), ("s07", "holodeck, strain x 0.7 (counts x 0.49)", "S"), ("s14", "holodeck, strain x 1.4 (counts x 1.96)", "S"),

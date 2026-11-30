@@ -3,9 +3,9 @@
 #   writes PAPER_figures/paper_v2/job67_spectrum_covariance.csv, job67_common_earth.csv, job67_population_spectrum.csv, job67_assumed_variance.csv
 #   and job67_data/tables_b.md.  A span whose parts are incomplete is left out and named.
 import os, sys, csv, glob, pickle, numpy as np
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/"; os.chdir(BASE); sys.path.insert(0, BASE)
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/"); os.chdir(BASE); sys.path.insert(0, BASE)
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; MD = []; NSKY = 20
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper_v2/"); MD = []; NSKY = 20
 SETS = [("det", "Detectable"), (12, "Twelve loudest")]
 FA = [("d66", "", "Per bin (paper run)"), ("timec", "", "Residuals, exact covariance (Job 67 'correlations kept')"), ("sm1", "_A", "1. Covariance from this pulsar's own smooth spectrum"),
       ("sm2", "_A", "2. Covariance from the population-mean spectrum"), ("sm3", "_A", "3. Covariance from one 13/3 power law + white noise"),

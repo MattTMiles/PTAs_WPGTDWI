@@ -3,9 +3,9 @@ import os, sys, json, pickle, glob
 os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = {}; TW = 0.25
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = {}; TW = 0.25
 def ld(tag, kind="joint"):
     f = f"job57_data/run_{kind}_{tag}.pkl"; return pickle.load(open(f, "rb")) if os.path.exists(f) else None
 q3 = lambda x: "%.2g (%.2g-%.2g)" % (np.median(x), np.percentile(x, 10), np.percentile(x, 90))

@@ -4,9 +4,9 @@ import os, sys, csv, json, glob, pickle, subprocess
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"; HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/"); HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 FIG = json.load(open("job63_data/fig.json")); IP = FIG["index"]; JS = FIG["sky"]; SPANS = (15, 20, 30, 45); NBH = 60; ed = np.geomspace(1e-5, 1, NBH+1); OUT = {}; rows = []; MD = {}
 VL = ("all binaries (Earth-term frequency <= 100 nHz)", "Earth-term frequency <= 33 nHz"); TL = ("earth", "pulsar"); f3 = lambda a: f"{a[0]:.3f} [{a[1]:.3f}, {a[2]:.3f}]"
 fig, ax = plt.subplots(1, 4, figsize=(18, 4.2)); orow = []

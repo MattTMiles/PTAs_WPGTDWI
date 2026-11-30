@@ -20,7 +20,7 @@ EPS = np.deg2rad(23.4392911)
 CAD_PER_YR = 365.25/14.0
 
 rows = []
-for ln in open("/home/mattm/projects/HSYMT/CW_transition/best_distances.txt"):
+for ln in open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/best_distances.txt")):
     if ln.startswith("#") or not ln.strip():
         continue
     p = ln.split()

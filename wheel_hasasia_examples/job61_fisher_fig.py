@@ -7,7 +7,7 @@ import os, sys, csv, json, subprocess, shutil
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/"; D = BASE+"job61_data/fisher/"; PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = PF+"paper/"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/"); D = BASE+"job61_data/fisher/"; PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = PF+"paper/"
 os.makedirs(OUT, exist_ok=True); HEAD = subprocess.check_output(["git", "-C", BASE, "rev-parse", "--short", "HEAD"]).decode().strip()
 rng = np.random.default_rng(6108); SIZES = [30, 58, 116, 232, 464]; RES = {}
 

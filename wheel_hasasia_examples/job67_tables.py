@@ -1,9 +1,9 @@
 # JOB 67 -- tables.  python job67_tables.py   reads job67_data/parts_<T>/joint_XXX.pkl (+ Job 66's parts for the identity check);
 # writes PAPER_figures/paper_v2/job67_*.csv and job67_data/tables.md
 import os, sys, csv, glob, pickle, numpy as np
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/"; os.chdir(BASE); sys.path.insert(0, BASE)
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/"); os.chdir(BASE); sys.path.insert(0, BASE)
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; TW = 0.25; MD = []
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper_v2/"); TW = 0.25; MD = []
 FT = [("d66", "Per bin (paper run)"), ("time", "From residuals, bins independent"), ("timeb", "From residuals, bins independent, paper run's variance"), ("timec", "From residuals, correlations between bins kept"),
       ("tm", "Timing model removed, bins independent"), ("tmc", "Timing model removed, correlations kept"), ("neg", "Per bin + negative-frequency term"), ("wt", "Per bin + leakage weighted at the bin's frequency")]
 SETS = [("det", "Detectable"), (12, "Twelve loudest")]

@@ -1,7 +1,7 @@
 # JOB 56 Part B2: append machine quantities to talk_data/holodeck_compare.csv (idempotent).  python job56_holo_csv_b2.py
 import os, pickle, json
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 fn = "talk_data/holodeck_compare.csv"
 keep = [l for l in open(fn) if "machine_" not in l]
 rows = []

@@ -51,11 +51,11 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 from trackB_p1_map import batched_scan, ang_deg
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 CENSUS = ["J0711-6830", "J1713+0747", "J1909-3744"]
 CEILING = TE.CEILING
 KTOP = 3                              # top-K fringes per pulsar in the soft M-step mixture

@@ -14,7 +14,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_cache")
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 import trackB_p2_pipeline as PP
 from trackB_L0_float import compact_configs
@@ -48,7 +48,7 @@ def main():
     ok = dsrc.max() < 1e-6 and dq < 1e-3
     print(f"\n  [F1a GATE] {'PASS' if ok else 'CHECK'}: compaction {'exact to' if ok else 'differs by'} "
           f"|dQ|={dq:.2e}, max|dsrc|={dsrc.max():.2e} ({time.time()-t0:.0f}s)", flush=True)
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/trackB_F1a_gate.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/trackB_F1a_gate.npz"),
              q_full=q_full, q_cmp=q_cmp, dq=dq, dsrc=dsrc, nz=nz, nanch=nanch)
     return 0
 

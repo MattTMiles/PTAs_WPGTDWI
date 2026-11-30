@@ -4,7 +4,7 @@ os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FixedFormatter, NullLocator
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 d = np.load("job56_data/holo_b1_stats.npz"); FC45 = d["FC45"]; BAND = d["BAND"]; YR_S = 365.25*86400.0
 COL = {"handbuilt": "#2a78d6", "holodeck_raw": "#eb6834", "holodeck_ulcut": "#1baf7a"}
 LAB = {"handbuilt": "hand-built natural skies (seeds 5100-5139)", "holodeck_raw": "holodeck, all sources", "holodeck_ulcut": "holodeck, sources above CW limit removed"}

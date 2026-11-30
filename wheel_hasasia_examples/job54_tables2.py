@@ -3,7 +3,7 @@
 import os, sys, csv, json, pickle, shutil
 import numpy as np
 from scipy.special import erf
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, classes, TW
 N4 = (7, 12, 30, "all"); SIGS = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0); OUT = {}
 new = pickle.load(open("job54_data/run_sigr.pkl", "rb"))["rec"]; old = pickle.load(open("job53_data/run_sig_nat.pkl", "rb"))["rec"]; o53 = pickle.load(open("job53_data/run_main_nat.pkl", "rb"))["rec"]

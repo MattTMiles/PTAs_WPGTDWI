@@ -2,7 +2,7 @@
 import os
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ.setdefault(_v, "3")
 import numpy as np, hasasia.sensitivity as hsen, hasasia.sim as hsim
-YR = 365.25*86400; T = 45.0; f1 = 1/(T*YR); A = float(np.load("/home/mattm/projects/HSYMT/wheel_hasasia_examples/job56_data/fitA_sky100.npy"))
+YR = 365.25*86400; T = 45.0; f1 = 1/(T*YR); A = float(np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/job56_data/fitA_sky100.npy")))
 rg = np.random.default_rng(777); c = rg.uniform(-1, 1); p = rg.uniform(0, 2*np.pi)
 ev = np.geomspace(f1, 1e-7, 400); kmax = int(np.floor(1e-7/f1))
 grids = {"0.1/T step 0.1/T": f1*np.arange(1, 10*kmax+1)/10.0, "0.02/T step 0.02/T": f1*np.arange(1, 50*kmax+1)/50.0, "0.5/T step 0.1/T": f1*np.arange(5, 10*kmax+1)/10.0,

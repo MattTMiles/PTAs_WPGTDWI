@@ -40,11 +40,11 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 import stagec_anchor_a2 as A2
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 CENSUS = ["J0711-6830", "J1713+0747", "J1909-3744"]   # the 3 census-ceiling pulsars
 
 # fixed chunk of flat (trial,pulsar,fringe) points -> ONE compiled fisher_logL_batched

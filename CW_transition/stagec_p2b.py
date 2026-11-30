@@ -30,7 +30,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import load_pulsars
 from discovery.deterministic import make_phase_connected_binary
 
@@ -135,7 +135,7 @@ def main():
         print(f"    SNR={snr:<4d} -> required df/f = {dff:.2e}")
     print("  astrophysical df/f magnitude over kyr lags: OPEN (handoff).\n")
 
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_p2b_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2b_results.npz"),
              names=np.array(names), A_CW=A_CW, sig_res=sig_res,
              sigma_phi=sigma_phi, snr_pterm=snr_pterm)
 
@@ -171,7 +171,7 @@ def main():
     ax2.set_ylabel("# pulsars (of 116)")
     ax2.set_title(f"Item 2: per-pulsar pulsar-term phase uncertainty (h={H_REF})")
     fig.tight_layout()
-    fig.savefig("/home/mattm/projects/HSYMT/CW_transition/p2b_coherence_grounding.png", dpi=130)
+    fig.savefig((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/p2b_coherence_grounding.png"), dpi=130)
     print("saved p2b_coherence_grounding.png, stagec_p2b_results.npz")
 
     print("=== VERDICT (corrected) ===")

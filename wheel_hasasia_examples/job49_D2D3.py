@@ -12,7 +12,7 @@
 #       unchanged (labelled).  Alias scores are data-independent -> shared.
 import os, sys, json, time, pickle
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job49_common as J
 
 BASE = J.BASE

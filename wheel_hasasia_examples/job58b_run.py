@@ -8,7 +8,7 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import gpuport_common as GP, job58b_common as B
 C = GP.C; os.chdir(C.J.BASE)
 NOISE = os.environ.get("JOB58B_NOISE", "own"); NPSR = int(os.environ.get("JOB58B_NPSR", "0"))

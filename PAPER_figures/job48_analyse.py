@@ -7,8 +7,8 @@ import os, json, csv, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-D = "/home/mattm/projects/HSYMT/PAPER_figures/job48_data"
-OUTF = "/home/mattm/projects/HSYMT/PAPER_figures"
+D = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job48_data")
+OUTF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures")
 rng = np.random.default_rng(4848)
 
 def load(name):

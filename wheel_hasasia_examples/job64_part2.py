@@ -10,7 +10,7 @@ os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import multiprocessing as mp
 import numpy as np
 from scipy.special import erf
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD)
 import gpuport_common as GP, job58b_common as B, job61_common as M
 from job64_run import stat_of
 C = GP.C; os.chdir(C.J.BASE); TW = 0.25

@@ -18,9 +18,9 @@ import os, sys, time, pickle
 os.environ["XLA_PYTHON_CLIENT_PREALLOCATE"] = "false"
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 VARN = os.environ.get("JOB61_VAR", "main")
-_V = {"main": {}, "s07": dict(dir="job57_data/holo_s07"), "s14": dict(dir="job57_data/holo_s14"), "raw": dict(ul="raw"), "heavy": dict(dir="job57_data/holo_heavy"), "a24": dict(dir="job66_data/holo_a24"), "ng": dict(dir="job66_data/holo_ng15"), "ngraw": dict(dir="job66_data/holo_ng15", ul="raw"), "ngheavy": dict(dir="job66_data/holo_ng15_heavy")}[VARN]
+_V = {"main": {}, "s07": dict(dir="job57_data/holo_s07"), "s14": dict(dir="job57_data/holo_s14"), "raw": dict(ul="raw"), "heavy": dict(dir=__import__("os").environ.get("JOB66_HEAVY_DIR", "job57_data/holo_heavy")), "a24": dict(dir="job66_data/holo_a24"), "ng": dict(dir=__import__("os").environ.get("JOB66_NG_DIR", "job66_data/holo_ng15")), "ngraw": dict(dir=__import__("os").environ.get("JOB66_NG_DIR", "job66_data/holo_ng15"), ul="raw"), "ngheavy": dict(dir="job66_data/holo_ng15_heavy")}[VARN]
 if "dir" in _V: os.environ["JOB57_HOLO_DIR"] = os.path.join(WD, _V["dir"])
 if "ul" in _V: os.environ["JOB56_HOLO_UL"] = _V["ul"]
 import multiprocessing as mp

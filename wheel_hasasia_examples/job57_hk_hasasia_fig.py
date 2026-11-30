@@ -4,8 +4,8 @@ import os, sys, csv
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"; NK = (0, 10, 20, 40, 80, 116)
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); NK = (0, 10, 20, 40, 80, 116)
 NEW = sys.argv[1]
 for f in ("job57_sensitivity_hasasia.csv", "job57_sensitivity_hasasia.png", "job57_sensitivity_hasasia_fig.csv"):
     assert not os.path.exists(OUT+f), f"refusing to overwrite {f}"

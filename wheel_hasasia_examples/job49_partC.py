@@ -16,7 +16,7 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")
 os.chdir(BASE)
 L43 = open("job43c_rebooking.py").read().splitlines()
 L47 = open("job47c_heatmap.py").read().splitlines()

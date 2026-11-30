@@ -5,13 +5,13 @@ import os
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import csv, hashlib, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-NPZ = "/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz"
+NPZ = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz")
 d = np.load(NPZ, allow_pickle=True)
 print("npz sha1", hashlib.sha1(open(NPZ, "rb").read()).hexdigest(), "; matplotlib", matplotlib.__version__)
 n = d["ps_n"]; Nstar = float(d["N_star"]); knee = float(d["knee_N"]); npsr = int(d["ps_n_psr"]); nsky = int(d["ps_n_seeds"])
 assert np.array_equal(d["ps_n"], d["tot_n"])
 BLUE, RED = "#1f5fa8", "#c8102e"
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 for f in ("job57_fisher_fixed_per_source_strain", "job57_fisher_fixed_total_power", "job57_fisher_surviving_fraction"):
     for e in (".png", ".csv"): assert not os.path.exists(OUT+f+e), f"refusing to overwrite {f+e}"
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "legend.frameon": False})

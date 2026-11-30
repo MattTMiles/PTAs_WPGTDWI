@@ -30,7 +30,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (
     load_pulsars, build_enterprise_pta, generate_injection_params, simulate,
     build_fast_scan_likelihood, compute_mode_spacing,
@@ -116,7 +116,7 @@ def run():
     for ncw, o, c in rows:
         r = c / o if o != 0 else np.nan
         print(f"{ncw:>4d} {o:>12.2f} {c:>12.2f} {r:>16.3f}")
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_nb05_recheck.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_nb05_recheck.npz"),
              ncw=np.array([r[0] for r in rows]),
              orig=np.array([r[1] for r in rows]),
              corr=np.array([r[2] for r in rows]))

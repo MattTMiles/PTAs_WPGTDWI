@@ -41,7 +41,7 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (load_pulsars, build_enterprise_pta, compute_mode_spacing,
                         _enterprise_to_disco_params, generate_injection_params)
 from stagec_fisher import (build_fisher_amortised, make_geometry_injection,
@@ -50,7 +50,7 @@ from stagec_fisher import (build_fisher_amortised, make_geometry_injection,
 import stagec_anchor_a2 as A2
 from discovery.deterministic import make_phase_connected_binary
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 
 
 class EarthDelay:

@@ -1,7 +1,7 @@
 # ================= JOB 51 -- analysis: Part 2, 3, 4 tables ================================
 import os, sys, json, pickle
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 OUT = {}
 ld = lambda n: pickle.load(open(f"job51_data/run_{n}.pkl", "rb"))
 ld50 = lambda n: pickle.load(open(f"job50_data/run_{n}.pkl", "rb"))

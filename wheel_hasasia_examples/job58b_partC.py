@@ -12,10 +12,10 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac
 import job58b_common as B
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = {}; SK = range(100, 140); NS_ = (60, 120, 240, 480); TOOTH = 9.7156e-9/1e-8; SEED0 = 8000
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = {}; SK = range(100, 140); NS_ = (60, 120, 240, 480); TOOTH = 9.7156e-9/1e-8; SEED0 = 8000
 f3 = lambda t: f"{t[0]:.3f} [{t[1]:.3f}, {t[2]:.3f}]"
 
 

@@ -29,7 +29,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 from prong2_transition import antenna, KPC_OVER_C, build_array
 
 
@@ -129,7 +129,7 @@ def f0(argv):
               f"rel d|C_01|={d_cross:.2e}  |C_01|={np.abs(cur[0,1]):.4e}")
 
     # save a small record
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/trackA_f0.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/trackA_f0.npz"),
              p_hats=np.asarray(p_hats), L=np.asarray(L))
     print("\n[F0] saved trackA_f0.npz")
     return 0

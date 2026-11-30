@@ -2,7 +2,7 @@
 import os, sys, time, pickle
 import multiprocessing as mp
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C
 os.chdir(C.J.BASE); os.makedirs("job50_data", exist_ok=True)
 SUF = "" if C.MASS == "z" else "_" + C.MASS      # JOB50_MASS=src -> run_*_src.pkl

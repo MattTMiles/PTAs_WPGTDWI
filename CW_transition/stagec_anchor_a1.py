@@ -18,7 +18,7 @@ Run:  jug-gpu python stagec_anchor_a1.py
 import os, glob, importlib.util
 import numpy as np
 
-REPO = "/home/mattm/projects/HSYMT"
+REPO = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT"))
 CWT = REPO + "/CW_transition"
 GET_DIST = "/home/mattm/soft/scripts/MISC/get_distance.py"
 PAR_DIRS = [

@@ -1,7 +1,7 @@
 """JOB 58b Part D ordering (iii): how many pulsars have sigma_d < lambda / (1 - cos xi), over source positions.
 CPU, numpy only.  20000 isotropic source positions (rng 58700) + the 8 run sources (rng 58500, as job58b_tjp_run.sources)."""
 import csv, json, numpy as np
-CSV = "/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv"
+CSV = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv")
 LAM = 299792458.0 / 1e-8 / 3.0856775814913673e16
 R = list(csv.DictReader(open(CSV)))
 ra = np.radians([float(r["ra_deg"]) for r in R]); dec = np.radians([float(r["dec_deg"]) for r in R])

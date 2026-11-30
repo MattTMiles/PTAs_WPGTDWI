@@ -8,9 +8,9 @@ import multiprocessing as mp
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.special import i0e, i1e, erf
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, TW
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/"; OUT = {}
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/"); OUT = {}
 SPANS = [T for T in (45, 30, 20, 15) if os.path.exists(f"job57_data/run_joint_main_T{T}.pkl")]
 R = {T: pickle.load(open(f"job57_data/run_joint_main_T{T}.pkl", "rb"))["rec"] for T in SPANS}
 S = {T: pickle.load(open(f"job57_data/run_stat_main_T{T}.pkl", "rb"))["info"] for T in SPANS}

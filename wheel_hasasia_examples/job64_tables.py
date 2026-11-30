@@ -4,9 +4,9 @@ import os, sys, csv, json, pickle, subprocess
 os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 from scipy.special import erf
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); sys.path.insert(0, WD)
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"; SK = range(100, 300); SPANS = (45, 20); SETS = (("det", "detectable set"), ("12", "twelve loudest")); TW = 0.25
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/"); SK = range(100, 300); SPANS = (45, 20); SETS = (("det", "detectable set"), ("12", "twelve loudest")); TW = 0.25
 HEAD = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip(); OUT = {}; MD = {}
 TSUN = 4.925491e-6
 mc_of = lambda tc, f: (256.0*tc/5.0)**(-0.6)*(np.pi*f)**(-1.6)/TSUN       # observer-frame chirp mass [Msun] from the chirp time the machine uses

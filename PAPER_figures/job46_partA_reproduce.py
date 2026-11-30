@@ -1,11 +1,11 @@
 """JOB 46 Part A.0 -- reproduce the booked prong-2 numbers at N = 1, 100, 398(~410), 1000.
 Same seeds, same array, same machinery (prong2_transition.run_sweep), 30 sky realisations."""
 import sys, time, numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import prong2_transition as P
 import jax.numpy as jnp
 
-d = np.load("/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz", allow_pickle=True)
+d = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz"), allow_pickle=True)
 print("=== BOOKED CONFIG (prong2_results.npz) ===")
 print(f"N_psr={int(d['ps_n_psr'])}  T={float(d['ps_T'])/P.YR:.1f} yr  cadence={float(d['ps_cadence_days'])} d  "
       f"sigma_white={float(d['ps_sigma'])*1e9:.0f} ns  band={d['ps_f_band']*1e9} nHz  "

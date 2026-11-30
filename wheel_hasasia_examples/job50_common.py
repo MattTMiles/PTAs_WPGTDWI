@@ -29,7 +29,7 @@ import os, sys, time
 import numpy as np
 import scipy.fft as sfft
 from scipy.interpolate import CubicSpline
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job49_common as J
 NS = J.NS
 TSUN = 4.925490947e-6; MSUN = 1.989e30

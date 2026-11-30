@@ -1,7 +1,7 @@
 # JOB 67 step 5 -- signals off: fresh white series at the 14-day cadence through the exact transform; variance per bin against the fit's.
 #   python job67_noise.py       (CPU, a few seconds).  Writes PAPER_figures/paper_v2/job67_noise_check.csv
 import csv, numpy as np
-YR = 3.15576e7; PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; ND = 2700; rows = []; rng = np.random.default_rng(6705)
+YR = 3.15576e7; PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper_v2/"); ND = 2700; rows = []; rng = np.random.default_rng(6705)
 for T in (20, 45):
     Ts = T*YR; nb = int(3.3e-8*Ts)+1; nt = int(round(Ts/(14*86400.0))); dt = Ts/nt; t = (np.arange(nt)-(nt-1)/2.0)*dt; fb = np.arange(1, nb+1)/Ts; cb = 2*np.pi*fb*np.sqrt(fb*Ts)
     sig0 = 100e-9; sig = sig0*np.sqrt(nt/(T*365.25/14.0)); Nb = 16*np.pi**2*sig0**2*Ts*fb**3/(T*365.25/14.0)          # job54_common.py:35 written out

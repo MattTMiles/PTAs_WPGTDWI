@@ -12,7 +12,7 @@ import os, sys, json, time, csv
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np, scipy.fft as sfft, multiprocessing as mp
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 C_PC_S = 9.715611890180196e-09; TW = 0.25
 XS = np.geomspace(0.1, 300.0, 20); _lg = np.linspace(np.log(0.02/0.98), np.log(0.98/0.02), 20); BS = 1.0/(1.0+np.exp(-_lg))
 NSL = (2, 4, 8, 12, 20, 30); NREAL = 2000; NW = int(os.environ.get("JOB58_NW", "4"))

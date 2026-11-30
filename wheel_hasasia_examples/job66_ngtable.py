@@ -6,10 +6,10 @@
 #         on the old skies it was stored only for the twelve loudest and the detectable set.
 import os, sys, glob, pickle, json, subprocess
 import numpy as np
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/")
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 SETS = ("det", 1, 3, 7, 12, 30, 100); LAB = {"det": "Detectable (SNR >= 3)"}; lab = lambda s: LAB.get(s, f"{s} loudest"); rg = np.random.default_rng(66)
-AMP = {k: json.load(open(f"job66_data/amp_{k}.json")) for k in ("main", "ng15") if os.path.exists(f"job66_data/amp_{k}.json")}
+AMP = {k: json.load(open(f"job66_data/amp_{k}{__import__("os").environ.get('JOB66_SFX', '')}.json")) for k in ("main", "ng15") if os.path.exists(f"job66_data/amp_{k}{__import__("os").environ.get('JOB66_SFX', '')}.json")}
 
 
 def row(tag, T, s):

@@ -15,7 +15,7 @@ from scipy.special import i0e, i1e
 os.environ.setdefault("MPLBACKEND", "Agg")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C
 NS = C.J.load(verbose=False); os.chdir(C.J.BASE)
 OUT = {}
@@ -52,10 +52,10 @@ for a, tc, ttl in ((ax[0], tc_nb, "notebook masses (source frame; 232/44 convent
           f" median of top 20 {np.median(top):.3f}; with share > 0.1: {(b[inb] > 0.1).sum()}, > 0.01: {(b[inb] > 0.01).sum()}")
 ax[0].set_ylabel("true share: pulsar-term power / all GW power in its 1/T bin\n(Earth + pulsar terms of every source + sea, this pulsar)")
 plt.tight_layout()
-plt.savefig("/home/mattm/projects/HSYMT/PAPER_figures/job50_share_vs_frequency_two_term.png", dpi=150); plt.close()
+plt.savefig((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job50_share_vs_frequency_two_term.png"), dpi=150); plt.close()
 print("wrote PAPER_figures/job50_share_vs_frequency_two_term.png (frozen sky, pulsar 41, L = %.0f pc)" % L[41])
 # ---------------- F2 -------------------------------------------------------------------
-d = np.load("/home/mattm/projects/HSYMT/CW_transition/stagec_p2b_results.npz")
+d = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2b_results.npz"))
 A_CW, sig_res = d["A_CW"], d["sig_res"]
 rho = np.sqrt(2.0)*A_CW/sig_res; sphi = 1.0/rho
 g = rho**2/2                                   # A^2 / total noise power

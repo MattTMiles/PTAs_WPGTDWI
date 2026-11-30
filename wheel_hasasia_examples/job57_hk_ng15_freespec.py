@@ -2,7 +2,7 @@
 density.npy holds the NATURAL LOG of the pdf of log10(rho / s) per frequency bin (exp integrates to 1 on the grid);
 rho is the rms timing residual per frequency bin, in seconds.  h_c(f) = sqrt(12 pi^2 f^3 T) * rho,  T = 1/f_1."""
 import os, json, numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 OUTJ = "job57_data/ng15_freespec_hc.json"; assert not os.path.exists(OUTJ)
 YR = 365.25*86400; FYR = 1/YR; A0 = 2.4e-15; EDGE = 0.5   # dex above the lower grid edge used to test for pile-up
 Q = (0.16, 0.5, 0.84, 0.95)

@@ -6,10 +6,10 @@ os.environ["MPLBACKEND"] = "Agg"
 import multiprocessing as mp
 import numpy as np
 from scipy.special import erf
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; os.chdir(WD); sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); os.chdir(WD); sys.path.insert(0, WD)
 from job53_lib import frac
 import job66_analysis as A
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper_v2/"); HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 N61 = json.load(open("job61_data/job61.json")); N66 = json.load(open("job66_data/job66.json")); OUT = {}; MD = {}; FILES = []; TW = 0.25
 SETS = ["det", "det5", 1, 3, 7, 12, 30, 100, "all"]; lab = A.lab; f3 = lambda t: f"{t[0]:.3f} [{t[1]:.3f}, {t[2]:.3f}]"; pa = lambda s, w: np.maximum(1.0-erf(w/(np.sqrt(2)*np.asarray(s, float)))/erf(3/np.sqrt(2)), 0.0)
 

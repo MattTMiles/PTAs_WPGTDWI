@@ -12,11 +12,11 @@ os.environ["XLA_PYTHON_CLIENT_PREALLOCATE"] = "false"
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD); os.chdir(WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD); os.chdir(WD)
 # Job 66 (new skies): JOB62_POP=ng  ->  skies job66_data/holo_ng15, ranking from job66_data/parts_ng_45, parts job66_data/stack62_ng, CSVs in PAPER_figures/paper_v2/ (nothing of Job 62 is touched)
 NG = os.environ.get("JOB62_POP") == "ng"
-if NG: os.environ["JOB57_HOLO_DIR"] = WD+"/job66_data/holo_ng15"
-PD = "job66_data/stack62_ng" if NG else "job62_data/parts"; PF = "/home/mattm/projects/HSYMT/PAPER_figures/"+("paper_v2/" if NG else "paper/"); TOPD = "job66_data/parts_ng_45" if NG else "job61_data/parts_main_45"; OD62 = "job66_data/an_ng/" if NG else "job62_data/"
+if NG: os.environ["JOB57_HOLO_DIR"] = WD+"/"+__import__("os").environ.get("JOB66_NG_DIR", "job66_data/holo_ng15")
+PD = "job66_data/stack62_ng" if NG else "job62_data/parts"; PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")+(__import__("os").environ.get("HSYMT_PAPER", "paper_v2")+"/" if NG else "paper/"); TOPD = "job66_data/parts_ng_45" if NG else "job61_data/parts_main_45"; OD62 = "job66_data/an_ng"+__import__("os").environ.get("JOB66_SFX", "")+"/" if NG else "job62_data/"
 NB2 = 40; NBC = 20; THR = np.geomspace(1e-3, 1.0, 60)
 # fine histograms for the conditional quantiles: (name, transform, lo, hi, bins)
 QS = (("sP", np.log10, -10.0, 0.0, 1000), ("fr", lambda x: x, 0.0, 1.05, 1050), ("pr", np.log10, -4.0, 0.2, 840), ("fE", np.log10, -0.3, 2.0, 920), ("mz", np.log10, 6.0, 11.5, 1100))

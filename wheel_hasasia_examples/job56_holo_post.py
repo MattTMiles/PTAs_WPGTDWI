@@ -1,7 +1,7 @@
 # JOB 56 Part B2 post: python job56_holo_post.py TAG   (TAG = cut_T45, raw_T45, cut_T15)  -> job56_data/holo_b2_TAG.json
 import os, sys, json, pickle, glob
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, TW
 TAG = sys.argv[1]; PD = f"job56_data/holo_parts_{TAG}"
 rec = []; st = []; nj = 0

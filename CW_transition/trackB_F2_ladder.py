@@ -18,9 +18,9 @@ import sys
 import numpy as np
 import jax
 jax.config.update("jax_enable_x64", True)
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 C_KPC_S = 1.0293e11   # speed of light in kpc/s  (c = 9.716e-12 kpc/s^-1 -> 1/c below); use SI-ish
 
 

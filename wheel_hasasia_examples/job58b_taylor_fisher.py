@@ -25,7 +25,7 @@ NSRC = 12
 
 def load_array():
     import csv
-    R = list(csv.DictReader(open("/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv")))
+    R = list(csv.DictReader(open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv"))))
     fl = lambda r, k: float(r[k]) if r[k] not in ("", None) else np.nan
     tres = np.array([fl(r, "white_rms_us") for r in R]); nt = np.array([fl(r, "n_toa") for r in R]); ts = np.array([fl(r, "tspan_yr") for r in R])
     s14 = tres / np.sqrt(nt * 14.0 / (ts * 365.25)); s14 = np.where(np.isfinite(s14), s14, np.nanmedian(s14))   # = job58b_common.load_array("own")

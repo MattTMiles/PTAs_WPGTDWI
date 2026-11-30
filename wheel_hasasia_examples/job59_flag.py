@@ -5,9 +5,9 @@
 # multiplied by sqrt(CHI2R) (same formula as job58b_array.px_dist).  Nothing is changed in dist_pc or sigma_d_pc.
 import csv, os, sys
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 import job58b_array as A
-CSV = "/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv"
+CSV = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv")
 R = list(csv.DictReader(open(CSV))); cols = [c for c in R[0].keys() if c not in ("par_chi2r", "par_chi2r_gt2")]
 for r in R:
     r["par_chi2r"] = ""; r["par_chi2r_gt2"] = "0"
@@ -34,5 +34,5 @@ for r in order[:30]:
     newrank = 1+sum(float(x["sigma_d_pc"]) < new for x in R if x["psr"] != r["psr"])
     out.append([r["psr"], rank[r["psr"]], r["rule"], f"{c:.2f}", r["sigma_d_pc"], f"{s2:.2f}" if s2 is not None else "", f"{new:.2f}", newrank, note])
     print("   " + " | ".join(str(x) for x in out[-1]))
-with open("/home/mattm/projects/HSYMT/PAPER_figures/job59_flagged_pars.csv", "w", newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job59_flagged_pars.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["psr", "rank_by_sigma_d", "rule", "par_chi2r", "sigma_d_pc_used", "par_sigma_d_pc_if_px_err_times_sqrt_chi2r", "sigma_d_pc_if_inflated", "rank_if_inflated", "note"]); w.writerows(out)

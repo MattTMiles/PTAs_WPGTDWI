@@ -3,7 +3,7 @@
 import os, sys, pickle
 os.environ.setdefault("MPLBACKEND", "Agg"); os.environ.pop("DISPLAY", None)
 import numpy as np
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C, job52_common as H, job52_run as R
 os.chdir(C.J.BASE); C.J.load(verbose=False)
 SK = [100, 101, 102, 103]

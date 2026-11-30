@@ -43,14 +43,14 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import load_pulsars, build_enterprise_pta, compute_mode_spacing, _enterprise_to_disco_params
 from stagec_fisher import (build_fisher_amortised, make_geometry_injection,
                            sigma_L_from_hessian, N_COMPONENTS, LOG10_EQUAD,
                            CW_PARAM_BASE, KPC_TO_PC)
 from stagec_d4 import assemble_hessian
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 EQUAL_H = -13.75
 NCW_LIST = [int(x) for x in os.environ.get("A2_NCW", "1,4,8,16").split(",")]
 B = 512                    # evals per pulsar

@@ -39,7 +39,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 import discovery as ds
 from discovery import matrix as dsm
 from cw_helpers import (
@@ -439,7 +439,7 @@ def run_d2(ndraws):
                                 / rcond_med[rconds[1]][fin]))
 
     np.savez(
-        "/home/mattm/projects/HSYMT/CW_transition/stagec_d2_results.npz",
+        (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d2_results.npz"),
         psr_names=np.array(psr_names), em_prior_pc=em_prior_pc,
         cond_draws=cond_draws, marg_draws=marg_draws,
         cond_med=cond_med, marg_med=marg_med, marg_lo=marg_lo, marg_hi=marg_hi,

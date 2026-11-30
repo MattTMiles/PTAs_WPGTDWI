@@ -310,7 +310,7 @@ if _ok:
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 35 T3(a) -- CONFORMAL TOOTH SETS (the open P_F question)\n{'='*74}")
 def collect36(nsky=60, T=45, cap=1300, keep_curves=0):
     globals()['_CAP32']=cap
@@ -836,7 +836,7 @@ for rate,A in ((0.33,3.7),(0.60,5.0),(1.0,6.4),(1.7,8.3),(2.7,10.6)):
         rows.append((A,rate,np.nan,np.nan,np.nan,np.nan,np.nan))
 ys=[r[4] for r in rows if np.isfinite(r[4])]
 if ys: print(f"    yield span {min(ys):.2f}-{max(ys):.2f} (factor {max(ys)/min(ys):.2f})")
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/fig43_corner_vs_A.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/fig43_corner_vs_A.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["harness","A_1e-15","count_scale","gate_pct","purity","psr_per_sky","q10","q90"])
     for r in rows: cw.writerow(["banked_adjudicated",r[0],r[1],f"{r[2]:.2f}",f"{r[3]:.4f}",f"{r[4]:.3f}",f"{r[5]:.3f}",f"{r[6]:.3f}"])
     if f["ok"]: cw.writerow(["banked_adjudicated","MARGINAL","",f"{f['gate']:.2f}",f"{f['pur']:.4f}",f"{f['y']:.3f}",f"{f['yb'][0]:.3f}",f"{f['yb'][1]:.3f}"])

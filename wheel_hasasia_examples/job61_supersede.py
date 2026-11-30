@@ -1,6 +1,6 @@
 # JOB 61 Part 7: each sky-based number of Jobs 57, 58b, 59 the paper might quote, and its value in the Job 61 configuration.
 import json, csv, subprocess, os
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/")
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 N = json.load(open("job61_data/job61.json")); A = json.load(open("job58b_data/partA_200.json")); J57 = json.load(open("job57_data/analysis.json"))
 g = lambda k, q="right": N[k][q][0] if isinstance(N[k][q], list) else N[k][q]

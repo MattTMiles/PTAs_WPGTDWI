@@ -548,7 +548,7 @@ print(f"    signal 0.653 / null 0.059 = 11.13x; null sits at the prior-mass floo
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 print(f"\n{'='*74}\nJOB 35 T3(a) -- CONFORMAL TOOTH SETS (the open P_F question)\n{'='*74}")
 def collect36(nsky=60, T=45, cap=1300, keep_curves=0):
     globals()['_CAP32']=cap
@@ -850,7 +850,7 @@ for a in range(10):
         cells.append(f"{p:7.3f}+/-{np.std(bs):5.3f}")
         if gsel is None: rows.append((f"{be[a]:.3f}-{be[a+1]:.3f}",p,np.std(bs),int(mm.sum())))
     print(f"  {be[a]:.3f}-{be[a+1]:.3f} " + " ".join(cells))
-with open("/home/mattm/projects/HSYMT/wheel_hasasia_examples/fig11_reliability.csv","w",newline="") as fh:
+with open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/fig11_reliability.csv"),"w",newline="") as fh:
     cw=csv.writer(fh); cw.writerow(["top_mass_bin","P_correct","bootstrap_sd","n"])
     for r in rows: cw.writerow(r)
 print(f"  wrote fig11_reliability.csv")

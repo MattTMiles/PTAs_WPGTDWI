@@ -77,14 +77,14 @@ import time
 
 import numpy as np
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import prong2_transition as p2
 
 import jax
 import jax.numpy as jnp
 
 YR = p2.YR
-REPO = "/home/mattm/projects/HSYMT/CW_transition"
+REPO = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 OUT = f"{REPO}/stagec_p2n_results.npz"
 FIG = f"{REPO}/p2n_array_law.png"
 

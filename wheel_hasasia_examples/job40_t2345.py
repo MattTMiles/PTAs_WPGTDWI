@@ -297,7 +297,7 @@ if _ok:
 import numpy as np, csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-OUT="/home/mattm/projects/HSYMT/wheel_hasasia_examples/"
+OUT=(__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/")
 RUNGS=[1.0,0.9,0.75,0.5,0.25,0.1]
 print(f"\n{'='*74}\nJOB 40 v2 -- T2/T3/T4/T5\n{'='*74}")
 globals()['_CAP32']=1300

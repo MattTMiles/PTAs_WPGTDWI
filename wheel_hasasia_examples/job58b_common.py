@@ -9,7 +9,7 @@
 # Stat58: job52_common.Stat52 with the array signal-to-noise summed over the pulsars' own noise.
 import csv, numpy as np
 import job52_common as H52
-CSV = "/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv"
+CSV = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv")
 
 
 def load_array(noise="own"):

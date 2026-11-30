@@ -5,7 +5,7 @@ os.environ["MPLBACKEND"] = "Agg"
 import numpy as np
 from scipy.special import i0e, i1e, erf
 from scipy.ndimage import uniform_filter
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples"); sys.path.insert(0, ".")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples")); sys.path.insert(0, ".")
 from job53_lib import frac, popid, classes, TW
 from job53_common import NLIST, N4, SIGS
 TD = "talk_data/"; os.makedirs(TD, exist_ok=True)
@@ -121,11 +121,11 @@ W("answers_example.csv", ["pulsar_index", "row", "true_distance_pc", "prior_cent
 print(f"   sky 100: {sum(r[10] for r in rows)} of {len(rows)} right; marked {sum(r[12] for r in rows)}")
 
 # ---------------- fisher_curves.csv -------------------------------------------------------------------------------------
-P2 = np.load("/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz"); rows = []
+P2 = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz")); rows = []
 for pre, lab in (("ps", "fixed_per_source_strain"), ("tot", "fixed_total_power")):
     for k, n in enumerate(P2[pre+"_n"]):
         rows.append([lab, "8 log-uniform bins 3-20 nHz (prong2 main sweep)", int(n), int(P2[pre+"_n_seeds"])] + [f"{P2[pre+'_'+q][k]:.6e}" for q in ("cond", "cond_lo", "cond_hi", "marg", "marg_lo", "marg_hi")] + [f"{P2[pre+'_marg'][k]/P2[pre+'_cond'][k]:.5f}"])
-for r in csv.DictReader(open("/home/mattm/projects/HSYMT/PAPER_figures/job48b_turnover_per_bin.csv")):
+for r in csv.DictReader(open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/job48b_turnover_per_bin.csv"))):
     lab = {"B8": "confined to 8 bins", "B4": "confined to 4 bins", "B2": "confined to 2 bins", "B1": "confined to 1 bin", "SF": "one frequency"}[r["arm"]]
     rows.append(["fixed_per_source_strain_job48b", lab+f" (B = {r['B']})", int(r["N"]), int(r["n_skies"]), r["I_cond_median"], r["I_cond_p16"], r["I_cond_p84"], r["I_marg_median"], r["I_marg_p16"], r["I_marg_p84"], r["ratio_median_of_medians"]])
 W("fisher_curves.csv", ["mode", "band", "n_sources", "n_skies", "info_conditional_median_pc^-2", "info_conditional_p16", "info_conditional_p84", "info_marginal_median_pc^-2", "info_marginal_p16", "info_marginal_p84", "marginal_over_conditional"], rows)

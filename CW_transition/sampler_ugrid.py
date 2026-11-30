@@ -52,13 +52,13 @@ jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_ca
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import sampler_core as S
 import trackB_b1_core as C
 import trackB_estimator as TE
 
 RES = S.RES
-REPO = "/home/mattm/projects/HSYMT"
+REPO = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT"))
 
 
 def _lse(x, axis=-1):

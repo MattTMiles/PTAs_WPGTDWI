@@ -16,7 +16,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 jax.config.update("jax_compilation_cache_dir", "/home/mattm/.cache/jax_stagec_cache")
 jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_estimator as TE
 import trackB_p2_pipeline as PP
 from trackB_L0_float import compact_configs
@@ -75,7 +75,7 @@ def main():
               "M-step (chaotic). Compaction is not the bug; the M-step is numerically unstable.", flush=True)
     elif d1 > 1e-6:
         print("  -> gradients differ at step 1 -> config/weight handling differs (not pure order).", flush=True)
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/trackB_step1_diag.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/trackB_step1_diag.npz"),
              same_w=same_w, d1=d1, d2=d2, d3=d3, d4=d4)
     print(f"  saved ({time.time()-t0:.0f}s)", flush=True)
     return 0

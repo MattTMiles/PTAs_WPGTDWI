@@ -8,9 +8,9 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.env
 os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import numpy as np
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-WD = "/home/mattm/projects/HSYMT/wheel_hasasia_examples"; sys.path.insert(0, WD)
+WD = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"); sys.path.insert(0, WD)
 import gpuport_common as GP, job58b_common as B, job61_common as M
-C = GP.C; os.chdir(C.J.BASE); PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper/"; J = 100
+C = GP.C; os.chdir(C.J.BASE); PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/paper/"); J = 100
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
 rec, info = pickle.load(open(f"job61_data/parts_main_45/joint_{J:03d}.pkl", "rb")); d = info[0]
 med = np.array([np.median(r["d_bun@12"]) for r in rec]); target = float(np.median(med)); k = int(np.argmin(np.abs(med-target))); ip = rec[k]["psr"]

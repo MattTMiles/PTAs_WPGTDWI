@@ -36,7 +36,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (
     load_pulsars, build_enterprise_pta, build_fast_scan_likelihood,
     inject_noisefree_cw, compute_mode_spacing,
@@ -107,7 +107,7 @@ from stagec_fisher import (
     make_geometry_injection, N_COMPONENTS, LOG10_EQUAD, CW_PARAM_BASE, KPC_TO_PC,
 )
 
-D2_NPZ = "/home/mattm/projects/HSYMT/CW_transition/stagec_d2_results.npz"
+D2_NPZ = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d2_results.npz")
 
 
 def cw_list_from_inj(inj, cwb):
@@ -206,7 +206,7 @@ def run(ndraws):
               f"(iii)={int((cls[d]==3).sum())}  ident={int(ident[d].sum())} "
               f"ident_strict={int(ident_s[d].sum())}", flush=True)
 
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_d3_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d3_results.npz"),
              psr_names=np.array(names), em_pc=em_pc, K=K, dlnL=dlnL, dL=dL,
              ident=ident, ident_strict=ident_s, cls=cls, snr=snr_draws,
              marg_draws_pc=marg_draws_pc)

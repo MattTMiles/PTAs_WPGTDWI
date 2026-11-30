@@ -3,9 +3,9 @@ import json, csv, time
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 t0 = time.time()
-OUT = "/home/mattm/projects/HSYMT/PAPER_figures/"
+OUT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/")
 z = np.load(OUT + "job48_data/job48b_results.npz")
-d = np.load("/home/mattm/projects/HSYMT/CW_transition/prong2_results.npz", allow_pickle=True)
+d = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/prong2_results.npz"), allow_pickle=True)
 grid = z["grid"]; NMAX = 1000; NPSR = 116
 FIG1 = [1, 2, 3, 4, 6, 10, 16, 25, 40, 63, 100, 158, 251, 398, 631, 1000]
 ARMS = [("B8", "8 frequency bins (same as prev figure)", 8.047), ("B4", "4 frequency bins", 4.0),

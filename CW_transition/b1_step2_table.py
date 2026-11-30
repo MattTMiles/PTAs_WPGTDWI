@@ -14,7 +14,7 @@ Usage:  python b1_step2_table.py
 import sys
 import numpy as np
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
 N_LOUD = 3
 SCALE_MC = 0.5                      # phi_scale for log10_mc
 LOGIT95 = np.log(0.95 / 0.05)

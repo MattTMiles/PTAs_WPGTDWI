@@ -5,7 +5,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.optimize import curve_fit
 from scipy.special import i0e, i1e
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 OUT = {}
 ld = lambda n: pickle.load(open(f"job52_data/run_{n}.pkl", "rb"))
 have = lambda n: os.path.exists(f"job52_data/run_{n}.pkl")

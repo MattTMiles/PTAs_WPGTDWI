@@ -7,7 +7,7 @@ import numpy as np
 from scipy.special import i0e, i1e
 from scipy.optimize import minimize
 from scipy import stats
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job49_common as J
 os.chdir(J.BASE)
 OUT = {}

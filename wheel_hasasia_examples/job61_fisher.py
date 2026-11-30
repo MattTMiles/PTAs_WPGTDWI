@@ -16,7 +16,7 @@ os.environ["MPLBACKEND"] = "Agg"; os.environ.pop("DISPLAY", None)
 import csv
 import numpy as np
 from scipy.linalg import lapack, solve_triangular
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/"; OUTD = BASE+"job61_data/fisher/"
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/"); OUTD = BASE+"job61_data/fisher/"
 C_LIGHT = 299792458.0; KPC_M = 3.0856775814913673e19; KPC_OVER_C = KPC_M/C_LIGHT; YR = 365.25*86400.0; LN10 = float(np.log(10.0))
 FIG1 = [1, 2, 3, 4, 6, 10, 16, 25, 40, 63, 100, 158, 251, 398, 631, 1000]
 GRID116 = np.unique(np.concatenate([np.arange(1, 31), np.round(np.geomspace(30, 1000, 92)).astype(int), FIG1]))   # job48b_run.py
@@ -30,7 +30,7 @@ def build_array(n_psr, seed=777):          # prong2_transition.build_array
 
 
 def ipta_array():
-    R = list(csv.DictReader(open("/home/mattm/projects/HSYMT/PAPER_figures/ipta_array.csv")))
+    R = list(csv.DictReader(open((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/ipta_array.csv"))))
     ra = np.radians([float(r["ra_deg"]) for r in R]); dec = np.radians([float(r["dec_deg"]) for r in R])
     return np.stack([np.cos(dec)*np.cos(ra), np.cos(dec)*np.sin(ra), np.sin(dec)], 1), np.array([float(r["dist_pc"]) for r in R])/1e3
 
@@ -112,7 +112,7 @@ def _work(s):
 if __name__ == "__main__":
     os.makedirs(OUTD, exist_ok=True); mode = sys.argv[1]
     if mode == "check":
-        os.environ["JAX_PLATFORMS"] = "cpu"; sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+        os.environ["JAX_PLATFORMS"] = "cpu"; sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
         import fisher_nested_fast as FN, prong2_transition as P
         cfg = config("n116"); assert np.allclose(np.asarray(P.build_array(116)), cfg["ph"]) and P.KPC_OVER_C == KPC_OVER_C
         srcs = draw(cfg, 0); t0 = time.time(); r = one_sky(cfg, srcs, per_psr=True); t1 = time.time()

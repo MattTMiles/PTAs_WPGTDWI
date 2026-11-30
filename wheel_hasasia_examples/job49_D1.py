@@ -19,7 +19,7 @@ from scipy.ndimage import uniform_filter, binary_dilation
 os.environ.setdefault("MPLBACKEND", "Agg")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job49_common as J
 
 os.chdir(J.BASE); os.makedirs("job49_data", exist_ok=True)

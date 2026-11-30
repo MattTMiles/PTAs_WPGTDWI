@@ -80,14 +80,14 @@ jax.config.update("jax_persistent_cache_min_compile_time_secs", 10)
 import jax.numpy as jnp
 from jax.scipy.special import logsumexp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import trackB_b1_core as C
 import trackB_b1 as B1
 import trackB_estimator as TE
 import discovery.matrix as dsm
 
-CWT = "/home/mattm/projects/HSYMT/CW_transition"
-RES = "/home/mattm/projects/HSYMT/SAMPLER_results"
+CWT = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition")
+RES = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/SAMPLER_results")
 
 # per-8-param-block indices (trackB_b1 convention)
 I_COSGT, I_GWPHI, I_COSINC, I_MC, I_FGW, I_H, I_PH0, I_PSI = range(8)

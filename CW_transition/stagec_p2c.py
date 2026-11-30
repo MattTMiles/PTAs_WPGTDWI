@@ -23,7 +23,7 @@ import time
 
 import numpy as np
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_transition")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition"))
 import prong2_transition as p2
 
 YR = p2.YR
@@ -87,7 +87,7 @@ def main():
     print(f"  GATE {'PASS' if gate else 'CHECK'}: |{k116:.1f}-52| = {abs(k116-52):.1f} "
           f"vs tolerance {max(3*scatter,8):.1f}")
 
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_p2c_results.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2c_results.npz"),
              n_psr=npsr, knee_over_Nstar=kk, A=A, b=b, b_lo=b_lo, b_hi=b_hi,
              k116=k116, scatter=scatter)
 
@@ -106,7 +106,7 @@ def main():
     ax.set_xticks(N_PSR_LIST); ax.set_xticklabels(N_PSR_LIST)
     ax.legend(fontsize=9)
     fig.tight_layout()
-    fig.savefig("/home/mattm/projects/HSYMT/CW_transition/p2c_array_boost.png", dpi=130)
+    fig.savefig((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/p2c_array_boost.png"), dpi=130)
     print("saved p2c_array_boost.png, stagec_p2c_results.npz")
     return 0
 

@@ -1,7 +1,7 @@
 # ================= JOB 53 -- analysis, Part 4 (observing span) =================================
 import os, json
 import numpy as np
-os.chdir("/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+os.chdir((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 from job53_lib import *
 OUT = {}
 print("== Part 4: observing span, natural skies, census priors, reference")

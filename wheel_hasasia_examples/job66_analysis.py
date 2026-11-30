@@ -12,11 +12,11 @@ import multiprocessing as mp
 import numpy as np
 from scipy.special import erf, i0e, i1e
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-BASE = "/home/mattm/projects/HSYMT/wheel_hasasia_examples/"; os.chdir(BASE); sys.path.insert(0, BASE)
+BASE = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples/"); os.chdir(BASE); sys.path.insert(0, BASE)
 from job53_lib import frac
-PF = "/home/mattm/projects/HSYMT/PAPER_figures/paper_v2/"; os.makedirs(PF, exist_ok=True)
+PF = (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/PAPER_figures/" + __import__("os").environ.get("HSYMT_PAPER", "paper_v2") + "/"); os.makedirs(PF, exist_ok=True)
 HEAD = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"]).decode().strip()
-OD = "job66_data/an_ng/"; os.makedirs(OD, exist_ok=True); POP = "ng"
+OD = "job66_data/an_ng"+__import__("os").environ.get("JOB66_SFX", "")+"/"; os.makedirs(OD, exist_ok=True); POP = "ng"
 DIRS = {"ng_45": ["ng_45_full"], "ng_20": ["ng_20", "ng_20_all"]}
 CFGS = "Job 66: full pulsar-term template (frequency, amplitude and phase follow the trial distance); holodeck skies with gsmf_phi0_log10 = -2.18 (amplitude 2.43e-15 at 1/yr, the NANOGrav 15-yr value; job66_holo_gen.py; upper-limit cut, faint background fixed); 135 pulsars of ipta_array.csv; 100 ns per 14 d; antenna patterns on; known sets ranked by common-background array SNR"
 TW = 0.25; TOOTH = 9.7156e-9/1e-8; SIGS = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0); NL = (1, 3, 7, 12, 30, 100)
@@ -242,7 +242,7 @@ if __name__ == "__main__":
         t3 = lambda v, d=2: " / ".join(f"{x:.{d}f}" for x in v); row += [t3(qq["pf"]), t3(qq["mv"], 1), f"{np.mean(mv > 1):.2f}", t3(qq["pulsar"]), t3(qq["earth"]), t3(qq["timing"], 3), t3(qq["sea"], 3)]; mrows.append(row)
         print(f"   time delay, {lab(nm)}: " + " | ".join(row[1:]))
     md_table("P4_delay", ["Known", "45 yr right, delay off", "delay on", "15 yr right, delay off", "delay on", "Power kept (10/50/90 pct)", "Bins moved (10/50/90)", "moved > 1 bin", "Competes with: other pulsar terms", "Earth terms", "timing noise", "faint background (in the two above)"], mrows)
-    W("table4_time_delay.csv", ["known_set", "frac_right_45yr_delay_off", "delay_on", "frac_right_15yr_delay_off", "delay_on", "power_kept_p10_p50_p90", "bins_moved_p10_p50_p90", "frac_moved_more_than_1_bin", "share_of_unmodelled_other_pulsar_terms_p10_p50_p90", "earth_terms", "timing_noise", "faint_background"], mrows, "Part 4.4", "45 yr diagnostics; half the faint background is counted with pulsar terms and half with Earth terms")
+    W("table4_time_delay.csv", ["known_set", "frac_right_45yr_delay_off", "frac_right_45yr_delay_on", "frac_right_15yr_delay_off", "frac_right_15yr_delay_on", "power_kept_p10_p50_p90", "bins_moved_p10_p50_p90", "frac_moved_more_than_1_bin", "share_of_unmodelled_other_pulsar_terms_p10_p50_p90", "share_of_unmodelled_earth_terms_p10_p50_p90", "share_of_unmodelled_timing_noise_p10_p50_p90", "share_of_unmodelled_faint_background_p10_p50_p90"], mrows, "Part 4.4", "45 yr diagnostics; half the faint background is counted with pulsar terms and half with Earth terms")
     # ============================== Part 5: robustness ============================================================
     print("\n================ Part 5: robustness ================"); rows = []; mrows = []
     V = [("ng", "this configuration (same 40 skies)", 40), ("ng_h0.7", "strain × 0.7 (every binary and the faint background)", 40), ("ng_h1.4", "strain × 1.4", 40), ("ngraw", "no upper-limit cut", 40), ("heavy", "heavy-binary case (Job 57 skies, amplitude 2.45e-15)", 40),

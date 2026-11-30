@@ -4,7 +4,7 @@ import numpy as np
 os.environ.setdefault("MPLBACKEND", "Agg")
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-sys.path.insert(0, "/home/mattm/projects/HSYMT/wheel_hasasia_examples")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/wheel_hasasia_examples"))
 import job50_common as C
 J = C.J; J.NS.setdefault("alias_score24", None)
 os.chdir(J.BASE)

@@ -29,7 +29,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (
     load_pulsars, build_enterprise_pta, generate_injection_params, simulate,
     build_fast_scan_likelihood, compute_joint_best_wrong_in_prior,
@@ -105,7 +105,7 @@ def item1_strain():
     print("  => the old optimizer runs (h=-12, often noise-free) were ~50x louder per")
     print("     source than the realistic D4 injections; SNR scales linearly with strain,")
     print("     so their 20/20 distance recovery was a far easier regime (SNR ~ hundreds).")
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_p2d_item1.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2d_item1.npz"),
              snr_d4=snr_d4, snr_nb03=snr_nb03, snr_opt=snr_opt)
     return med(snr_d4), med(snr_nb03), med(snr_opt)
 
@@ -134,7 +134,7 @@ def item2_nb01():
     print(f"  {'log10_h':>8s} {'original':>12s} {'corrected':>12s}")
     for h, o, c in rows:
         print(f"  {h:>8.1f} {o:>12.2f} {c:>12.2f}")
-    np.savez("/home/mattm/projects/HSYMT/CW_transition/stagec_p2d_item2.npz",
+    np.savez((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_p2d_item2.npz"),
              h=np.array([r[0] for r in rows]),
              orig=np.array([r[1] for r in rows]), corr=np.array([r[2] for r in rows]))
     return rows

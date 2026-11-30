@@ -43,7 +43,7 @@ import jax
 jax.config.update("jax_enable_x64", True)
 import jax.numpy as jnp
 
-sys.path.insert(0, "/home/mattm/projects/HSYMT/CW_lnL_check")
+sys.path.insert(0, (__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_lnL_check"))
 from cw_helpers import (  # noqa: E402  (imports jax first; env above wins)
     load_pulsars, build_enterprise_pta, generate_injection_params,
     simulate, build_fast_scan_likelihood,
@@ -211,7 +211,7 @@ def run_gate():
           f"max rel err = {gate:.3e}  ({'PASS' if gate < 1e-8 else 'FAIL'} vs 1e-8)")
 
     # tie to the D0 FD-validated Hessian (identical build config)
-    d0 = np.load("/home/mattm/projects/HSYMT/CW_transition/stagec_d0_results.npz")
+    d0 = np.load((__import__("os").environ.get("HSYMT_ROOT", "/home/mattm/projects/HSYMT") + "/CW_transition/stagec_d0_results.npz"))
     dev = np.max(np.abs(H_dense - d0["H_ad"]) / np.maximum(np.abs(d0["H_ad"]), 1e-12 * Hmax))
     print(f"dense vs D0 FD-validated H_ad: max rel dev = {dev:.3e}")
     return 0 if gate < 1e-8 else 1
